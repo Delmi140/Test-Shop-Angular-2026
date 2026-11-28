@@ -1,16 +1,14 @@
 
 
-  <h1>Nos Produits</h1>
-
-
 
 <section class="products-page">
 
   <div class="products-intro">
-    <h1>Notre boutique</h1>
+    <h1>{{ pageTitle }}</h1>
+
     <p>
-      Découvrez nos produits et faites vos achats
-      en toute simplicité.
+      Découvrez notre sélection de vêtements
+      et trouvez votre prochain look.
     </p>
   </div>
 
@@ -50,7 +48,7 @@
   </div>
 
   <p *ngIf="products.length === 0">
-    Aucun produit à afficher pour le moment.
+    Aucun produit trouvé dans cette collection.
   </p>
 
 </section>

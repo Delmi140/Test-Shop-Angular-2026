@@ -20,6 +20,12 @@ export const routes: Routes = [
         .then(m => m.ProductsComponent)
   },
   {
+    path: 'products/:gender',
+    loadComponent: () =>
+      import('./pages/products/products.component')
+        .then(m => m.ProductsComponent)
+  },
+  {
     path: 'cart',
     loadComponent: () =>
       import('./pages/cart/cart.component')
