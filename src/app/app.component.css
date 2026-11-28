@@ -1,0 +1,33 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 5%;
+  background-color: #222;
+  color: white;
+}
+
+.header h1 {
+  font-size: 24px;
+}
+
+.navbar {
+  display: flex;
+  gap: 30px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.navbar a:hover {
+  color: #f0c040;
+}
+
+.navbar a.active {
+  color: #f0c040;
+  font-weight: bold;
+}
+

@@ -1,0 +1,56 @@
+
+
+  <h1>Nos Produits</h1>
+
+
+
+<section class="products-page">
+
+  <div class="products-intro">
+    <h1>Notre boutique</h1>
+    <p>
+      Découvrez nos produits et faites vos achats
+      en toute simplicité.
+    </p>
+  </div>
+
+  <div class="products-grid">
+
+    <article
+      class="product-card"
+      *ngFor="let product of products">
+
+      <img
+        [src]="product.mainImage"
+        [alt]="product.title"
+        class="product-image">
+
+      <div class="product-info">
+
+        <span class="product-brand">
+          {{ product.brand }}
+        </span>
+
+        <h2>{{ product.title }}</h2>
+
+        <p>{{ product.briefDescription }}</p>
+
+        <div class="product-prices">
+          <strong>{{ product.price }} €</strong>
+
+          <del *ngIf="product.prevPrice > product.price">
+            {{ product.prevPrice }} €
+          </del>
+        </div>
+
+      </div>
+
+    </article>
+
+  </div>
+
+  <p *ngIf="products.length === 0">
+    Aucun produit à afficher pour le moment.
+  </p>
+
+</section>
