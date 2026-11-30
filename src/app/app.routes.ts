@@ -14,6 +14,16 @@ export const routes: Routes = [
         .then(m => m.HomeComponent)
   },
   {
+    path: 'homme',
+    loadComponent: () =>
+      import('./pages/homme/homme.component').then(m => m.HommeComponent)
+  },
+  {
+    path: 'femme',
+    loadComponent: () =>
+      import('./pages/femme/femme.component').then(m => m.FemmeComponent)
+  },
+  {
     path: 'products',
     loadComponent: () =>
       import('./pages/products/products.component')

@@ -25,20 +25,13 @@
 
       <div class="product-info">
 
-        <span class="product-brand">
-          {{ product.brand }}
-        </span>
-
+        
         <h2>{{ product.title }}</h2>
 
-        <p>{{ product.briefDescription }}</p>
+        
 
         <div class="product-prices">
           <strong>{{ product.price }} €</strong>
-
-          <del *ngIf="product.prevPrice > product.price">
-            {{ product.prevPrice }} €
-          </del>
         </div>
 
       </div>

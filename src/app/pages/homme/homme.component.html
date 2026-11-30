@@ -1,0 +1,30 @@
+
+
+<section class="homme-page">
+
+  <h1>Vêtements homme</h1>
+
+  <div class="categories-carousel">
+
+    <a
+      class="category-card"
+      *ngFor="let category of categories"
+      [routerLink]="['/products']"
+      [queryParams]="{
+        gender: 'male,unisex',
+        category: category.slug
+      }"
+    >
+
+      <img
+        [src]="category.image"
+        [alt]="category.name"
+      >
+
+      <h2>{{ category.name }}</h2>
+
+    </a>
+
+  </div>
+
+</section>

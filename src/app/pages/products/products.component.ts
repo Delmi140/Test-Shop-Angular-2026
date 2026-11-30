@@ -18,66 +18,80 @@ export class ProductsComponent implements OnInit {
   products: Product[] = [];
   pageTitle = 'Tous nos produits';
 
+  // Correspondance entre les catégories et les valeurs du JSON
+  categories = [
+    { slug: 't-shirts', types: ['shirt'] },
+    { slug: 'tops', types: ['top'] },
+    { slug: 'pulls', types: ['hoodie'] },
+    { slug: 'jeans', types: ['jeans'] },
+    { slug: 'pantalons', types: ['trouser'] },
+    { slug: 'costumes', types: ['suit'] },
+    { slug: 'robes', types: ['dress'] },
+    { slug: 'vestes', types: ['jacket'] },
+    { slug: 'chaussures', types: ['shoe'] },
+    { slug: 'shorts', types: ['short'] },
+    { slug: 'sacs', types: ['bag'] },
+    { slug: 'accessoires', types: ['hat', 'belt', 'socks'] }
+  ];
+
   constructor(
     private productService: ProductService,
     private route: ActivatedRoute
   ) {}
 
+  
   ngOnInit(): void {
 
-    this.route.paramMap.subscribe(params => {
+    this.productService.getProducts().subscribe({
 
-      const gender = params.get('gender');
+      next: (data) => {
 
-      this.productService.getProducts().subscribe({
+        this.route.queryParamMap.subscribe(params => {
 
-        
-        next: (data) => {
+          const genderParam = params.get('gender');
+          const categoryParam = params.get('category');
 
-          if (gender === 'men') {
+          const genders = genderParam
+            ? genderParam.split(',').map(g => g.trim().toLowerCase())
+            : [];
 
-            this.products = data.filter(
-              product => product.gender.toLowerCase() === 'male'
-            );
+          this.products = data.filter(product => {
 
-            this.pageTitle = 'Collection Homme';
+            const productGender = (product.gender ?? '')
+              .trim()
+              .toLowerCase();
 
-          } else if (gender === 'women') {
+            const productType = (product.type ?? '')
+              .trim()
+              .toLowerCase();
 
-            this.products = data.filter(
-              product => product.gender.toLowerCase() === 'female'
-            );
+            const genderMatch =
+              genders.length === 0 || genders.includes(productGender);
 
-            this.pageTitle = 'Collection Femme';
+            const category = this.categories
+              .find(c => c.slug === categoryParam);
 
-          } else if (gender === 'unisex') {
+            const categoryMatch =
+              !categoryParam ||
+              (category?.types.includes(productType) ?? false);
 
-            this.products = data.filter(
-              product => product.gender.toLowerCase() === 'unisex'
-            );
+            return genderMatch && categoryMatch;
 
-            this.pageTitle = 'Collection Unisexe';
-
-          } else {
-
-            this.products = data;
-            this.pageTitle = 'Tous nos produits';
-
-          }
+          });
 
           console.log('Produits affichés :', this.products);
 
-        },
+        });
 
+      },
 
-        error: (error) => {
-          console.error('Erreur de chargement des produits :', error);
-        }
-
-      });
+      error: (error) => {
+        console.error('Erreur de chargement des produits :', error);
+      }
 
     });
 
   }
+
 }
 

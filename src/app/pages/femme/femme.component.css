@@ -1,0 +1,44 @@
+
+.femme-page {
+  padding: 30px 5%;
+}
+
+.femme-page h1 {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.categories-carousel {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding-bottom: 20px;
+  scroll-snap-type: x mandatory;
+}
+
+.category-card {
+  flex: 0 0 220px;
+  text-decoration: none;
+  color: #222;
+  scroll-snap-align: start;
+  cursor: pointer;
+}
+
+.category-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+  transition: transform 0.3s;
+}
+
+.category-card:hover img {
+  transform: scale(1.03);
+}
+
+.category-card h2 {
+  font-size: 18px;
+  text-align: center;
+  margin-top: 12px;
+}

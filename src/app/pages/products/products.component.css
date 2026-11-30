@@ -45,20 +45,12 @@
   padding: 15px;
 }
 
-.product-brand {
-  color: #888;
-  font-size: 13px;
-}
 
 .product-info h2 {
   font-size: 17px;
   margin: 10px 0;
 }
 
-.product-info p {
-  color: #777;
-  font-size: 14px;
-}
 
 .product-prices {
   display: flex;
@@ -71,9 +63,7 @@
   font-size: 18px;
 }
 
-.product-prices del {
-  color: #999;
-}
+
 
 @media (max-width: 900px) {
   .products-grid {
