@@ -1,19 +1,146 @@
-<header class="header">
 
-  <h1>My Shop</h1>
+
+<header
+  class="header"
+  (mouseleave)="closeMenus()">
+
+  <h1 class="logo">My Shop</h1>
 
   <nav class="navbar">
 
-    <a routerLink="/home" routerLinkActive="active">
+    <!-- ACCUEIL -->
+    <a
+      routerLink="/home"
+      routerLinkActive="active"
+      (mouseenter)="closeMenus()">
       Accueil
     </a>
 
+    <!-- MENU HOMME -->
+    <div
+      class="nav-item-homme"
+      (mouseenter)="openHommeMenu()">
 
-    <a routerLink="/homme">Homme</a>
+      <a
+        routerLink="/homme"
+        routerLinkActive="active"
+        class="homme-link">
+        Homme
+      </a>
 
-    <a routerLink="/femme">Femme</a>
+      <div
+        class="mega-menu"
+        *ngIf="activeMenu === 'homme'">
 
-    <a routerLink="/cart" routerLinkActive="active">
+        <!-- IMAGE GAUCHE HOMME -->
+        <div class="menu-image">
+          <img
+            *ngIf="hommeLeftImage"
+            [src]="hommeLeftImage"
+            alt="Collection homme">
+        </div>
+
+        <!-- CATÉGORIES HOMME -->
+        <div class="menu-categories">
+
+          <h2>Vêtements homme</h2>
+
+          <div class="categories-list">
+
+            <a
+              *ngFor="let category of hommeCategories"
+              [routerLink]="['/products']"
+              [queryParams]="{
+                gender: 'male,unisex',
+                category: category.slug
+              }"
+              (click)="closeMenus()">
+
+              {{ category.name }}
+
+            </a>
+
+          </div>
+
+        </div>
+
+        <!-- IMAGE DROITE HOMME -->
+        <div class="menu-image">
+          <img
+            *ngIf="hommeRightImage"
+            [src]="hommeRightImage"
+            alt="Collection homme">
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- MENU FEMME -->
+    <div
+      class="nav-item-femme"
+      (mouseenter)="openFemmeMenu()">
+
+      <a
+        routerLink="/femme"
+        routerLinkActive="active"
+        class="femme-link">
+        Femme
+      </a>
+
+      <div
+        class="mega-menu"
+        *ngIf="activeMenu === 'femme'">
+
+        <!-- IMAGE GAUCHE FEMME -->
+        <div class="menu-image">
+          <img
+            *ngIf="femmeLeftImage"
+            [src]="femmeLeftImage"
+            alt="Collection femme">
+        </div>
+
+        <!-- CATÉGORIES FEMME -->
+        <div class="menu-categories">
+
+          <h2>Vêtements femme</h2>
+
+          <div class="categories-list">
+
+            <a
+              *ngFor="let category of femmeCategories"
+              [routerLink]="['/products']"
+              [queryParams]="{
+                gender: 'female,unisex',
+                category: category.slug
+              }"
+              (click)="closeMenus()">
+
+              {{ category.name }}
+
+            </a>
+
+          </div>
+
+        </div>
+
+        <!-- IMAGE DROITE FEMME -->
+        <div class="menu-image">
+          <img
+            *ngIf="femmeRightImage"
+            [src]="femmeRightImage"
+            alt="Collection femme">
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- PANIER -->
+    <a
+      routerLink="/cart"
+      routerLinkActive="active"
+      (mouseenter)="closeMenus()">
       Panier
     </a>
 
