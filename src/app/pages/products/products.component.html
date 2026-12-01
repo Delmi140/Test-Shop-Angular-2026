@@ -1,6 +1,4 @@
 
-
-
 <section class="products-page">
 
   <div class="products-intro">
@@ -14,9 +12,10 @@
 
   <div class="products-grid">
 
-    <article
+    <a
       class="product-card"
-      *ngFor="let product of products">
+      *ngFor="let product of products"
+      [routerLink]="['/product', product.id]">
 
       <img
         [src]="product.mainImage"
@@ -25,10 +24,7 @@
 
       <div class="product-info">
 
-        
         <h2>{{ product.title }}</h2>
-
-        
 
         <div class="product-prices">
           <strong>{{ product.price }} €</strong>
@@ -36,7 +32,7 @@
 
       </div>
 
-    </article>
+    </a>
 
   </div>
 

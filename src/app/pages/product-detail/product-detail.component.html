@@ -1,0 +1,125 @@
+
+<section class="product-detail-page" *ngIf="product; else productNotFound">
+
+  <!-- FIL D'ARIANE -->
+  <div class="breadcrumb">
+    <a routerLink="/home">Accueil</a>
+    <span>/</span>
+    <a routerLink="/products">Produits</a>
+    <span>/</span>
+    <span>{{ product.title }}</span>
+  </div>
+
+  <div class="product-detail">
+
+    <!-- GALERIE PHOTOS -->
+    <div class="product-gallery">
+
+      <div class="main-image">
+        <img
+          [src]="selectedImage || product.mainImage"
+          [alt]="product.title">
+      </div>
+
+      <div
+        class="thumbnail-list"
+        *ngIf="product.otherImages.length > 0">
+
+        <button
+          type="button"
+          class="thumbnail"
+          [class.selected]="selectedImage === product.mainImage"
+          (click)="selectImage(product.mainImage)">
+
+          <img
+            [src]="product.mainImage"
+            [alt]="product.title">
+
+        </button>
+
+        <button
+          type="button"
+          class="thumbnail"
+          *ngFor="let image of product.otherImages"
+          [class.selected]="selectedImage === image"
+          (click)="selectImage(image)">
+
+          <img
+            [src]="image"
+            [alt]="product.title">
+
+        </button>
+
+      </div>
+
+    </div>
+
+    <!-- INFORMATIONS PRODUIT -->
+    <div class="product-information">
+
+      <p class="product-brand">
+        {{ product.brand }}
+      </p>
+
+      <h1>{{ product.title }}</h1>
+
+      <div class="product-prices">
+
+        <strong class="current-price">
+          {{ product.price }} €
+        </strong>
+
+        <del *ngIf="product.prevPrice > product.price">
+          {{ product.prevPrice }} €
+        </del>
+
+      </div>
+
+      <div class="product-description">
+        <h2>Description</h2>
+        <p>{{ product.briefDescription }}</p>
+      </div>
+
+      <div class="product-characteristics">
+
+        <h2>Informations du produit</h2>
+
+        <p>
+          <strong>Genre :</strong>
+          {{ product.gender }}
+        </p>
+
+        <p>
+          <strong>Catégorie :</strong>
+          {{ product.type }}
+        </p>
+
+        <p>
+          <strong>Marque :</strong>
+          {{ product.brand }}
+        </p>
+
+        <p>
+          <strong>Quantité disponible :</strong>
+          {{ product.quantity }}
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PRODUIT INTROUVABLE -->
+<ng-template #productNotFound>
+
+  <section class="product-not-found">
+    <h1>Produit introuvable</h1>
+    <p>Ce produit n'existe pas ou n'est plus disponible.</p>
+    <a routerLink="/products">Retour aux produits</a>
+  </section>
+
+</ng-template>
+

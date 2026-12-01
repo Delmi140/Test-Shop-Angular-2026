@@ -1,0 +1,155 @@
+
+/* PAGE PRODUIT */
+.product-detail-page {
+  padding: 30px 5%;
+  color: #222;
+}
+
+/* FIL D'ARIANE */
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 30px;
+  font-size: 14px;
+  color: #777;
+}
+
+.breadcrumb a {
+  color: #555;
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  color: #f0c040;
+}
+
+/* ORGANISATION PRINCIPALE */
+.product-detail {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 50px;
+  align-items: start;
+}
+
+/* GALERIE */
+.product-gallery {
+  width: 100%;
+}
+
+.main-image {
+  width: 100%;
+  height: 550px;
+  background: #f5f5f5;
+  overflow: hidden;
+}
+
+.main-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* MINIATURES */
+.thumbnail-list {
+  display: flex;
+  gap: 12px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.thumbnail {
+  width: 75px;
+  height: 85px;
+  padding: 3px;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+}
+
+.thumbnail.selected {
+  border: 2px solid #222;
+}
+
+.thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* INFORMATIONS */
+.product-information {
+  padding-top: 15px;
+}
+
+.product-brand {
+  color: #777;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 14px;
+}
+
+.product-information h1 {
+  font-size: 30px;
+  margin: 10px 0 20px;
+}
+
+.product-prices {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.current-price {
+  font-size: 25px;
+}
+
+.product-prices del {
+  color: #999;
+  font-size: 18px;
+}
+
+.product-description,
+.product-characteristics {
+  margin-top: 30px;
+  line-height: 1.7;
+}
+
+.product-description h2,
+.product-characteristics h2 {
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.product-characteristics p {
+  margin: 8px 0;
+}
+
+/* PRODUIT INTROUVABLE */
+.product-not-found {
+  padding: 80px 5%;
+  text-align: center;
+}
+
+.product-not-found a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #222;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .product-detail {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .main-image {
+    height: 380px;
+  }
+
+  .product-information h1 {
+    font-size: 24px;
+  }
+}
