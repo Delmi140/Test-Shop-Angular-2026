@@ -1,12 +1,61 @@
 
+<section class="cart-page">
 
-<main>
+  <h1>Mon panier</h1>
 
-    <body>
-        <h1>Mon Panier</h1>
-        <p>Votre panier est actuellement vide.</p>
-    </body>
+  <ng-container *ngIf="cartItems$ | async as cartItems">
 
+    <!-- PANIER AVEC DES PRODUITS -->
+    <div *ngIf="cartItems.length > 0; else emptyCart">
 
+      <div class="cart-item" *ngFor="let item of cartItems">
 
-</main>
+        <img
+          class="cart-item-image"
+          [src]="item.product.mainImage"
+          [alt]="item.product.title">
+
+        <div class="cart-item-info">
+
+          <h2>{{ item.product.title }}</h2>
+
+          <p>Prix : {{ item.product.price }} €</p>
+
+          <p>Quantité : {{ item.quantity }}</p>
+
+          <p>
+            Sous-total :
+            {{ item.product.price * item.quantity }} €
+          </p>
+
+          <button
+            type="button"
+            class="remove-button"
+            (click)="removeFromCart(item.product.id)">
+            Supprimer
+          </button>
+
+        </div>
+
+      </div>
+
+      <div class="cart-total">
+        <h2>
+          Total :
+          {{ total$ | async }} €
+        </h2>
+      </div>
+
+    </div>
+
+    <!-- PANIER VIDE -->
+    <ng-template #emptyCart>
+      <div class="empty-cart">
+        <h2>Votre panier est vide</h2>
+        <p>Découvrez nos collections et ajoutez vos produits préférés.</p>
+      </div>
+    </ng-template>
+
+  </ng-container>
+
+</section>

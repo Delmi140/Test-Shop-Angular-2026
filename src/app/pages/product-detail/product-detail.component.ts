@@ -6,6 +6,7 @@ import { ActivatedRoute } from '@angular/router';
 
 import { Product } from '../../models/product.model';
 import { ProductService } from '../../services/product.service';
+import { CartService } from '../../services/cart.service';
 
 @Component({
   selector: 'app-product-detail',
@@ -22,7 +23,8 @@ export class ProductDetailComponent implements OnInit {
 
   constructor(
     private productService: ProductService,
-    private route: ActivatedRoute
+    private route: ActivatedRoute,
+    private cartService: CartService
   ) {}
 
   ngOnInit(): void {
@@ -59,7 +61,15 @@ export class ProductDetailComponent implements OnInit {
       });
 
     });
+    
 
+  }
+
+  addToCart(): void {
+    if (this.product) {
+      this.cartService.addToCart(this.product);
+      alert('Produit ajouté au panier !');
+    }
   }
 
   selectImage(image: string): void {

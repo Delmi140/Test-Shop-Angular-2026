@@ -73,7 +73,14 @@
           {{ product.prevPrice }} €
         </del>
 
-      </div>
+    </div>
+
+        <button
+            type="button"
+            class="add-to-cart-button"
+            (click)="addToCart()">
+            Ajouter au panier
+        </button>
 
       <div class="product-description">
         <h2>Description</h2>
