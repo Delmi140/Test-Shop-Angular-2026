@@ -15,7 +15,7 @@
     <a
       class="product-card"
       *ngFor="let product of products"
-      [routerLink]="['/product', product.id]">
+      [routerLink]="['/product', createSlug(product.title), product.id]">
 
       <img
         [src]="product.mainImage"
