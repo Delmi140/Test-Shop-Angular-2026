@@ -1,0 +1,169 @@
+
+.checkout-page {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr;
+  gap: 60px;
+  max-width: 1250px;
+  margin: 40px auto;
+  padding: 0 5%;
+  color: #222;
+}
+
+.checkout-header {
+  margin-bottom: 35px;
+}
+
+.checkout-header h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.checkout-header p {
+  color: #777;
+}
+
+.form-section {
+  margin-bottom: 35px;
+}
+
+.form-section h2,
+.checkout-right h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  font-size: 14px;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #222;
+}
+
+.payment-button {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  background: #222;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.payment-button:hover:not(:disabled) {
+  background: #f0c040;
+  color: #222;
+}
+
+.payment-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.checkout-right {
+  background: #f7f7f7;
+  padding: 25px;
+  align-self: start;
+  min-height: 250px;
+}
+
+
+.checkout-product {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.checkout-product img {
+  width: 75px;
+  height: 90px;
+  object-fit: cover;
+}
+
+.checkout-product-info {
+  flex: 1;
+}
+
+.checkout-product-info h3 {
+  font-size: 15px;
+  margin: 0 0 8px;
+}
+
+.checkout-product-info p {
+  font-size: 14px;
+  margin: 5px 0;
+  color: #666;
+}
+
+.checkout-total {
+  margin-top: 25px;
+  padding-top: 15px;
+  border-top: 1px solid #ccc;
+  text-align: right;
+}
+
+.checkout-total h3 {
+  font-size: 20px;
+}
+
+
+.success-message {
+  margin-top: 20px;
+  padding: 12px;
+  background: #e8f5e9;
+  color: #2e7d32;
+  border-radius: 4px;
+}
+
+.error-message {
+  margin-top: 20px;
+  padding: 12px;
+  background: #ffebee;
+  color: #c62828;
+  border-radius: 4px;
+}
+
+
+
+@media (max-width: 800px) {
+  .checkout-page {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+}
+
+@media (max-width: 500px) {
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}

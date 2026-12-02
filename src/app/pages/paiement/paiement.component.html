@@ -1,0 +1,149 @@
+
+<div class="payment-page">
+
+  <div class="payment-card">
+
+    <!-- Chargement -->
+    <div *ngIf="isLoading" class="loading-content">
+      <h1>Vérification de votre paiement...</h1>
+      <p>Veuillez patienter quelques instants.</p>
+    </div>
+
+    <!-- Paiement confirmé -->
+    <div *ngIf="!isLoading && paymentStatus === 'success' && order">
+
+      <div class="status-icon success-icon">✓</div>
+
+      <h1>Merci pour votre commande !</h1>
+
+      <p class="success-text">
+        Votre paiement a été confirmé avec succès.
+      </p>
+
+      <div class="order-number">
+        <span>Numéro de commande</span>
+        <strong>{{ order.orderNumber }}</strong>
+      </div>
+
+      <div class="order-summary">
+
+        <h2>Récapitulatif de votre commande</h2>
+
+        
+        <div
+          class="order-product"
+          *ngFor="let product of order.products"
+        >
+          <img
+            *ngIf="product.image"
+            [src]="product.image"
+            [alt]="product.title"
+            loading="eager"
+            decoding="async"
+          >
+
+          <div class="product-info">
+            <h3>{{ product.title }}</h3>
+
+            <p>Quantité : {{ product.quantity }}</p>
+
+            <p>
+              Prix unitaire :
+              {{ product.unitPrice }} €
+            </p>
+          </div>
+
+          <strong class="product-subtotal">
+            {{ product.subtotal }} €
+          </strong>
+        </div>
+
+        
+        <div class="order-total">
+          <span>Montant réellement payé</span>
+
+          <strong>
+            {{ order.amountPaid }} €
+          </strong>
+        </div>
+
+
+      </div>
+
+      <a routerLink="/home" class="payment-button">
+        Retourner à la boutique
+      </a>
+
+    </div>
+
+    <!-- Paiement en attente -->
+    <div *ngIf="!isLoading && paymentStatus === 'pending'">
+
+      <div class="status-icon pending-icon">...</div>
+
+      <h1>Paiement en cours de vérification</h1>
+
+      <p>
+        Votre paiement a été reçu, mais sa confirmation est encore en cours.
+      </p>
+
+      <p>
+        Veuillez actualiser cette page dans quelques instants.
+      </p>
+
+      <a routerLink="/home" class="payment-button">
+        Retourner à la boutique
+      </a>
+
+    </div>
+
+    <!-- Paiement annulé -->
+    <div *ngIf="!isLoading && paymentStatus === 'cancelled'">
+
+      <div class="status-icon cancelled-icon">!</div>
+
+      <h1>Paiement annulé</h1>
+
+      <p>
+        Votre paiement n'a pas été finalisé.
+      </p>
+
+      <a routerLink="/cart" class="payment-button">
+        Retourner au panier
+      </a>
+
+    </div>
+
+    <!-- Erreur -->
+    <div *ngIf="!isLoading && errorMessage">
+
+      <div class="status-icon cancelled-icon">!</div>
+
+      <h1>Commande non disponible</h1>
+
+      <p>{{ errorMessage }}</p>
+
+      <a routerLink="/home" class="payment-button">
+        Retourner à la boutique
+      </a>
+
+    </div>
+
+    <!-- URL sans session -->
+    <div *ngIf="!isLoading && paymentStatus === 'unknown'">
+
+      <h1>Suivi de votre commande</h1>
+
+      <p>
+        Aucun identifiant de paiement n'a été trouvé.
+      </p>
+
+      <a routerLink="/home" class="payment-button">
+        Retourner à la boutique
+      </a>
+
+    </div>
+
+  </div>
+
+</div>

@@ -1,0 +1,143 @@
+
+import { Injectable } from '@angular/core';
+import { HttpClient } from '@angular/common/http';
+import { Observable } from 'rxjs';
+
+export interface Customer {
+  firstName: string;
+  lastName: string;
+  email: string;
+  phone: string;
+  address: string;
+  city: string;
+  postalCode: string;
+  country: string;
+  deliveryInstructions: string;
+}
+
+export interface CustomerResponse {
+  success: boolean;
+  message: string;
+  customerId?: string;
+}
+
+export interface OrderResponse {
+  success: boolean;
+  message: string;
+  orderId?: string;
+  orderNumber?: string;
+}
+
+export interface OrderItemInput {
+  productId: string;
+  title: string;
+  image: string | null;
+  price: number;
+  quantity: number;
+}
+
+export interface AddOrderItemsResponse {
+  success: boolean;
+  message: string;
+  orderId?: string | number;
+  totalAmount?: string;
+  productsCount?: number;
+}
+
+export interface StripeCheckoutResponse {
+  success: boolean;
+  message?: string;
+  checkoutUrl?: string;
+  sessionId?: string;
+}
+
+
+export interface ConfirmedOrderProduct {
+  productId: string;
+  title: string;
+  image: string | null;
+  unitPrice: string;
+  quantity: number;
+  subtotal: string;
+}
+
+export interface ConfirmedOrderResponse {
+  success: boolean;
+  message?: string;
+  orderNumber?: string;
+  orderStatus?: string;
+  paymentStatus?: string;
+  transactionStatus?: string;
+  amountPaid?: string;
+  currency?: string;
+  products?: ConfirmedOrderProduct[];
+}
+
+
+@Injectable({
+  providedIn: 'root'
+})
+export class CheckoutService {
+
+  private apiUrl = 'http://localhost/my-good-shop-angular-api/api';
+
+  constructor(private http: HttpClient) {}
+
+  createCustomer(customer: Customer): Observable<CustomerResponse> {
+    return this.http.post<CustomerResponse>(
+      `${this.apiUrl}/customers/create.php`,
+      customer
+    );
+  }
+
+  createOrder(
+    customerId: string,
+    totalAmount: number
+  ): Observable<OrderResponse> {
+    return this.http.post<OrderResponse>(
+      `${this.apiUrl}/orders/create.php`,
+      {
+        customerId,
+        totalAmount
+      }
+    );
+  }
+
+  addOrderItems(
+    orderId: string,
+    items: OrderItemInput[]
+  ): Observable<AddOrderItemsResponse> {
+    return this.http.post<AddOrderItemsResponse>(
+      `${this.apiUrl}/orders/add-items.php`,
+      {
+        orderId,
+        items
+      }
+    );
+  }
+
+  createStripeCheckoutSession(
+    orderId: string
+  ): Observable<StripeCheckoutResponse> {
+
+    return this.http.post<StripeCheckoutResponse>(
+      `${this.apiUrl}/payments/create-checkout-session.php`,
+      {
+        orderId
+      }
+    );
+  }
+
+
+  getOrderBySession(sessionId: string): Observable<ConfirmedOrderResponse> {
+    return this.http.get<ConfirmedOrderResponse>(
+      `${this.apiUrl}/payments/get-order.php`,
+      {
+        params: {
+          session_id: sessionId
+        }
+      }
+    );
+  }
+
+}

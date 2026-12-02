@@ -48,6 +48,20 @@ export const routes: Routes = [
         .then(m => m.CartComponent)
   },
   {
+    path: 'panier/information-contact',
+    loadComponent: () =>
+      import('./pages/checkout-information/checkout-information.component')
+        .then(m => m.CheckoutInformationComponent)
+  },
+
+  {
+    path: 'panier/paiement',
+    loadComponent: () =>
+      import('./pages/paiement/paiement.component')
+        .then(m => m.PaiementComponent)
+  },
+
+  {
     path: '**',
     redirectTo: 'home'
   }
