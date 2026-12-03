@@ -1,0 +1,109 @@
+
+<div class="orders-page">
+
+  <h1>Mes commandes</h1>
+
+  <p class="orders-intro">
+    Retrouvez ici l'ensemble de vos commandes et leur suivi.
+  </p>
+
+  <!-- Chargement -->
+  <div *ngIf="isLoading" class="loading-message">
+    Chargement de vos commandes...
+  </div>
+
+  <!-- Erreur -->
+  <div *ngIf="!isLoading && errorMessage" class="error-message">
+    {{ errorMessage }}
+  </div>
+
+  <!-- Aucune commande -->
+  <div
+    *ngIf="!isLoading && !errorMessage && orders.length === 0"
+    class="empty-orders">
+
+    <h2>Vous n'avez pas encore de commande</h2>
+
+    <p>
+      Découvrez notre collection et passez votre première commande !
+    </p>
+
+    <a routerLink="/home" class="shop-button">
+      Découvrir la boutique
+    </a>
+
+  </div>
+
+  <!-- Liste des commandes -->
+  <div
+    *ngIf="!isLoading && !errorMessage && orders.length > 0"
+    class="orders-list">
+
+    <article
+      class="order-card"
+      *ngFor="let order of orders">
+
+      <div class="order-header">
+
+        <div>
+          <span class="order-label">Commande</span>
+          <h2>{{ order.orderNumber }}</h2>
+          <p>Date : {{ order.createdAt | date:'dd/MM/yyyy à HH:mm' }}</p>
+        </div>
+
+        <div class="order-total">
+          <span>Montant total</span>
+          <strong>
+            {{ order.totalAmount }} €
+          </strong>
+        </div>
+
+      </div>
+
+      <div class="order-statuses">
+
+        <div>
+          <span>État de la commande</span>
+          <strong>{{ getOrderStatus(order.orderStatus) }}</strong>
+        </div>
+
+        <div>
+          <span>État du paiement</span>
+          <strong>{{ getPaymentStatus(order.paymentStatus) }}</strong>
+        </div>
+
+      </div>
+
+      <div class="order-products">
+
+        <h3>Produits commandés</h3>
+
+        <div
+          class="order-product"
+          *ngFor="let product of order.products">
+
+          <img
+            *ngIf="product.image"
+            [src]="product.image"
+            [alt]="product.title"
+            loading="lazy">
+
+          <div class="product-info">
+            <h4>{{ product.title }}</h4>
+            <p>Quantité : {{ product.quantity }}</p>
+            <p>Prix unitaire : {{ product.unitPrice }} €</p>
+          </div>
+
+          <strong class="product-subtotal">
+            {{ product.subtotal }} €
+          </strong>
+
+        </div>
+
+      </div>
+
+    </article>
+
+  </div>
+
+</div>

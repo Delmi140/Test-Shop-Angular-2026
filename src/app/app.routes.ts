@@ -81,6 +81,13 @@ export const routes: Routes = [
   },
 
   {
+    path: 'mes-commandes',
+    loadComponent: () =>
+      import('./pages/mes-commandes/mes-commandes.component')
+        .then(m => m.MesCommandesComponent)
+  },
+
+  {
     path: '**',
     redirectTo: 'home'
   }

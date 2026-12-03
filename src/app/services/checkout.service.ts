@@ -74,6 +74,34 @@ export interface ConfirmedOrderResponse {
 }
 
 
+export interface CustomerOrderProduct {
+  productId: string;
+  title: string;
+  image: string | null;
+  unitPrice: string;
+  quantity: number;
+  subtotal: string;
+}
+
+export interface CustomerOrder {
+  id: string;
+  orderNumber: string;
+  totalAmount: string;
+  currency: string;
+  orderStatus: string;
+  paymentStatus: string;
+  createdAt: string;
+  products: CustomerOrderProduct[];
+}
+
+export interface CustomerOrdersResponse {
+  success: boolean;
+  message: string;
+  orders: CustomerOrder[];
+}
+
+
+
 @Injectable({
   providedIn: 'root'
 })
@@ -137,6 +165,13 @@ export class CheckoutService {
           session_id: sessionId
         }
       }
+    );
+  }
+
+  getMyOrders(): Observable<CustomerOrdersResponse> {
+    return this.http.get<CustomerOrdersResponse>(
+      `${this.apiUrl}/orders/list.php`,
+      { withCredentials: true }
     );
   }
 

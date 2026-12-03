@@ -1,0 +1,174 @@
+
+.orders-page {
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 0 25px;
+  color: #222;
+}
+
+.orders-page h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.orders-intro {
+  color: #666;
+  margin-bottom: 35px;
+}
+
+.orders-list {
+  display: grid;
+  gap: 25px;
+}
+
+.order-card {
+  padding: 25px;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  background: white;
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.order-label,
+.order-total span,
+.order-statuses span {
+  display: block;
+  color: #777;
+  font-size: 14px;
+}
+
+.order-header h2 {
+  font-size: 19px;
+  overflow-wrap: anywhere;
+}
+
+.order-total {
+  text-align: right;
+}
+
+.order-total strong {
+  display: block;
+  margin-top: 8px;
+  font-size: 21px;
+}
+
+.order-statuses {
+  display: flex;
+  gap: 50px;
+  padding: 20px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.order-statuses strong {
+  display: block;
+  margin-top: 8px;
+}
+
+.order-products {
+  padding-top: 20px;
+}
+
+.order-products h3 {
+  margin-bottom: 20px;
+}
+
+.order-product {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.order-product img {
+  width: 85px;
+  height: 100px;
+  object-fit: cover;
+}
+
+.product-info {
+  flex: 1;
+}
+
+.product-info h4 {
+  margin-top: 0;
+}
+
+.product-info p {
+  margin: 5px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.product-subtotal {
+  white-space: nowrap;
+}
+
+.empty-orders {
+  padding: 50px 20px;
+  text-align: center;
+  border: 1px solid #eee;
+  border-radius: 6px;
+}
+
+.empty-orders p {
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.shop-button {
+  display: inline-block;
+  padding: 13px 22px;
+  background: #222;
+  color: white;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.shop-button:hover {
+  background: #f0c040;
+  color: #222;
+}
+
+.loading-message,
+.error-message {
+  padding: 15px;
+  margin-top: 20px;
+}
+
+.error-message {
+  color: #c62828;
+  background: #ffebee;
+  border-radius: 4px;
+}
+
+@media (max-width: 600px) {
+  .order-header {
+    flex-direction: column;
+  }
+
+  .order-total {
+    text-align: left;
+  }
+
+  .order-statuses {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .order-product {
+    flex-wrap: wrap;
+  }
+
+  .orders-page h1 {
+    font-size: 26px;
+  }
+}
