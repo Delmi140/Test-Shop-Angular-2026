@@ -32,6 +32,19 @@ export interface AuthResponse {
   user?: AuthUser;
 }
 
+export interface CustomerProfile {
+  id: string;
+  customerId: string;
+  firstName: string;
+  lastName: string;
+  email: string;
+  phone: string | null;
+  address: string;
+  city: string;
+  postalCode: string;
+  country: string;
+}
+
 @Injectable({
   providedIn: 'root'
 })
@@ -78,6 +91,13 @@ export class AuthService {
           this.currentUserSubject.next(null);
         }
       })
+    );
+  }
+
+  getProfile(): Observable<AuthResponse & { user?: CustomerProfile }> {
+    return this.http.get<AuthResponse & { user?: CustomerProfile }>(
+      `${this.apiUrl}/profile.php`,
+      { withCredentials: true }
     );
   }
 

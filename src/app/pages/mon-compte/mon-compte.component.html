@@ -1,0 +1,98 @@
+
+<div class="account-page">
+
+  <h1>Mon espace client</h1>
+  <p class="account-intro">
+    Bienvenue dans votre espace personnel.
+  </p>
+
+  <!-- Chargement -->
+  <div *ngIf="isLoading" class="loading-message">
+    Chargement de vos informations...
+  </div>
+
+  <!-- Erreur -->
+  <div *ngIf="!isLoading && errorMessage" class="error-message">
+    {{ errorMessage }}
+  </div>
+
+  <!-- Profil client -->
+  <div *ngIf="!isLoading && profile" class="account-content">
+
+    <section class="account-card">
+
+      <h2>Mes informations personnelles</h2>
+
+      <div class="profile-grid">
+
+        <div class="profile-field">
+          <span>Prénom</span>
+          <strong>{{ profile.firstName }}</strong>
+        </div>
+
+        <div class="profile-field">
+          <span>Nom</span>
+          <strong>{{ profile.lastName }}</strong>
+        </div>
+
+        <div class="profile-field">
+          <span>Adresse e-mail</span>
+          <strong>{{ profile.email }}</strong>
+        </div>
+
+        <div class="profile-field">
+          <span>Téléphone</span>
+          <strong>{{ profile.phone || 'Non renseigné' }}</strong>
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="account-card">
+
+      <h2>Mon adresse</h2>
+
+      <div class="profile-grid">
+
+        <div class="profile-field">
+          <span>Adresse</span>
+          <strong>{{ profile.address || 'Non renseignée' }}</strong>
+        </div>
+
+        <div class="profile-field">
+          <span>Ville</span>
+          <strong>{{ profile.city || 'Non renseignée' }}</strong>
+        </div>
+
+        <div class="profile-field">
+          <span>Code postal</span>
+          <strong>{{ profile.postalCode || 'Non renseigné' }}</strong>
+        </div>
+
+        <div class="profile-field">
+          <span>Pays</span>
+          <strong>{{ profile.country }}</strong>
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="account-card">
+
+      <h2>Mes commandes</h2>
+
+      <p>
+        Retrouvez ici vos commandes et leur état d'avancement.
+      </p>
+
+      <a routerLink="/mes-commandes" class="account-button">
+        Voir mes commandes
+      </a>
+
+    </section>
+
+  </div>
+
+</div>

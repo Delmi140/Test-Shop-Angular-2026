@@ -1,0 +1,94 @@
+
+.account-page {
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 0 25px;
+  color: #222;
+}
+
+.account-page h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.account-intro {
+  color: #666;
+  margin-bottom: 35px;
+}
+
+.account-content {
+  display: grid;
+  gap: 25px;
+}
+
+.account-card {
+  padding: 25px;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  background: white;
+}
+
+.account-card h2 {
+  font-size: 21px;
+  margin: 0 0 25px;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.profile-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.profile-field span {
+  color: #777;
+  font-size: 14px;
+}
+
+.profile-field strong {
+  font-size: 16px;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.account-button {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 20px;
+  background: #222;
+  color: white;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.account-button:hover {
+  background: #f0c040;
+  color: #222;
+}
+
+.loading-message,
+.error-message {
+  padding: 15px;
+  margin-top: 20px;
+}
+
+.error-message {
+  color: #c62828;
+  background: #ffebee;
+  border-radius: 4px;
+}
+
+@media (max-width: 600px) {
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .account-page h1 {
+    font-size: 26px;
+  }
+}
