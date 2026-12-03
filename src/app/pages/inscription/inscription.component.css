@@ -1,0 +1,125 @@
+
+.register-container {
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+  background: #f7f7f7;
+  box-sizing: border-box;
+}
+
+.register-card {
+  width: 100%;
+  max-width: 550px;
+  padding: 40px;
+  background: white;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  box-sizing: border-box;
+}
+
+.register-card h1 {
+  margin: 0 0 10px;
+  text-align: center;
+  font-size: 28px;
+  color: #222;
+}
+
+.register-subtitle {
+  margin-bottom: 30px;
+  text-align: center;
+  color: #777;
+  line-height: 1.5;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #333;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.form-group input:focus {
+  border-color: #222;
+}
+
+.form-group small {
+  margin-top: 6px;
+  color: #777;
+}
+
+.register-button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 10px;
+  border: none;
+  background: #222;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.register-button:hover:not(:disabled) {
+  background: #f0c040;
+  color: #222;
+}
+
+.register-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.error-message {
+  padding: 12px;
+  background: #ffebee;
+  color: #c62828;
+}
+
+.success-message {
+  padding: 12px;
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.login-link {
+  margin-top: 25px;
+  text-align: center;
+  color: #555;
+}
+
+.login-link a {
+  color: #222;
+  font-weight: bold;
+}
+
+@media (max-width: 550px) {
+  .register-card {
+    padding: 25px 20px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}

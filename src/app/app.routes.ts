@@ -60,6 +60,12 @@ export const routes: Routes = [
       import('./pages/paiement/paiement.component')
         .then(m => m.PaiementComponent)
   },
+  {
+    path: 'inscription',
+    loadComponent: () =>
+      import('./pages/inscription/inscription.component')
+        .then(m => m.InscriptionComponent)
+  },
 
   {
     path: '**',
