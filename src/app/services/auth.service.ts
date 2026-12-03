@@ -45,6 +45,12 @@ export interface CustomerProfile {
   country: string;
 }
 
+export interface ChangePasswordData {
+  currentPassword: string;
+  newPassword: string;
+  confirmPassword: string;
+}
+
 @Injectable({
   providedIn: 'root'
 })
@@ -105,6 +111,14 @@ export class AuthService {
     return this.http.post<AuthResponse>(
       `${this.apiUrl}/update-profile.php`,
       profile,
+      { withCredentials: true }
+    );
+  }
+
+  changePassword(data: ChangePasswordData): Observable<AuthResponse> {
+    return this.http.post<AuthResponse>(
+      `${this.apiUrl}/change-password.php`,
+      data,
       { withCredentials: true }
     );
   }

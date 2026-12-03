@@ -107,6 +107,38 @@
   color: #c62828;
 }
 
+.account-actions {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+}
+
+.orders-button {
+  display: inline-block;
+  padding: 14px 25px;
+  background-color: #222;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.orders-button:hover {
+  background-color: #f0c040;
+  color: #222;
+}
+
+.password-section {
+  margin-top: 30px;
+}
+
+.form-field small {
+  display: block;
+  margin-top: 6px;
+  color: #777;
+  font-size: 12px;
+}
+
 @media (max-width: 600px) {
   .profile-grid {
     grid-template-columns: 1fr;
