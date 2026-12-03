@@ -144,6 +144,55 @@
       Panier
     </a>
 
+
+    <!-- ESPACE CLIENT -->
+    <ng-container *ngIf="currentUser$ | async as user; else guestMenu">
+
+      <span class="user-greeting" (mouseenter)="closeMenus()">
+        Bonjour {{ user.firstName }}
+      </span>
+
+      <a
+        routerLink="/mon-compte"
+        routerLinkActive="active"
+        (mouseenter)="closeMenus()">
+        Mon compte
+      </a>
+
+      <button
+        type="button"
+        class="logout-button"
+        (mouseenter)="closeMenus()"
+        (click)="logout()"
+        [disabled]="isLoggingOut">
+
+        {{ isLoggingOut ? 'Déconnexion...' : 'Déconnexion' }}
+
+      </button>
+
+    </ng-container>
+
+    <!-- VISITEUR NON CONNECTÉ -->
+    <ng-template #guestMenu>
+
+      <a
+        routerLink="/connexion"
+        routerLinkActive="active"
+        (mouseenter)="closeMenus()">
+        Connexion
+      </a>
+
+      <a
+        routerLink="/inscription"
+        routerLinkActive="active"
+        (mouseenter)="closeMenus()">
+        Inscription
+      </a>
+
+    </ng-template>
+
+    
+
   </nav>
 
 </header>

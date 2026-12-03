@@ -4,13 +4,16 @@ import { Component, OnInit } from '@angular/core';
 import {
   RouterOutlet,
   RouterLink,
-  RouterLinkActive
+  RouterLinkActive,
+  Router
 } from '@angular/router';
 
 import { CommonModule } from '@angular/common';
+import { Observable } from 'rxjs';
 
 import { Product } from './models/product.model';
 import { ProductService } from './services/product.service';
+import { AuthService, AuthUser } from './services/auth.service';
 
 type Category = {
   name: string;
@@ -32,6 +35,11 @@ type Category = {
 export class AppComponent implements OnInit {
 
   title = 'my-shop-angular-2026';
+
+  // Utilisateur connecté
+  currentUser$!: Observable<AuthUser | null>;
+
+  isLoggingOut = false;
 
   // Images du menu Homme
   hommeLeftImage = '';
@@ -73,11 +81,24 @@ export class AppComponent implements OnInit {
   ];
 
   constructor(
-    private productService: ProductService
-  ) {}
+    private productService: ProductService,
+    private authService: AuthService,
+    private router: Router
+  ) {
+    this.currentUser$ = this.authService.currentUser$;
+  }
 
   ngOnInit(): void {
 
+    // Vérifier si un utilisateur possède déjà une session PHP
+    this.authService.checkSession().subscribe({
+      next: () => {},
+      error: () => {
+        // Aucun utilisateur connecté
+      }
+    });
+
+    // Charger les images des menus
     this.productService.getProducts().subscribe({
 
       next: (products: Product[]) => {
@@ -103,7 +124,7 @@ export class AppComponent implements OnInit {
           console.warn('Produit Homme ID 115 introuvable');
         }
 
-        // Images Femme : IDs 153 et 103
+        // Images Femme : IDs 153 et 79
         const femmeProduct153 = products.find(
           product => String(product.id) === '153'
         );
@@ -137,16 +158,45 @@ export class AppComponent implements OnInit {
 
   }
 
+  // Ouvrir le menu Homme
   openHommeMenu(): void {
     this.activeMenu = 'homme';
   }
 
+  // Ouvrir le menu Femme
   openFemmeMenu(): void {
     this.activeMenu = 'femme';
   }
 
+  // Fermer les menus
   closeMenus(): void {
     this.activeMenu = null;
+  }
+
+  // Déconnexion
+  logout(): void {
+
+    if (this.isLoggingOut) {
+      return;
+    }
+
+    this.isLoggingOut = true;
+
+    this.authService.logout().subscribe({
+
+      next: () => {
+        this.isLoggingOut = false;
+        this.closeMenus();
+        this.router.navigate(['/home']);
+      },
+
+      error: (error) => {
+        console.error('Erreur de déconnexion :', error);
+        this.isLoggingOut = false;
+      }
+
+    });
+
   }
 
 }

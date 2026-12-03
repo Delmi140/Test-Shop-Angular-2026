@@ -123,6 +123,38 @@ main {
   width: 100%;
 }
 
+/* ESPACE CLIENT */
+
+.user-greeting {
+  color: white;
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+.logout-button {
+  padding: 8px 13px;
+  border: 1px solid white;
+  background: transparent;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.logout-button:hover:not(:disabled) {
+  background: #f0c040;
+  border-color: #f0c040;
+  color: #222;
+}
+
+.logout-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.navbar a {
+  white-space: nowrap;
+}
+
 /* PETITS ÉCRANS */
 @media (max-width: 768px) {
 
@@ -145,5 +177,14 @@ main {
   .menu-image {
     height: 200px;
   }
+
+  .user-greeting {
+    font-size: 14px;
+  }
+
+  .logout-button {
+    font-size: 14px;
+  }
+
 
 }
