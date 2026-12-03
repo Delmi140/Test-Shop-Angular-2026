@@ -16,13 +16,9 @@
   margin-bottom: 35px;
 }
 
-.account-content {
-  display: grid;
-  gap: 25px;
-}
-
 .account-card {
   padding: 25px;
+  margin-bottom: 25px;
   border: 1px solid #e5e5e5;
   border-radius: 6px;
   background: white;
@@ -39,48 +35,76 @@
   gap: 25px;
 }
 
-.profile-field {
+.form-field {
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
 
-.profile-field span {
-  color: #777;
+.form-field label {
   font-size: 14px;
+  color: #555;
 }
 
-.profile-field strong {
-  font-size: 16px;
-  font-weight: 500;
-  overflow-wrap: anywhere;
+.form-field input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 15px;
+  outline: none;
 }
 
-.account-button {
-  display: inline-block;
-  margin-top: 15px;
-  padding: 12px 20px;
+.form-field input:focus {
+  border-color: #222;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+.save-container {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.save-button {
+  padding: 14px 25px;
   background: #222;
   color: white;
-  text-decoration: none;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
   transition: background-color 0.3s;
 }
 
-.account-button:hover {
+.save-button:hover:not(:disabled) {
   background: #f0c040;
   color: #222;
 }
 
-.loading-message,
-.error-message {
+.save-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.success-message,
+.error-message,
+.loading-message {
   padding: 15px;
-  margin-top: 20px;
+  margin: 20px 0;
+  border-radius: 4px;
+}
+
+.success-message {
+  background: #e8f5e9;
+  color: #2e7d32;
 }
 
 .error-message {
-  color: #c62828;
   background: #ffebee;
-  border-radius: 4px;
+  color: #c62828;
 }
 
 @media (max-width: 600px) {
@@ -88,7 +112,19 @@
     grid-template-columns: 1fr;
   }
 
+  .full-width {
+    grid-column: auto;
+  }
+
   .account-page h1 {
     font-size: 26px;
+  }
+
+  .save-container {
+    justify-content: stretch;
+  }
+
+  .save-button {
+    width: 100%;
   }
 }

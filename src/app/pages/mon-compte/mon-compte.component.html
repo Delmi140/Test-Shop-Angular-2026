@@ -2,8 +2,9 @@
 <div class="account-page">
 
   <h1>Mon espace client</h1>
+
   <p class="account-intro">
-    Bienvenue dans votre espace personnel.
+    Gérez vos informations personnelles et votre adresse de livraison.
   </p>
 
   <!-- Chargement -->
@@ -11,88 +12,139 @@
     Chargement de vos informations...
   </div>
 
-  <!-- Erreur -->
-  <div *ngIf="!isLoading && errorMessage" class="error-message">
-    {{ errorMessage }}
-  </div>
+  <!-- Profil -->
+  <div *ngIf="!isLoading && profile">
 
-  <!-- Profil client -->
-  <div *ngIf="!isLoading && profile" class="account-content">
+    <form
+      #profileForm="ngForm"
+      (ngSubmit)="saveProfile()">
 
-    <section class="account-card">
+      <!-- Informations personnelles -->
+      <section class="account-card">
 
-      <h2>Mes informations personnelles</h2>
+        <h2>Mes informations personnelles</h2>
 
-      <div class="profile-grid">
+        <div class="profile-grid">
 
-        <div class="profile-field">
-          <span>Prénom</span>
-          <strong>{{ profile.firstName }}</strong>
+          <div class="form-field">
+            <label for="firstName">Prénom</label>
+            <input
+              id="firstName"
+              type="text"
+              name="firstName"
+              [(ngModel)]="profile.firstName"
+              required>
+          </div>
+
+          <div class="form-field">
+            <label for="lastName">Nom</label>
+            <input
+              id="lastName"
+              type="text"
+              name="lastName"
+              [(ngModel)]="profile.lastName"
+              required>
+          </div>
+
+          <div class="form-field">
+            <label for="email">Adresse e-mail</label>
+            <input
+              id="email"
+              type="email"
+              name="email"
+              [(ngModel)]="profile.email"
+              required
+              email>
+          </div>
+
+          <div class="form-field">
+            <label for="phone">Téléphone</label>
+            <input
+              id="phone"
+              type="tel"
+              name="phone"
+              [(ngModel)]="profile.phone">
+          </div>
+
         </div>
 
-        <div class="profile-field">
-          <span>Nom</span>
-          <strong>{{ profile.lastName }}</strong>
+      </section>
+
+      <!-- Adresse -->
+      <section class="account-card">
+
+        <h2>Mon adresse de livraison</h2>
+
+        <div class="profile-grid">
+
+          <div class="form-field full-width">
+            <label for="address">Adresse</label>
+            <input
+              id="address"
+              type="text"
+              name="address"
+              [(ngModel)]="profile.address">
+          </div>
+
+          <div class="form-field">
+            <label for="city">Ville</label>
+            <input
+              id="city"
+              type="text"
+              name="city"
+              [(ngModel)]="profile.city">
+          </div>
+
+          <div class="form-field">
+            <label for="postalCode">Code postal</label>
+            <input
+              id="postalCode"
+              type="text"
+              name="postalCode"
+              [(ngModel)]="profile.postalCode">
+          </div>
+
+          <div class="form-field">
+            <label for="country">Pays</label>
+            <input
+              id="country"
+              type="text"
+              name="country"
+              [(ngModel)]="profile.country"
+              required>
+          </div>
+
         </div>
 
-        <div class="profile-field">
-          <span>Adresse e-mail</span>
-          <strong>{{ profile.email }}</strong>
-        </div>
+      </section>
 
-        <div class="profile-field">
-          <span>Téléphone</span>
-          <strong>{{ profile.phone || 'Non renseigné' }}</strong>
-        </div>
-
-      </div>
-
-    </section>
-
-    <section class="account-card">
-
-      <h2>Mon adresse</h2>
-
-      <div class="profile-grid">
-
-        <div class="profile-field">
-          <span>Adresse</span>
-          <strong>{{ profile.address || 'Non renseignée' }}</strong>
-        </div>
-
-        <div class="profile-field">
-          <span>Ville</span>
-          <strong>{{ profile.city || 'Non renseignée' }}</strong>
-        </div>
-
-        <div class="profile-field">
-          <span>Code postal</span>
-          <strong>{{ profile.postalCode || 'Non renseigné' }}</strong>
-        </div>
-
-        <div class="profile-field">
-          <span>Pays</span>
-          <strong>{{ profile.country }}</strong>
-        </div>
-
-      </div>
-
-    </section>
-
-    <section class="account-card">
-
-      <h2>Mes commandes</h2>
-
-      <p>
-        Retrouvez ici vos commandes et leur état d'avancement.
+      <!-- Messages -->
+      <p *ngIf="successMessage" class="success-message">
+        {{ successMessage }}
       </p>
 
-      <a routerLink="/mes-commandes" class="account-button">
-        Voir mes commandes
-      </a>
+      <p *ngIf="errorMessage" class="error-message">
+        {{ errorMessage }}
+      </p>
 
-    </section>
+      <!-- Bouton -->
+      <div class="save-container">
+        <button
+          type="submit"
+          class="save-button"
+          [disabled]="profileForm.invalid || isSaving">
+
+          {{ isSaving ? 'Enregistrement...' : 'Enregistrer mes modifications' }}
+
+        </button>
+      </div>
+
+    </form>
 
   </div>
+
+  <p *ngIf="!isLoading && errorMessage && !profile" class="error-message">
+    {{ errorMessage }}
+  </p>
 
 </div>

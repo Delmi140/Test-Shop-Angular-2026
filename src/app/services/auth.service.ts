@@ -101,6 +101,14 @@ export class AuthService {
     );
   }
 
+  updateProfile(profile: CustomerProfile): Observable<AuthResponse> {
+    return this.http.post<AuthResponse>(
+      `${this.apiUrl}/update-profile.php`,
+      profile,
+      { withCredentials: true }
+    );
+  }
+
   logout(): Observable<AuthResponse> {
     return this.http.post<AuthResponse>(
       `${this.apiUrl}/logout.php`,
