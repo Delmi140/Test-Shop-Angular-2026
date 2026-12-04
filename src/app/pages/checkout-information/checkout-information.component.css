@@ -152,6 +152,16 @@
   border-radius: 4px;
 }
 
+.account-message {
+  color: #267a45;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+form.loading {
+  opacity: 0.7;
+}
+
 
 
 @media (max-width: 800px) {

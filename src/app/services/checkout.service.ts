@@ -118,18 +118,31 @@ export class CheckoutService {
     );
   }
 
+  
   createOrder(
-    customerId: string,
-    totalAmount: number
+    totalAmount: number,
+    customerId?: string
   ): Observable<OrderResponse> {
+
+    const body: {
+      totalAmount: number;
+      customerId?: string;
+    } = {
+      totalAmount
+    };
+
+    if (customerId) {
+      body.customerId = customerId;
+    }
+
     return this.http.post<OrderResponse>(
       `${this.apiUrl}/orders/create.php`,
-      {
-        customerId,
-        totalAmount
-      }
+      body,
+      { withCredentials: true }
     );
+
   }
+
 
   addOrderItems(
     orderId: string,

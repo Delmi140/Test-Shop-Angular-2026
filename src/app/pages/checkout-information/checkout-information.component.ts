@@ -1,13 +1,15 @@
 
-import { Component } from '@angular/core';
+import { Component, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 
 import { firstValueFrom } from 'rxjs';
+import { HttpErrorResponse } from '@angular/common/http';
 
 import { CartService } from '../../services/cart.service';
 import { CheckoutService } from '../../services/checkout.service';
+import { AuthService } from '../../services/auth.service';
 
 @Component({
   selector: 'app-checkout-information',
@@ -16,12 +18,16 @@ import { CheckoutService } from '../../services/checkout.service';
   templateUrl: './checkout-information.component.html',
   styleUrl: './checkout-information.component.css'
 })
-export class CheckoutInformationComponent {
+export class CheckoutInformationComponent implements OnInit {
 
   cartItems$ = this.cartService.cart$;
   total$ = this.cartService.total$;
 
   isLoading = false;
+  isProfileLoading = true;
+
+  isLoggedIn = false;
+
   errorMessage = '';
   successMessage = '';
 
@@ -41,8 +47,55 @@ export class CheckoutInformationComponent {
 
   constructor(
     private cartService: CartService,
-    private checkoutService: CheckoutService
+    private checkoutService: CheckoutService,
+    private authService: AuthService
   ) {}
+
+  // Récupérer les informations du client connecté
+  ngOnInit(): void {
+
+    this.authService.getProfile().subscribe({
+
+      next: response => {
+
+        if (response.success && response.user) {
+
+          this.isLoggedIn = true;
+
+          this.customer.firstName = response.user.firstName;
+          this.customer.lastName = response.user.lastName;
+          this.customer.email = response.user.email;
+          this.customer.phone = response.user.phone || '';
+          this.customer.address = response.user.address || '';
+          this.customer.city = response.user.city || '';
+          this.customer.postalCode = response.user.postalCode || '';
+          this.customer.country = response.user.country || 'France';
+
+        }
+
+        this.isProfileLoading = false;
+
+      },
+
+      error: error => {
+
+        // Un visiteur non connecté peut continuer sa commande
+        if (error instanceof HttpErrorResponse && error.status === 401) {
+          this.isLoggedIn = false;
+        } else {
+          console.error(
+            'Erreur lors de la récupération du profil :',
+            error
+          );
+        }
+
+        this.isProfileLoading = false;
+
+      }
+
+    });
+
+  }
 
   async submitForm(): Promise<void> {
 
@@ -64,24 +117,58 @@ export class CheckoutInformationComponent {
         throw new Error('Votre panier est vide.');
       }
 
-      // 2. Enregistrer le client
-      const customerResponse = await firstValueFrom(
-        this.checkoutService.createCustomer(this.customer)
-      );
+      // 2. Vérifier la session avant de créer la commande
+      try {
 
-      if (!customerResponse.success || !customerResponse.customerId) {
-        throw new Error(
-          customerResponse.message || 'Impossible d’enregistrer le client.'
+        const sessionResponse = await firstValueFrom(
+          this.authService.checkSession()
         );
+
+        this.isLoggedIn = sessionResponse.success && !!sessionResponse.user;
+
+      } catch (error) {
+
+        if (error instanceof HttpErrorResponse && error.status === 401) {
+          this.isLoggedIn = false;
+        } else {
+          throw error;
+        }
+
       }
 
-      // 3. Créer la commande
-      const orderResponse = await firstValueFrom(
-        this.checkoutService.createOrder(
-          customerResponse.customerId,
-          totalAmount
-        )
-      );
+      let orderResponse;
+
+      // 3. Créer ou retrouver le client
+      if (this.isLoggedIn) {
+
+        // Client connecté : le PHP récupère son identifiant
+        // directement depuis sa session sécurisée.
+        orderResponse = await firstValueFrom(
+          this.checkoutService.createOrder(totalAmount)
+        );
+
+      } else {
+
+        // Client invité : enregistrer ou retrouver ses coordonnées
+        const customerResponse = await firstValueFrom(
+          this.checkoutService.createCustomer(this.customer)
+        );
+
+        if (!customerResponse.success || !customerResponse.customerId) {
+          throw new Error(
+            customerResponse.message || 'Impossible d’enregistrer le client.'
+          );
+        }
+
+        // Créer la commande du client invité
+        orderResponse = await firstValueFrom(
+          this.checkoutService.createOrder(
+            totalAmount,
+            customerResponse.customerId
+          )
+        );
+
+      }
 
       if (
         !orderResponse.success ||
@@ -147,5 +234,7 @@ export class CheckoutInformationComponent {
       this.isLoading = false;
 
     }
+
   }
+
 }

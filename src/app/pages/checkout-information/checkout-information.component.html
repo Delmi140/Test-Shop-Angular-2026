@@ -6,11 +6,25 @@
     <div class="checkout-header">
       <h1>Informations de contact</h1>
       <p>Veuillez renseigner vos coordonnées pour la livraison.</p>
+
+      <!-- Chargement du profil -->
+      <p *ngIf="isProfileLoading">
+        Récupération de vos informations...
+      </p>
+
+      <!-- Message pour le client connecté -->
+      <p *ngIf="isLoggedIn" class="account-message">
+        Vos informations ont été récupérées depuis votre compte.
+      </p>
     </div>
 
-    <form #checkoutForm="ngForm" (ngSubmit)="submitForm()">
+    <form
+      #checkoutForm="ngForm"
+      (ngSubmit)="submitForm()"
+      [class.loading]="isProfileLoading">
 
       <div class="form-section">
+
         <h2>Coordonnées personnelles</h2>
 
         <div class="form-row">
@@ -127,9 +141,11 @@
       <button
         type="submit"
         class="payment-button"
-        [disabled]="checkoutForm.invalid || isLoading">
+        [disabled]="checkoutForm.invalid || isLoading || isProfileLoading">
 
-        {{ isLoading ? 'Enregistrement en cours...' : 'Continuer vers le paiement' }}
+        {{ isLoading
+          ? 'Enregistrement en cours...'
+          : 'Continuer vers le paiement' }}
 
       </button>
 
@@ -144,12 +160,12 @@
     </p>
 
     <p *ngIf="orderNumber">
-      Numéro de commande : <strong>{{ orderNumber }}</strong>
+      Numéro de commande :
+      <strong>{{ orderNumber }}</strong>
     </p>
 
   </div>
 
-  
   <aside class="checkout-right">
 
     <h2>Votre commande</h2>
@@ -167,6 +183,7 @@
             [alt]="item.product.title">
 
           <div class="checkout-product-info">
+
             <h3>{{ item.product.title }}</h3>
 
             <p>Quantité : {{ item.quantity }}</p>
@@ -174,6 +191,7 @@
             <p>
               {{ item.product.price * item.quantity | currency:'EUR' }}
             </p>
+
           </div>
 
         </div>
@@ -195,6 +213,4 @@
 
   </aside>
 
-
 </section>
-
