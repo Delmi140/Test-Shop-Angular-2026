@@ -1,0 +1,65 @@
+
+.confirmation-page {
+  min-height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  background-color: #f7f7f7;
+}
+
+.confirmation-card {
+  width: 100%;
+  max-width: 550px;
+  padding: 45px 35px;
+  background-color: white;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.confirmation-card h1 {
+  font-size: 25px;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.confirmation-card p {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.confirmation-icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #e4f5e9;
+  color: #267a45;
+  border-radius: 50%;
+  font-size: 35px;
+  font-weight: bold;
+}
+
+.error-icon {
+  background-color: #fde8e8;
+  color: #c62828;
+}
+
+.confirmation-button {
+  display: inline-block;
+  padding: 14px 28px;
+  background-color: #222;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.confirmation-button:hover {
+  background-color: #f0c040;
+  color: #222;
+}

@@ -137,4 +137,13 @@ export class AuthService {
     );
   }
 
+  verifyEmail(token: string): Observable<AuthResponse> {
+    return this.http.get<AuthResponse>(
+      `${this.apiUrl}/verify-email.php`,
+      {
+        params: { token }
+      }
+    );
+  }
+
 }

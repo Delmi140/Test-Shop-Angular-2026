@@ -1,0 +1,37 @@
+
+<section class="confirmation-page">
+
+  <div class="confirmation-card">
+
+    <div *ngIf="isLoading" class="confirmation-loading">
+      <h1>Confirmation en cours...</h1>
+      <p>Nous vérifions votre adresse e-mail.</p>
+    </div>
+
+    <div *ngIf="!isLoading && isSuccess" class="confirmation-success">
+      <div class="confirmation-icon">✓</div>
+
+      <h1>Adresse e-mail confirmée !</h1>
+
+      <p>{{ message }}</p>
+
+      <a routerLink="/connexion" class="confirmation-button">
+        Se connecter
+      </a>
+    </div>
+
+    <div *ngIf="!isLoading && !isSuccess" class="confirmation-error">
+      <div class="confirmation-icon error-icon">!</div>
+
+      <h1>Confirmation impossible</h1>
+
+      <p>{{ message }}</p>
+
+      <a routerLink="/connexion" class="confirmation-button">
+        Retour à la connexion
+      </a>
+    </div>
+
+  </div>
+
+</section>

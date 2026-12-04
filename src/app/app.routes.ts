@@ -1,4 +1,5 @@
 import { Routes } from '@angular/router';
+import { ConfirmationEmailComponent } from './pages/confirmation-email/confirmation-email.component';
 
 export const routes: Routes = [
 
@@ -85,6 +86,11 @@ export const routes: Routes = [
     loadComponent: () =>
       import('./pages/mes-commandes/mes-commandes.component')
         .then(m => m.MesCommandesComponent)
+  },
+
+  {
+    path: 'confirmation-email',
+    component: ConfirmationEmailComponent
   },
 
   {
