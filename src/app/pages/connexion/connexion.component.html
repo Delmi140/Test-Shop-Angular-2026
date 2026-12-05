@@ -36,6 +36,12 @@
           autocomplete="current-password">
       </div>
 
+      <div class="forgot-password-link">
+        <a routerLink="/mot-de-passe-oublie">
+          Mot de passe oublié ?
+        </a>
+      </div>
+
       <p class="error-message" *ngIf="errorMessage">
         {{ errorMessage }}
       </p>

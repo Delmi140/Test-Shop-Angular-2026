@@ -95,6 +95,23 @@
   font-weight: bold;
 }
 
+.forgot-password-link {
+  text-align: right;
+  margin-top: -10px;
+  margin-bottom: 20px;
+}
+
+.forgot-password-link a {
+  color: #555;
+  font-size: 14px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.forgot-password-link a:hover {
+  color: #f0c040;
+}
+
 @media (max-width: 550px) {
   .login-card {
     padding: 25px 20px;

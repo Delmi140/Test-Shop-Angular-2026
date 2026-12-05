@@ -146,4 +146,24 @@ export class AuthService {
     );
   }
 
+
+  requestPasswordReset(email: string): Observable<AuthResponse> {
+    return this.http.post<AuthResponse>(
+      `${this.apiUrl}/forgot-password.php`,
+      { email }
+    );
+  }
+
+  resetPassword(data: {
+    token: string;
+    newPassword: string;
+    confirmPassword: string;
+  }): Observable<AuthResponse> {
+    return this.http.post<AuthResponse>(
+      `${this.apiUrl}/reset-password.php`,
+      data
+    );
+  }
+
+
 }
