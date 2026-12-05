@@ -141,8 +141,18 @@ export class CheckoutInformationComponent implements OnInit {
       // 3. Créer ou retrouver le client
       if (this.isLoggedIn) {
 
-        // Client connecté : le PHP récupère son identifiant
-        // directement depuis sa session sécurisée.
+        // Mettre à jour les coordonnées du client connecté
+        const customerResponse = await firstValueFrom(
+          this.checkoutService.createCustomer(this.customer)
+        );
+
+        if (!customerResponse.success) {
+          throw new Error(
+            customerResponse.message || 'Impossible de mettre à jour vos coordonnées.'
+          );
+        }
+
+        // Créer la commande associée au compte connecté
         orderResponse = await firstValueFrom(
           this.checkoutService.createOrder(totalAmount)
         );

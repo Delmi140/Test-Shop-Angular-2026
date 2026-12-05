@@ -114,7 +114,8 @@ export class CheckoutService {
   createCustomer(customer: Customer): Observable<CustomerResponse> {
     return this.http.post<CustomerResponse>(
       `${this.apiUrl}/customers/create.php`,
-      customer
+      customer,
+      { withCredentials: true }
     );
   }
 
