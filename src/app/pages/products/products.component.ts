@@ -52,9 +52,19 @@ export class ProductsComponent implements OnInit {
 
           const genderParam = params.get('gender');
           const categoryParam = params.get('category');
+          const typesParam = params.get('types');
+          const excludeParam = params.get('exclude');
 
           const genders = genderParam
             ? genderParam.split(',').map(g => g.trim().toLowerCase())
+            : [];
+
+          const includedTypes = typesParam
+            ? typesParam.split(',').map(t => t.trim().toLowerCase())
+            : [];
+
+          const excludedTypes = excludeParam
+            ? excludeParam.split(',').map(t => t.trim().toLowerCase())
             : [];
 
           this.products = data.filter(product => {
@@ -73,11 +83,16 @@ export class ProductsComponent implements OnInit {
             const category = this.categories
               .find(c => c.slug === categoryParam);
 
-            const categoryMatch =
-              !categoryParam ||
-              (category?.types.includes(productType) ?? false);
+            const categoryMatch = includedTypes.length > 0
+              ? includedTypes.includes(productType)
+              : (
+                  !categoryParam ||
+                  (category?.types.includes(productType) ?? false)
+                );
 
-            return genderMatch && categoryMatch;
+            const excludedTypeMatch = !excludedTypes.includes(productType);
+
+            return genderMatch && categoryMatch && excludedTypeMatch;
 
           });
 

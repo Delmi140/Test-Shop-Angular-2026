@@ -1,11 +1,433 @@
 
+<main class="home-page">
 
-<main>
+  <section class="hero-carousel">
 
-    <body>
-        <h2>Bienvenue sur notre boutique en ligne !</h2>
-        <p>Découvrez nos produits et faites vos achats en toute simplicité.</p>
-    </body>
+    <!-- SLIDE 1 : COLLECTION MANTEAUX -->
+    <div class="carousel-slide slide-manteaux" *ngIf="currentSlide === 0">
 
-  
+      <video
+        #heroVideo
+        class="hero-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto"
+        (canplay)="playVideo($event)">
+        <source src="assets/videos/manteaux-demo.mp4" type="video/mp4">
+      </video>
+
+      <div class="slide-overlay"></div>
+
+      <div class="slide-content">
+        <h1>Découvrez notre collection de manteaux</h1>
+
+        <p>
+          Trouvez le manteau idéal pour affronter chaque saison
+          avec style et élégance.
+        </p>
+
+        <a
+            [routerLink]="['/products']"
+            [queryParams]="{ category: 'vestes', gender: 'male,female,unisex' }"
+            class="hero-button">
+            Découvrir nos manteaux
+        </a>
+      </div>
+
+    </div>
+
+    <!-- SLIDE 2 : PRÉSENTATION DE LA BOUTIQUE -->
+    <div class="carousel-slide slide-presentation" *ngIf="currentSlide === 1">
+
+      <div class="slide-image">
+        <img
+            *ngIf="product157"
+            [src]="product157.mainImage"
+            [alt]="product157.title">
+      </div>
+
+      <div class="slide-content">
+        <h1>MY GOOD SHOP</h1>
+
+        <p>
+          My Good Shop est une boutique en ligne pour homme et femme
+          qui propose une large gamme de vêtements habillés et
+          décontractés, ainsi que des chaussures et accessoires
+          pour tous les styles.
+        </p>
+
+        <a routerLink="/products" class="hero-button">
+          Découvrir tous nos produits
+        </a>
+      </div>
+
+    </div>
+
+    <!-- SLIDE 3 : FIDÉLITÉ -->
+    <div class="carousel-slide slide-fidelite" *ngIf="currentSlide === 2">
+
+      <div class="slide-image">
+        <img
+            *ngIf="product80"
+            [src]="product80.mainImage"
+            [alt]="product80.title">
+      </div>
+
+      <div class="slide-content loyalty-content">
+
+        <h1>MY GOOD SHOP FIDÉLITÉ</h1>
+
+        <h2>
+          Rejoignez MY GOOD SHOP et profitez d’avantages exclusifs
+          sur vos achats
+        </h2>
+
+        <div class="loyalty-steps">
+
+          <div class="loyalty-step">
+            <span>1</span>
+            <p>Inscrivez-vous gratuitement</p>
+          </div>
+
+          <div class="loyalty-step">
+            <span>2</span>
+            <p>Confirmez l’e-mail de bienvenue</p>
+          </div>
+
+          <div class="loyalty-step">
+            <span>3</span>
+            <p>Commencez immédiatement à bénéficier de vos avantages</p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- FLÈCHES DE NAVIGATION -->
+    <button
+      type="button"
+      class="carousel-arrow previous"
+      (click)="previousSlide()"
+      aria-label="Slide précédent">
+      &#10094;
+    </button>
+
+    <button
+      type="button"
+      class="carousel-arrow next"
+      (click)="nextSlide()"
+      aria-label="Slide suivant">
+      &#10095;
+    </button>
+
+    <!-- INDICATEURS -->
+    <div class="carousel-indicators">
+
+      <button
+        type="button"
+        *ngFor="let slide of [0, 1, 2]"
+        [class.active]="currentSlide === slide"
+        (click)="goToSlide(slide)"
+        [attr.aria-label]="'Afficher le slide ' + (slide + 1)">
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- SECTION 2 : NOUVEAUTÉS -->
+    <section class="new-products-section">
+
+    
+
+    <div class="new-products-grid">
+
+        <a
+        class="new-product-card"
+        *ngFor="let product of featuredProducts"
+        [routerLink]="[
+            '/product',
+            createSlug(product.title),
+            product.id
+        ]">
+
+        <div class="new-product-image">
+            <img
+            [src]="product.mainImage"
+            [alt]="product.title">
+        </div>
+
+        <p class="new-product-label">NOUVEAU</p>
+
+        <h3>{{ product.title }}</h3>
+
+        <p class="new-product-price">
+            <strong>{{ product.price }} €</strong>
+        </p>
+
+        </a>
+
+    </div>
+
+    </section>
+
+    
+    <!-- SECTION 3 : NOS PULLS -->
+    <section class="pulls-section">
+
+    <div class="pulls-images">
+
+        <!-- Première photo du produit 15 -->
+        <div class="pulls-image">
+        <img
+            *ngIf="product15"
+            [src]="product15.mainImage"
+            [alt]="product15.title">
+        </div>
+
+        <!-- Troisième photo du diaporama du produit 15 -->
+        <div class="pulls-image">
+        <img
+            *ngIf="product15 && product15.otherImages.length > 2"
+            [src]="product15.otherImages[2]"
+            [alt]="product15.title">
+        </div>
+
+    </div>
+
+    <!-- TEXTE SUPERPOSÉ SUR LA PREMIÈRE PHOTO -->
+    <div class="pulls-content">
+
+        <h2>Nos Pulls</h2>
+
+        <p class="pulls-subtitle">
+        des mailles chaudes et des textures douces.
+        </p>
+
+        <p class="pulls-description">
+        Des pulls indispensables à votre garde-robe.
+        </p>
+
+        <a
+        [routerLink]="['/products']"
+        [queryParams]="{
+            category: 'pulls',
+            gender: 'male,female,unisex'
+        }"
+        class="pulls-button">
+        Découvrir nos pulls
+        </a>
+
+    </div>
+
+    </section>
+
+
+    <!-- SECTION 4 : SÉLECTION DE PRODUITS -->
+    <section class="new-products-section">
+
+    <div class="new-products-grid">
+
+        <a
+        class="new-product-card"
+        *ngFor="let product of section4Products"
+        [routerLink]="[
+            '/product',
+            createSlug(product.title),
+            product.id
+        ]">
+
+        <div class="new-product-image">
+            <img
+            [src]="product.mainImage"
+            [alt]="product.title">
+        </div>
+
+        <p class="new-product-label">À DÉCOUVRIR</p>
+
+        <h3>{{ product.title }}</h3>
+
+        <p class="new-product-price">
+            <strong>{{ product.price }} €</strong>
+        </p>
+
+        </a>
+
+    </div>
+
+    </section>
+
+
+    <!-- SECTION 5 : NOS T-SHIRTS -->
+    <section class="pulls-section tshirts-section">
+
+    <div class="pulls-images">
+
+        <!-- Photo principale du produit 75 -->
+        <div class="pulls-image">
+        <img
+            *ngIf="product75"
+            [src]="product75.mainImage"
+            [alt]="product75.title">
+        </div>
+
+        <!-- Sixième photo du diaporama du produit 75 -->
+        <div class="pulls-image">
+        <img
+            *ngIf="product75 && product75.otherImages.length > 5"
+            [src]="product75.otherImages[5]"
+            [alt]="product75.title">
+        </div>
+
+    </div>
+
+    <!-- TEXTE SUPERPOSÉ SUR LA PREMIÈRE PHOTO -->
+    <div class="pulls-content">
+
+        <h2>Nos T-shirts</h2>
+
+        <p class="pulls-subtitle">
+        Des essentiels intemporels pour affirmer votre style.
+        </p>
+
+        <p class="pulls-description">
+        Découvrez des T-shirts confortables et faciles à porter au quotidien.
+        </p>
+
+        <a
+        [routerLink]="['/products']"
+        [queryParams]="{
+            category: 't-shirts',
+            gender: 'male,female,unisex'
+        }"
+        class="pulls-button">
+        Découvrir nos T-shirts
+        </a>
+
+    </div>
+
+    </section>
+
+
+    <!-- SECTION 6 : SÉLECTION DE PRODUITS -->
+    <section class="new-products-section">
+
+    <div class="new-products-grid">
+
+        <a
+        class="new-product-card"
+        *ngFor="let product of section6Products"
+        [routerLink]="[
+            '/product',
+            createSlug(product.title),
+            product.id
+        ]">
+
+        <div class="new-product-image">
+            <img
+            [src]="product.mainImage"
+            [alt]="product.title">
+        </div>
+
+        <p class="new-product-label">À DÉCOUVRIR</p>
+
+        <h3>{{ product.title }}</h3>
+
+        <p class="new-product-price">
+            <strong>{{ product.price }} €</strong>
+        </p>
+
+        </a>
+
+    </div>
+
+    </section>
+
+    
+    <!-- SECTION 7 : NOTRE BOUTIQUE -->
+    <section class="boutique-section">
+
+    <h2 class="boutique-title">Nos collections</h2>
+
+    <div class="boutique-grid">
+
+        
+        <!-- CARTE 1 : FEMME -->
+        <div class="boutique-card">
+
+        <div class="boutique-image">
+            <img
+            *ngIf="product170 && product170.otherImages.length > 2"
+            [src]="product170.otherImages[2]"
+            [alt]="product170.title">
+        </div>
+
+        <a
+            [routerLink]="['/products']"
+            [queryParams]="{
+            gender: 'female,unisex',
+            exclude: 'hat,belt,socks,bag,shoe'
+            }"
+            class="boutique-button">
+            Découvrir la collection Femme
+        </a>
+
+        </div>
+
+        <!-- CARTE 2 : HOMME -->
+        <div class="boutique-card">
+
+        <div class="boutique-image">
+            <img
+            *ngIf="product115 && product115.otherImages.length > 1"
+            [src]="product115.otherImages[1]"
+            [alt]="product115.title">
+        </div>
+
+        <a
+            [routerLink]="['/products']"
+            [queryParams]="{
+            gender: 'male,unisex',
+            exclude: 'hat,belt,socks,bag,shoe'
+            }"
+            class="boutique-button">
+            Découvrir la collection Homme
+        </a>
+
+        </div>
+
+        <!-- CARTE 3 : ACCESSOIRES -->
+        <div class="boutique-card">
+
+        <div class="boutique-image">
+            <img
+            *ngIf="product26"
+            [src]="product26.mainImage"
+            [alt]="product26.title">
+        </div>
+
+        <a
+            [routerLink]="['/products']"
+            [queryParams]="{
+            gender: 'male,female,unisex',
+            types: 'hat,belt,socks,bag,shoe'
+            }"
+            class="boutique-button">
+            Découvrir les accessoires
+        </a>
+
+        </div>
+
+    </div>
+
+    </section>
+
+
+
+
+
 </main>
