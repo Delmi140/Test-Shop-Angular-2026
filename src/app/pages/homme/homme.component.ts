@@ -87,11 +87,32 @@ export class HommeComponent implements OnInit {
     }
   ];
 
+  product158?: Product;
+  product160?: Product;
+  section3Products: Product[] = [];
+  section5Products: Product[] = [];
+
   ngOnInit(): void {
 
     this.productService.getProducts().subscribe({
 
       next: (products: Product[]) => {
+
+        this.product158 = products.find(p => String(p.id) === '158');
+
+        this.product160 = products.find(p => String(p.id) === '160');
+
+        const section3Ids = ['53', '157', '69', '15', '177'];
+
+        this.section3Products = section3Ids
+          .map(id => products.find(p => String(p.id) === id))
+          .filter((product): product is Product => product !== undefined);
+
+        const section5Ids = ['107', '3', '18', '145', '105'];
+
+        this.section5Products = section5Ids
+          .map(id => products.find(p => String(p.id) === id))
+          .filter((product): product is Product => product !== undefined);
 
         this.categories.forEach(category => {
 
@@ -127,6 +148,15 @@ export class HommeComponent implements OnInit {
 
     });
 
+  }
+
+  createSlug(title: string): string {
+    return title
+      .toLowerCase()
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-|-$/g, '');
   }
 
 }

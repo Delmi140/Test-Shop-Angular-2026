@@ -1,30 +1,318 @@
+<main class="men-page">
 
+  <!-- SECTION 1 -->
+  <section class="homme-page">
 
-<section class="homme-page">
+    <h1>Vêtements homme</h1>
 
-  <h1>Vêtements homme</h1>
+    <div class="categories-carousel">
 
-  <div class="categories-carousel">
-
-    <a
-      class="category-card"
-      *ngFor="let category of categories"
-      [routerLink]="['/products']"
-      [queryParams]="{
-        gender: 'male,unisex',
-        category: category.slug
-      }"
-    >
-
-      <img
-        [src]="category.image"
-        [alt]="category.name"
+      <a
+        class="category-card"
+        *ngFor="let category of categories"
+        [routerLink]="['/products']"
+        [queryParams]="{
+          gender: 'male,unisex',
+          category: category.slug
+        }"
       >
 
-      <h2>{{ category.name }}</h2>
+        <img
+          [src]="category.image"
+          [alt]="category.name"
+        >
 
-    </a>
+        <h2>{{ category.name }}</h2>
 
-  </div>
+      </a>
 
-</section>
+    </div>
+
+  </section>
+
+  <!-- SECTION 2 : NOS PULLS HOMME -->
+    <section class="pulls-section">
+
+      <div class="pulls-left">
+
+        <img
+          *ngIf="product158 && product158.otherImages.length > 3"
+          [src]="product158.otherImages[5]"
+          [alt]="product158.title"
+        >
+
+        <div class="pulls-content">
+
+          <h2>Nos Pulls homme</h2>
+
+          <p class="pulls-subtitle">
+            Des mailles confortables pour affronter les journées fraîches.
+          </p>
+
+          <p class="pulls-description">
+            Découvrez notre sélection de pulls et sweats, entre style et douceur.
+          </p>
+
+          <a
+            [routerLink]="['/products']"
+            [queryParams]="{
+              category: 'pulls',
+              gender: 'male,unisex'
+            }"
+            class="pulls-button"
+          >
+            Découvrir nos pulls homme
+          </a>
+
+        </div>
+
+      </div>
+
+      <div class="pulls-right">
+
+        <div class="pulls-grid-image">
+          <img
+            *ngIf="product158 && product158.otherImages.length > 0"
+            [src]="product158.otherImages[0]"
+            [alt]="product158.title"
+          >
+        </div>
+
+        <div class="pulls-grid-image">
+          <img
+            *ngIf="product158 && product158.otherImages.length > 1"
+            [src]="product158.otherImages[1]"
+            [alt]="product158.title"
+          >
+        </div>
+
+        <div class="pulls-grid-image">
+          <img
+            *ngIf="product158 && product158.otherImages.length > 2"
+            [src]="product158.otherImages[2]"
+            [alt]="product158.title"
+          >
+        </div>
+
+        <div class="pulls-grid-image">
+          <img
+            *ngIf="product158 && product158.otherImages.length > 5"
+            [src]="product158.otherImages[3]"
+            [alt]="product158.title"
+          >
+        </div>
+
+      </div>
+
+    </section>
+
+    
+
+    <!-- SECTION 3 : NOTRE SÉLECTION -->
+    <section class="new-products-section">
+
+      <div class="new-products-grid">
+
+        <a
+          class="new-product-card"
+          *ngFor="let product of section3Products"
+          [routerLink]="[
+            '/product',
+            createSlug(product.title),
+            product.id
+          ]"
+        >
+
+          <div class="new-product-image">
+
+            <img
+              *ngIf="product.id === '53'"
+              [src]="product.otherImages[5]"
+              [alt]="product.title"
+            >
+
+            <img
+              *ngIf="product.id === '157'"
+              [src]="product.otherImages[2]"
+              [alt]="product.title"
+            >
+
+            <img
+              *ngIf="product.id === '69'"
+              [src]="product.otherImages[3]"
+              [alt]="product.title"
+            >
+
+            <img
+              *ngIf="product.id === '15'"
+              [src]="product.otherImages[2]"
+              [alt]="product.title"
+            >
+
+            <img
+              *ngIf="product.id === '177'"
+              [src]="product.otherImages[5]"
+              [alt]="product.title"
+            >
+
+          </div>
+
+          <p class="new-product-label">À DÉCOUVRIR</p>
+
+          <h3>{{ product.title }}</h3>
+
+          <p class="new-product-price">
+            <strong>{{ product.price }} €</strong>
+          </p>
+
+        </a>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- SECTION 4 : NOS PANTALONS HOMME -->
+    <section class="pulls-section">
+
+      <div class="pulls-left">
+
+        <img
+          *ngIf="product160 && product160.otherImages.length > 3"
+          [src]="product160.otherImages[0]"
+          [alt]="product160.title"
+        >
+
+        <div class="pulls-content">
+
+          <h2>Nos Pantalons homme</h2>
+
+          <p class="pulls-subtitle">
+            Des coupes modernes pour un style toujours impeccable.
+          </p>
+
+          <p class="pulls-description">
+            Du quotidien aux occasions spéciales, trouvez le pantalon qui vous correspond.
+          </p>
+
+          <a
+            [routerLink]="['/products']"
+            [queryParams]="{
+              category: 'pantalons',
+              gender: 'male,unisex'
+            }"
+            class="pulls-button"
+          >
+            Découvrir nos pantalons homme
+          </a>
+
+        </div>
+
+      </div>
+
+      <div class="pulls-right">
+
+        <div class="pulls-grid-image">
+          <img
+            *ngIf="product160 && product160.otherImages.length > 0"
+            [src]="product160.otherImages[1]"
+            [alt]="product160.title"
+          >
+        </div>
+
+        <div class="pulls-grid-image">
+          <img
+            *ngIf="product160 && product160.otherImages.length > 1"
+            [src]="product160.otherImages[3]"
+            [alt]="product160.title"
+          >
+        </div>
+
+        <div class="pulls-grid-image">
+          <img
+            *ngIf="product160 && product160.otherImages.length > 2"
+            [src]="product160.otherImages[4]"
+            [alt]="product160.title"
+          >
+        </div>
+
+        <div class="pulls-grid-image">
+          <img
+            *ngIf="product160 && product160.otherImages.length > 5"
+            [src]="product160.otherImages[5]"
+            [alt]="product160.title"
+          >
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- SECTION 5 : NOTRE SÉLECTION -->
+    <section class="new-products-section">
+
+      <div class="new-products-grid">
+
+        <a
+          class="new-product-card"
+          *ngFor="let product of section5Products"
+          [routerLink]="[
+            '/product',
+            createSlug(product.title),
+            product.id
+          ]"
+        >
+
+          <div class="new-product-image">
+
+            <img
+              *ngIf="product.id === '3'"
+              [src]="product.otherImages[2]"
+              [alt]="product.title"
+            >
+
+            <img
+              *ngIf="product.id === '107'"
+              [src]="product.otherImages[2]"
+              [alt]="product.title"
+            >
+
+            <img
+              *ngIf="product.id === '145'"
+              [src]="product.otherImages[1]"
+              [alt]="product.title"
+            >
+
+            <img
+              *ngIf="product.id === '18'"
+              [src]="product.otherImages[1]"
+              [alt]="product.title"
+            >
+
+            <img
+              *ngIf="product.id === '105'"
+              [src]="product.otherImages[1]"
+              [alt]="product.title"
+            >
+
+          </div>
+
+          <p class="new-product-label">À DÉCOUVRIR</p>
+
+          <h3>{{ product.title }}</h3>
+
+          <p class="new-product-price">
+            <strong>{{ product.price }} €</strong>
+          </p>
+
+        </a>
+
+      </div>
+
+    </section>
+
+
+
+
+</main>
