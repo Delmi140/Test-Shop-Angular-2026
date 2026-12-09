@@ -92,11 +92,33 @@ export class FemmeComponent {
     }
   ];
 
+  product170?: Product;
+  product79?: Product;
+  section3Products: Product[] = [];
+  section5Products: Product[] = [];
+
   ngOnInit(): void {
 
     this.productService.getProducts().subscribe({
 
       next: (products: Product[]) => {
+
+        this.product170 = products.find(p => String(p.id) === '170');
+
+        this.product79 = products.find(p => String(p.id) === '79');
+
+        const section3Ids = ['141', '78', '188', '171', '97'];
+
+        this.section3Products = section3Ids
+          .map(id => products.find(p => String(p.id) === id))
+          .filter((product): product is Product => product !== undefined);
+
+        const section5Ids = ['75', '150', '81', '91', '80'];
+
+        this.section5Products = section5Ids
+          .map(id => products.find(p => String(p.id) === id))
+          .filter((product): product is Product => product !== undefined);
+       
 
         this.categories.forEach(category => {
 
@@ -126,6 +148,15 @@ export class FemmeComponent {
 
     });
 
+  }
+
+  createSlug(title: string): string {
+    return title
+      .toLowerCase()
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-|-$/g, '');
   }
 
 }

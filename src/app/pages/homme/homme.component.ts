@@ -87,7 +87,7 @@ export class HommeComponent implements OnInit {
     }
   ];
 
-  product158?: Product;
+  product140?: Product;
   product160?: Product;
   section3Products: Product[] = [];
   section5Products: Product[] = [];
@@ -98,7 +98,7 @@ export class HommeComponent implements OnInit {
 
       next: (products: Product[]) => {
 
-        this.product158 = products.find(p => String(p.id) === '158');
+        this.product140 = products.find(p => String(p.id) === '140');
 
         this.product160 = products.find(p => String(p.id) === '160');
 

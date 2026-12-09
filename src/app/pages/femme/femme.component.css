@@ -42,3 +42,222 @@
   text-align: center;
   margin-top: 12px;
 }
+
+
+/* ESPACEMENT ENTRE LES SECTIONS */
+.femme-page {
+  padding: 30px 5%;
+  margin-bottom: 30px;
+}
+
+/* SECTION 2 : NOS PULLS HOMME */
+.pulls-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 100%;
+  height: 750px;
+  margin-top: 30px;
+  overflow: hidden;
+}
+
+/* PARTIE GAUCHE */
+.pulls-left {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #eaeaea;
+}
+
+.pulls-left > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* TEXTE SUR LA PHOTO DE GAUCHE */
+.pulls-content {
+  position: absolute;
+  z-index: 2;
+  bottom: 45px;
+  left: 5%;
+  width: 85%;
+  padding: 25px;
+  box-sizing: border-box;
+  text-align: left;
+  color: white;
+  background: transparent;
+}
+
+.pulls-content h2 {
+  font-size: 36px;
+  margin: 0 0 15px;
+  font-weight: 600;
+}
+
+.pulls-subtitle {
+  font-size: 18px;
+  margin: 0 0 12px;
+}
+
+.pulls-description {
+  font-size: 16px;
+  margin: 0 0 25px;
+}
+
+.pulls-button {
+  display: inline-block;
+  padding: 14px 28px;
+  background: #e99a43;
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.pulls-button:hover {
+  background: white;
+  color: #222;
+}
+
+/* PARTIE DROITE : GRILLE DE 4 PHOTOS */
+.pulls-right {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.pulls-grid-image {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #eaeaea;
+}
+
+.pulls-grid-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* SECTION 3 : NOUVEAUTÉS */
+.new-products-section {
+  width: 100%;
+  padding: 60px 5%;
+  box-sizing: border-box;
+  background: white;
+}
+
+/* GRILLE DES 5 PRODUITS */
+.new-products-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 20px;
+  width: 100%;
+}
+
+/* CARTE PRODUIT */
+.new-product-card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: #222;
+  min-width: 0;
+  transition: transform 0.3s ease;
+}
+
+.new-product-card:hover {
+  transform: translateY(-5px);
+}
+
+/* IMAGE */
+.new-product-image {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background: #f3f3f3;
+}
+
+.new-product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.new-product-card:hover .new-product-image img {
+  transform: scale(1.05);
+}
+
+/* MENTION NOUVEAU */
+.new-product-label {
+  margin: 15px 0 8px;
+  color: #e99a43;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* NOM DU PRODUIT */
+.new-product-card h3 {
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0 0 10px;
+}
+
+/* PRIX */
+.new-product-price {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 0;
+}
+
+
+/* VERSION MOBILE */
+@media (max-width: 700px) {
+  .pulls-section {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+
+  .pulls-left {
+    height: 600px;
+  }
+
+  .pulls-right {
+    height: 500px;
+  }
+
+  .pulls-content {
+    bottom: 20px;
+    left: 4%;
+    width: 92%;
+    padding: 15px;
+  }
+
+  .pulls-content h2 {
+    font-size: 25px;
+  }
+
+  .pulls-subtitle {
+    font-size: 14px;
+  }
+
+  .pulls-description {
+    font-size: 13px;
+  }
+
+  .pulls-button {
+    padding: 10px 15px;
+    font-size: 12px;
+  }
+}
