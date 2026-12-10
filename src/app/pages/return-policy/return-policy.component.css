@@ -1,0 +1,90 @@
+
+.return-page {
+  width: 100%;
+  padding: 60px 5%;
+  box-sizing: border-box;
+  background: #fff;
+  color: #333;
+}
+
+.return-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.return-container h1 {
+  font-size: 34px;
+  font-weight: 600;
+  margin: 0 0 35px;
+  color: #222;
+}
+
+.return-container h2 {
+  font-size: 25px;
+  font-weight: 600;
+  margin: 40px 0 20px;
+  color: #222;
+}
+
+.return-container h3 {
+  font-size: 19px;
+  font-weight: 600;
+  margin: 25px 0 12px;
+  color: #222;
+}
+
+.return-container p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 0 0 18px;
+}
+
+.return-container ul,
+.return-container ol {
+  padding-left: 25px;
+  margin: 15px 0 25px;
+}
+
+.return-container li {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 10px;
+}
+
+.return-container strong {
+  color: #222;
+}
+
+.return-container a {
+  color: #d98732;
+  text-decoration: none;
+}
+
+.return-container a:hover {
+  text-decoration: underline;
+}
+
+.return-separator {
+  border: 0;
+  border-top: 1px solid #e5e5e5;
+  margin: 40px 0;
+}
+
+@media (max-width: 600px) {
+  .return-page {
+    padding: 35px 5%;
+  }
+
+  .return-container h1 {
+    font-size: 27px;
+  }
+
+  .return-container h2 {
+    font-size: 22px;
+  }
+
+  .return-container p,
+  .return-container li {
+    font-size: 15px;
+  }
+}

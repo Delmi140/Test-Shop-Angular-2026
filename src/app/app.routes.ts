@@ -112,6 +112,12 @@ export const routes: Routes = [
       import('./pages/delivery-payment/delivery-payment.component')
         .then(m => m.DeliveryPaymentComponent)
   },
+  {
+    path: 'politique-de-retour',
+    loadComponent: () =>
+      import('./pages/return-policy/return-policy.component')
+        .then(m => m.ReturnPolicyComponent)
+  },
 
   {
     path: '**',
