@@ -130,6 +130,12 @@ export const routes: Routes = [
       import('./pages/privacy-policy/privacy-policy.component')
         .then(m => m.PrivacyPolicyComponent)
   },
+  {
+    path: 'mentions-legales',
+    loadComponent: () =>
+      import('./pages/legal-notice/legal-notice.component')
+        .then(m => m.LegalNoticeComponent)
+  },
 
   {
     path: '**',
