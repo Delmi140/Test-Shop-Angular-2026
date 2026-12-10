@@ -40,9 +40,19 @@
       </div>
 
       <div class="cart-total">
+        <p>
+          Sous-total des produits :
+          <strong>{{ total$ | async  }} €</strong>
+        </p>
+
+        <p>
+          Livraison Colissimo à domicile :
+          <strong>{{ shippingFee  }} €</strong>
+        </p>
+
         <h2>
-          Total :
-          {{ total$ | async }} €
+          Total à payer :
+          {{ grandTotal$ | async  }} €
         </h2>
       </div>
 

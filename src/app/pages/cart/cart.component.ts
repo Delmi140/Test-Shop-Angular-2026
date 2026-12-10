@@ -17,6 +17,8 @@ export class CartComponent {
 
   cartItems$ = this.cartService.cart$;
   total$ = this.cartService.total$;
+  grandTotal$ = this.cartService.grandTotal$;
+  shippingFee = this.cartService.shippingFee;
 
   constructor(
     private cartService: CartService,

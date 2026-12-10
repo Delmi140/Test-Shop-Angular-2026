@@ -15,17 +15,25 @@ export class CartService {
 
   private cartSubject = new BehaviorSubject<CartItem[]>([]);
 
-  // Observable partagé avec les composants
   cart$ = this.cartSubject.asObservable();
 
-  // Calcul du montant total du panier
+  // Frais fixes de livraison Colissimo
+  readonly shippingFee = 7.99;
+
+  // Sous-total des produits
   total$ = this.cart$.pipe(
     map(items =>
       items.reduce(
-        (total, item) => total + item.product.price * item.quantity,
+        (total, item) =>
+          total + item.product.price * item.quantity,
         0
       )
     )
+  );
+
+  // Total des produits avec livraison
+  grandTotal$ = this.total$.pipe(
+    map(subtotal => subtotal + this.shippingFee)
   );
 
   addToCart(product: Product): void {
@@ -61,4 +69,3 @@ export class CartService {
     this.cartSubject.next(updatedItems);
   }
 }
-
