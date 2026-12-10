@@ -1,0 +1,103 @@
+
+.terms-page {
+  width: 100%;
+  padding: 60px 5%;
+  box-sizing: border-box;
+  background: #fff;
+  color: #333;
+}
+
+.terms-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.terms-container h1 {
+  font-size: 34px;
+  font-weight: 600;
+  margin: 0 0 15px;
+  color: #222;
+}
+
+.terms-update {
+  color: #777;
+  font-size: 13px !important;
+  margin-bottom: 35px !important;
+}
+
+.terms-container h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 40px 0 18px;
+  color: #222;
+}
+
+.terms-container h3 {
+  font-size: 19px;
+  font-weight: 600;
+  margin: 25px 0 12px;
+  color: #222;
+}
+
+.terms-container p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 0 0 18px;
+}
+
+.terms-container ul,
+.terms-container ol {
+  padding-left: 25px;
+  margin: 15px 0 25px;
+}
+
+.terms-container li {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 10px;
+}
+
+.terms-container a {
+  color: #d98732;
+  text-decoration: none;
+}
+
+.terms-container a:hover {
+  text-decoration: underline;
+}
+
+.terms-separator {
+  border: 0;
+  border-top: 1px solid #e5e5e5;
+  margin: 40px 0;
+}
+
+.withdrawal-form {
+  border: 1px solid #ddd;
+  padding: 25px;
+  margin-top: 20px;
+  background: #fafafa;
+}
+
+@media (max-width: 600px) {
+  .terms-page {
+    padding: 35px 5%;
+  }
+
+  .terms-container h1 {
+    font-size: 27px;
+  }
+
+  .terms-container h2 {
+    font-size: 21px;
+  }
+
+  .terms-container p,
+  .terms-container li {
+    font-size: 15px;
+  }
+
+  .withdrawal-form {
+    padding: 15px;
+  }
+}
