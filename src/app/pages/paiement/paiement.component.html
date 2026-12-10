@@ -59,12 +59,42 @@
         </div>
 
         
-        <div class="order-total">
-          <span>Montant réellement payé</span>
+        <div class="order-pricing">
 
-          <strong>
-            {{ order.amountPaid }} €
-          </strong>
+          <div class="pricing-line">
+            <span>Sous-total des produits</span>
+            <strong>
+              {{ order.subtotalAmount | number:'1.2-2' }} €
+            </strong>
+          </div>
+
+          <div
+            class="pricing-line discount-line"
+            *ngIf="hasDiscount()">
+
+            <span>Réduction fidélité (5 %)</span>
+
+            <strong>
+              -{{ order.discountAmount | number:'1.2-2' }} €
+            </strong>
+
+          </div>
+
+          <div class="pricing-line">
+            <span>Livraison Colissimo à domicile</span>
+            <strong>
+              {{ order.shippingAmount | number:'1.2-2' }} €
+            </strong>
+          </div>
+
+          <div class="order-total">
+            <span>Montant réellement payé</span>
+
+            <strong>
+              {{ order.amountPaid | number:'1.2-2' }} €
+            </strong>
+          </div>
+
         </div>
 
 

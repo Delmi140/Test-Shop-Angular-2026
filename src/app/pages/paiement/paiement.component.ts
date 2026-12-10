@@ -21,6 +21,7 @@ export class PaiementComponent implements OnInit {
   order: ConfirmedOrderResponse | null = null;
 
   paymentStatus = '';
+  
 
   constructor(
     private route: ActivatedRoute,
@@ -88,6 +89,10 @@ export class PaiementComponent implements OnInit {
       }
 
     });
+  }
+
+  hasDiscount(): boolean {
+    return Number(this.order?.discountAmount ?? 0) > 0;
   }
 
 }

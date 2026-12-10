@@ -68,6 +68,9 @@ export interface ConfirmedOrderResponse {
   orderStatus?: string;
   paymentStatus?: string;
   transactionStatus?: string;
+  subtotalAmount?: string;
+  discountAmount?: string;
+  shippingAmount?: string;
   amountPaid?: string;
   currency?: string;
   products?: ConfirmedOrderProduct[];
@@ -154,7 +157,8 @@ export class CheckoutService {
       {
         orderId,
         items
-      }
+      },
+      { withCredentials: true }
     );
   }
 

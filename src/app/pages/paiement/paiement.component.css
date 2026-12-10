@@ -164,6 +164,29 @@
   padding: 30px 0;
 }
 
+.order-pricing {
+  margin-top: 20px;
+}
+
+.pricing-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 0;
+  color: #444;
+  font-size: 15px;
+}
+
+.discount-line {
+  color: #238636;
+  font-weight: 600;
+}
+
+.order-total {
+  border-top: 2px solid #222;
+}
+
 @media (max-width: 600px) {
   .payment-card {
     padding: 30px 18px;

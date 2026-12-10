@@ -82,6 +82,10 @@
   color: #222;
 }
 
+.discount-line {
+  color: #238636;
+  font-weight: 600;
+}
 
 @media (max-width: 600px) {
   .cart-item {

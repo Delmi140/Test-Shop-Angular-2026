@@ -1,10 +1,11 @@
 
-
 import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { Router } from '@angular/router';
+import { combineLatest, map } from 'rxjs';
 
 import { CartService } from '../../services/cart.service';
+import { AuthService } from '../../services/auth.service';
 
 @Component({
   selector: 'app-cart',
@@ -17,11 +18,33 @@ export class CartComponent {
 
   cartItems$ = this.cartService.cart$;
   total$ = this.cartService.total$;
-  grandTotal$ = this.cartService.grandTotal$;
   shippingFee = this.cartService.shippingFee;
+
+  // Calculer la réduction uniquement si le client est connecté
+  discount$ = combineLatest([
+    this.total$,
+    this.authService.currentUser$
+  ]).pipe(
+    map(([subtotal, user]) =>
+      user
+        ? Math.round(subtotal * 5) / 100
+        : 0
+    )
+  );
+
+  // Calculer le total après réduction et livraison
+  grandTotal$ = combineLatest([
+    this.total$,
+    this.discount$
+  ]).pipe(
+    map(([subtotal, discount]) =>
+      subtotal - discount + this.shippingFee
+    )
+  );
 
   constructor(
     private cartService: CartService,
+    private authService: AuthService,
     private router: Router
   ) {}
 
