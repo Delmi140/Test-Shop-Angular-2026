@@ -155,6 +155,89 @@ main {
   white-space: nowrap;
 }
 
+/* FOOTER */
+.site-footer {
+  width: 100%;
+  background-color: #222;
+  color: white;
+  padding: 55px 5%;
+  box-sizing: border-box;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 0.8fr;
+  gap: 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* COLONNES */
+.footer-column h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 25px;
+  color: white;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column li {
+  margin-bottom: 15px;
+  font-size: 14px;
+  color: #ddd;
+}
+
+/* LIENS */
+.footer-column a {
+  color: #ddd;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.footer-column a:hover {
+  color: #e99a43;
+}
+
+/* RÉSEAUX SOCIAUX */
+.social-icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.social-icons a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+  background-color: #e99a43;
+  border-color: #e99a43;
+  color: white;
+}
+
+/* TABLETTES */
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+  }
+}
+
+
 /* PETITS ÉCRANS */
 @media (max-width: 768px) {
 
@@ -186,5 +269,20 @@ main {
     font-size: 14px;
   }
 
+}
 
+/* MOBILES */
+@media (max-width: 550px) {
+  .site-footer {
+    padding: 40px 6%;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .footer-column h3 {
+    margin-bottom: 15px;
+  }
 }
