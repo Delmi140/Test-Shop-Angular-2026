@@ -106,6 +106,12 @@ export const routes: Routes = [
       import('./pages/reset-password/reset-password.component')
         .then(m => m.ResetPasswordComponent)
   },
+  {
+    path: 'livraison-paiement',
+    loadComponent: () =>
+      import('./pages/delivery-payment/delivery-payment.component')
+        .then(m => m.DeliveryPaymentComponent)
+  },
 
   {
     path: '**',
