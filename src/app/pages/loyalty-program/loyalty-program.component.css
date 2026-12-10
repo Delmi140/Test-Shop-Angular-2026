@@ -1,0 +1,316 @@
+
+.loyalty-page {
+  width: 100%;
+  color: #222;
+  background: white;
+}
+
+/* Bannière principale */
+.loyalty-hero {
+  min-height: 580px;
+  display: flex;
+  align-items: center;
+  padding: 60px 8%;
+  box-sizing: border-box;
+  background: linear-gradient(110deg, #222 0%, #555 100%);
+  color: white;
+}
+
+.loyalty-hero-content {
+  max-width: 650px;
+}
+
+.loyalty-overline {
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  color: #e99a43;
+  margin-bottom: 20px;
+}
+
+.loyalty-hero h1 {
+  font-size: 48px;
+  margin: 0 0 20px;
+  font-weight: 700;
+}
+
+.loyalty-hero-subtitle {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.loyalty-hero-description {
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+/* Boutons */
+.loyalty-button {
+  display: inline-block;
+  padding: 15px 30px;
+  background: #e99a43;
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: bold;
+  transition: all .3s ease;
+}
+
+.loyalty-button:hover {
+  background: #222;
+  color: white;
+}
+
+/* Présentation */
+.loyalty-intro {
+  padding: 75px 5%;
+  text-align: center;
+}
+
+.loyalty-intro h2,
+.loyalty-benefits h2 {
+  font-size: 32px;
+  margin: 0 0 20px;
+}
+
+.loyalty-intro > p {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #666;
+}
+
+.loyalty-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+  max-width: 1100px;
+  margin: 55px auto 0;
+}
+
+.loyalty-step {
+  padding: 20px;
+}
+
+.step-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 55px;
+  height: 55px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: #e99a43;
+  color: white;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.loyalty-step h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.loyalty-step p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #666;
+}
+
+/* Avantages */
+.loyalty-benefits {
+  padding: 75px 5%;
+  text-align: center;
+  background: #f7f7f7;
+}
+
+.loyalty-section-subtitle {
+  color: #666;
+  margin-bottom: 45px;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto 45px;
+}
+
+.benefit-card {
+  padding: 35px 25px;
+  background: white;
+  min-height: 210px;
+  box-sizing: border-box;
+}
+
+.benefit-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 20px;
+  border: 1px solid #e99a43;
+  border-radius: 50%;
+  color: #e99a43;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.benefit-card h3 {
+  font-size: 17px;
+  margin: 0 0 12px;
+}
+
+.benefit-card p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #666;
+  margin: 0;
+}
+
+/* Espace personnel */
+.loyalty-orders {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 550px;
+}
+
+.loyalty-orders-image {
+  min-height: 550px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e9e3dc;
+}
+
+.orders-image-placeholder {
+  width: 75%;
+  height: 70%;
+  background: #222;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  letter-spacing: 3px;
+}
+
+.orders-image-placeholder strong {
+  font-size: 30px;
+  color: #e99a43;
+}
+
+.loyalty-orders-content {
+  padding: 65px 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.loyalty-orders-content h2 {
+  font-size: 32px;
+  margin: 0 0 20px;
+}
+
+.loyalty-orders-content > p:not(.loyalty-overline) {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #666;
+}
+
+.loyalty-orders-content ul {
+  padding-left: 20px;
+  margin: 15px 0 30px;
+}
+
+.loyalty-orders-content li {
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 8px;
+}
+
+/* Dernier bandeau */
+.loyalty-cta {
+  padding: 75px 5%;
+  text-align: center;
+  background: #222;
+  color: white;
+}
+
+.loyalty-cta h2 {
+  font-size: 32px;
+  margin: 0 0 18px;
+}
+
+.loyalty-cta p {
+  font-size: 17px;
+  line-height: 1.8;
+  margin: 0 auto 30px;
+}
+
+.loyalty-button-light {
+  background: #e99a43;
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+  .loyalty-hero {
+    min-height: 480px;
+    padding: 45px 6%;
+  }
+
+  .loyalty-hero h1 {
+    font-size: 36px;
+  }
+
+  .loyalty-steps {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .loyalty-orders {
+    grid-template-columns: 1fr;
+  }
+
+  .loyalty-orders-image {
+    min-height: 400px;
+  }
+}
+
+@media (max-width: 550px) {
+  .loyalty-hero h1 {
+    font-size: 30px;
+  }
+
+  .loyalty-hero-subtitle {
+    font-size: 20px;
+  }
+
+  .loyalty-intro h2,
+  .loyalty-benefits h2,
+  .loyalty-orders-content h2,
+  .loyalty-cta h2 {
+    font-size: 25px;
+  }
+
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .loyalty-orders-content {
+    padding: 45px 6%;
+  }
+
+  .orders-image-placeholder strong {
+    font-size: 23px;
+  }
+}

@@ -136,6 +136,12 @@ export const routes: Routes = [
       import('./pages/legal-notice/legal-notice.component')
         .then(m => m.LegalNoticeComponent)
   },
+  {
+    path: 'programme-fidelite',
+    loadComponent: () =>
+      import('./pages/loyalty-program/loyalty-program.component')
+        .then(m => m.LoyaltyProgramComponent)
+  },
 
   {
     path: '**',
