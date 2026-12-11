@@ -102,6 +102,35 @@
 
       </div>
 
+      <!-- Récapitulatif financier -->
+      <div class="order-summary">
+
+        <div class="order-summary-row">
+          <span>Sous-total des produits</span>
+          <strong>{{ order.subtotalAmount }} €</strong>
+        </div>
+
+        <div
+          class="order-summary-row order-discount"
+          *ngIf="+order.discountAmount > 0">
+
+          <span>Réduction fidélité (5 %)</span>
+          <strong>- {{ order.discountAmount }} €</strong>
+
+        </div>
+
+        <div class="order-summary-row">
+          <span>Livraison Colissimo</span>
+          <strong>{{ order.shippingAmount }} €</strong>
+        </div>
+
+        <div class="order-summary-total">
+          <span>Total payé</span>
+          <strong>{{ order.totalAmount }} €</strong>
+        </div>
+
+      </div>
+
     </article>
 
   </div>

@@ -90,6 +90,9 @@ export interface CustomerOrder {
   id: string;
   orderNumber: string;
   totalAmount: string;
+  subtotalAmount: string;
+  discountAmount: string;
+  shippingAmount: string;
   currency: string;
   orderStatus: string;
   paymentStatus: string;

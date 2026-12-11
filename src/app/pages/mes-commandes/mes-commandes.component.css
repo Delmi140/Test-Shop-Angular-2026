@@ -150,6 +150,40 @@
   border-radius: 4px;
 }
 
+/* Récapitulatif des montants de la commande */
+.order-summary {
+  width: 100%;
+  max-width: 350px;
+  margin: 25px 0 0 auto;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.order-summary-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 12px;
+  color: #555;
+  font-size: 14px;
+}
+
+.order-discount {
+  color: #258044;
+}
+
+.order-summary-total {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 18px;
+  padding-top: 15px;
+  border-top: 1px solid #ddd;
+  font-size: 17px;
+  font-weight: bold;
+  color: #222;
+}
+
 @media (max-width: 600px) {
   .order-header {
     flex-direction: column;
@@ -170,5 +204,9 @@
 
   .orders-page h1 {
     font-size: 26px;
+  }
+
+  .order-summary {
+    max-width: 100%;
   }
 }
