@@ -43,24 +43,24 @@
 
         <p>
           Sous-total des produits :
-          <strong>{{ total$ | async | number:'1.2-2' }} €</strong>
+          <strong>{{ total$ | async  }} €</strong>
         </p>
 
         <p *ngIf="(discount$ | async) as discount">
           <span *ngIf="discount > 0" class="discount-line">
             Réduction fidélité (5 %) :
-            <strong>-{{ discount | number:'1.2-2' }} €</strong>
+            <strong>-{{ discount  }} €</strong>
           </span>
         </p>
 
         <p>
           Livraison Colissimo à domicile :
-          <strong>{{ shippingFee | number:'1.2-2' }} €</strong>
+          <strong>{{ shippingFee  }} €</strong>
         </p>
 
         <h2>
           Total à payer :
-          {{ grandTotal$ | async | number:'1.2-2' }} €
+          {{ grandTotal$ | async  }} €
         </h2>
 
       </div>

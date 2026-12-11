@@ -4,7 +4,7 @@ import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 
-import { firstValueFrom } from 'rxjs';
+import { firstValueFrom, BehaviorSubject, combineLatest, map, Observable } from 'rxjs';
 import { HttpErrorResponse } from '@angular/common/http';
 
 import { CartService } from '../../services/cart.service';
@@ -22,6 +22,13 @@ export class CheckoutInformationComponent implements OnInit {
 
   cartItems$ = this.cartService.cart$;
   total$ = this.cartService.total$;
+
+  shippingFee = this.cartService.shippingFee;
+
+  private loginStatusSubject = new BehaviorSubject<boolean>(false);
+
+  discount$!: Observable<number>;
+  grandTotal$!: Observable<number>;
 
   isLoading = false;
   isProfileLoading = true;
@@ -46,10 +53,34 @@ export class CheckoutInformationComponent implements OnInit {
   };
 
   constructor(
-    private cartService: CartService,
-    private checkoutService: CheckoutService,
-    private authService: AuthService
-  ) {}
+  private cartService: CartService,
+  private checkoutService: CheckoutService,
+  private authService: AuthService
+  ) {
+
+    // Réduction de 5 % pour les clients connectés
+    this.discount$ = combineLatest([
+      this.total$,
+      this.loginStatusSubject
+    ]).pipe(
+      map(([subtotal, isLoggedIn]) =>
+        isLoggedIn
+          ? Math.round(subtotal * 5) / 100
+          : 0
+      )
+    );
+
+    // Total avec réduction et livraison
+    this.grandTotal$ = combineLatest([
+      this.total$,
+      this.discount$
+    ]).pipe(
+      map(([subtotal, discount]) =>
+        subtotal - discount + this.shippingFee
+      )
+    );
+
+  }
 
   // Récupérer les informations du client connecté
   ngOnInit(): void {
@@ -73,6 +104,8 @@ export class CheckoutInformationComponent implements OnInit {
 
         }
 
+        this.loginStatusSubject.next(this.isLoggedIn);
+
         this.isProfileLoading = false;
 
       },
@@ -82,12 +115,14 @@ export class CheckoutInformationComponent implements OnInit {
         // Un visiteur non connecté peut continuer sa commande
         if (error instanceof HttpErrorResponse && error.status === 401) {
           this.isLoggedIn = false;
+          this.loginStatusSubject.next(false);
         } else {
           console.error(
             'Erreur lors de la récupération du profil :',
             error
           );
         }
+
 
         this.isProfileLoading = false;
 
@@ -125,11 +160,13 @@ export class CheckoutInformationComponent implements OnInit {
         );
 
         this.isLoggedIn = sessionResponse.success && !!sessionResponse.user;
+        this.loginStatusSubject.next(this.isLoggedIn);
 
       } catch (error) {
 
         if (error instanceof HttpErrorResponse && error.status === 401) {
           this.isLoggedIn = false;
+          this.loginStatusSubject.next(false);
         } else {
           throw error;
         }

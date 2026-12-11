@@ -131,10 +131,6 @@
   text-align: right;
 }
 
-.checkout-total h3 {
-  font-size: 20px;
-}
-
 
 .success-message {
   margin-top: 20px;
@@ -162,6 +158,31 @@ form.loading {
   opacity: 0.7;
 }
 
+.checkout-price-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  font-size: 14px;
+}
+
+.discount-line {
+  color: #238636;
+  font-weight: 600;
+}
+
+.checkout-grand-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+  padding-top: 18px;
+  border-top: 2px solid #222;
+  font-size: 19px;
+  font-weight: 700;
+}
 
 
 @media (max-width: 800px) {

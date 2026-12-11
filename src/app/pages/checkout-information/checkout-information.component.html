@@ -189,7 +189,7 @@
             <p>Quantité : {{ item.quantity }}</p>
 
             <p>
-              {{ item.product.price * item.quantity | currency:'EUR' }}
+              {{ item.product.price * item.quantity  }}€
             </p>
 
           </div>
@@ -197,10 +197,42 @@
         </div>
 
         <div class="checkout-total">
-          <h3>
-            Total :
-            {{ total$ | async | currency:'EUR' }}
-          </h3>
+
+          <div class="checkout-price-line">
+            <span>Sous-total des produits :</span>
+            <strong>
+              {{ total$ | async  }} €
+            </strong>
+          </div>
+
+          <ng-container *ngIf="discount$ | async as discount">
+            <div
+              class="checkout-price-line discount-line"
+              *ngIf="discount > 0">
+
+              <span>Réduction fidélité (5 %) :</span>
+
+              <strong>
+                -{{ discount  }} €
+              </strong>
+
+            </div>
+          </ng-container>
+
+          <div class="checkout-price-line">
+            <span>Livraison Colissimo :</span>
+            <strong>
+              {{ shippingFee  }} €
+            </strong>
+          </div>
+
+          <div class="checkout-grand-total">
+            <span>Total à payer :</span>
+            <strong>
+              {{ grandTotal$ | async  }} €
+            </strong>
+          </div>
+
         </div>
 
       </div>

@@ -64,7 +64,7 @@
           <div class="pricing-line">
             <span>Sous-total des produits</span>
             <strong>
-              {{ order.subtotalAmount | number:'1.2-2' }} €
+              {{ order.subtotalAmount  }} €
             </strong>
           </div>
 
@@ -75,7 +75,7 @@
             <span>Réduction fidélité (5 %)</span>
 
             <strong>
-              -{{ order.discountAmount | number:'1.2-2' }} €
+              -{{ order.discountAmount  }} €
             </strong>
 
           </div>
@@ -83,7 +83,7 @@
           <div class="pricing-line">
             <span>Livraison Colissimo à domicile</span>
             <strong>
-              {{ order.shippingAmount | number:'1.2-2' }} €
+              {{ order.shippingAmount  }} €
             </strong>
           </div>
 
@@ -91,7 +91,7 @@
             <span>Montant réellement payé</span>
 
             <strong>
-              {{ order.amountPaid | number:'1.2-2' }} €
+              {{ order.amountPaid  }} €
             </strong>
           </div>
 
