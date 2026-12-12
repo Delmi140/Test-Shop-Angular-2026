@@ -1,0 +1,135 @@
+
+<section class="contact-page">
+
+  <div class="contact-container">
+
+    <h1>Contactez-nous</h1>
+
+    <p class="contact-intro">
+      Une question concernant votre commande ou un produit ?
+      Notre équipe My Good Shop est à votre écoute.
+    </p>
+
+    <form #contactForm="ngForm" (ngSubmit)="submitForm()">
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="first_name">Prénom *</label>
+          <input
+            type="text"
+            id="first_name"
+            name="first_name"
+            [(ngModel)]="formData.first_name"
+            required
+            maxlength="100"
+            placeholder="Votre prénom">
+        </div>
+
+        <div class="form-group">
+          <label for="last_name">Nom *</label>
+          <input
+            type="text"
+            id="last_name"
+            name="last_name"
+            [(ngModel)]="formData.last_name"
+            required
+            maxlength="100"
+            placeholder="Votre nom">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="email">Adresse e-mail *</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            [(ngModel)]="formData.email"
+            required
+            maxlength="254"
+            placeholder="exemple@email.com">
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Téléphone</label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            [(ngModel)]="formData.phone"
+            maxlength="30"
+            placeholder="Votre numéro de téléphone">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="order_number">Numéro de commande</label>
+        <input
+          type="text"
+          id="order_number"
+          name="order_number"
+          [(ngModel)]="formData.order_number"
+          maxlength="50"
+          placeholder="Exemple : MGS-12345">
+      </div>
+
+      <div class="form-group">
+        <label for="subject">Sujet de votre demande *</label>
+        <select
+          id="subject"
+          name="subject"
+          [(ngModel)]="formData.subject"
+          required>
+
+          <option value="">Choisissez un sujet</option>
+          <option value="Problème concernant une commande">Problème concernant une commande</option>
+          <option value="Suivi de livraison">Suivi de livraison</option>
+          <option value="Retour ou remboursement">Retour ou remboursement</option>
+          <option value="Problème de paiement">Problème de paiement</option>
+          <option value="Question sur un produit">Question sur un produit</option>
+          <option value="Autre demande">Autre demande</option>
+
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Votre message *</label>
+        <textarea
+          id="message"
+          name="message"
+          [(ngModel)]="formData.message"
+          rows="7"
+          required
+          maxlength="5000"
+          placeholder="Décrivez votre demande..."></textarea>
+      </div>
+
+      <p class="privacy-notice">
+        Les informations transmises seront utilisées uniquement
+        pour répondre à votre demande.
+        Consultez notre
+        <a routerLink="/confidentialite">politique de confidentialité</a>.
+      </p>
+
+      <p class="success-message" *ngIf="successMessage">
+        {{ successMessage }}
+      </p>
+
+      <p class="error-message" *ngIf="errorMessage">
+        {{ errorMessage }}
+      </p>
+
+      <button
+        type="submit"
+        [disabled]="contactForm.invalid || isLoading">
+
+        {{ isLoading ? 'Envoi en cours...' : 'Envoyer mon message' }}
+
+      </button>
+
+    </form>
+
+  </div>
+
+</section>

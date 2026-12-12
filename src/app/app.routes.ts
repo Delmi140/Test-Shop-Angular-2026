@@ -1,5 +1,6 @@
 import { Routes } from '@angular/router';
 import { ConfirmationEmailComponent } from './pages/confirmation-email/confirmation-email.component';
+import { ContactComponent } from './pages/contact/contact.component';
 
 export const routes: Routes = [
 
@@ -141,6 +142,10 @@ export const routes: Routes = [
     loadComponent: () =>
       import('./pages/loyalty-program/loyalty-program.component')
         .then(m => m.LoyaltyProgramComponent)
+  },
+  {
+    path: 'contact',
+    component: ContactComponent
   },
 
   {
