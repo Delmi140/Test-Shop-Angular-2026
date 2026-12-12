@@ -2,6 +2,9 @@ import { Routes } from '@angular/router';
 import { ConfirmationEmailComponent } from './pages/confirmation-email/confirmation-email.component';
 import { ContactComponent } from './pages/contact/contact.component';
 import { PolitiqueCookiesComponent } from './pages/politique-cookies/politique-cookies.component';
+import { AdminLoginComponent } from './pages/admin-login/admin-login.component';
+import { AdminDashboardComponent } from './pages/admin-dashboard/admin-dashboard.component';
+import { adminGuard } from './guards/admin.guard';
 
 export const routes: Routes = [
 
@@ -150,6 +153,14 @@ export const routes: Routes = [
   },
   {
      path: 'politique-cookies', component: PolitiqueCookiesComponent 
+  },
+  { 
+    path: 'admin/connexion', component: AdminLoginComponent 
+  },
+  {
+    path: 'admin/dashboard',
+    component: AdminDashboardComponent,
+    canActivate: [adminGuard]
   },
   {
     path: '**',

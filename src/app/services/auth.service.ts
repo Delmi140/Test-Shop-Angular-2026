@@ -23,6 +23,7 @@ export interface AuthUser {
   firstName: string;
   lastName: string;
   email: string;
+  role?: 'customer' | 'admin';
 }
 
 export interface AuthResponse {
