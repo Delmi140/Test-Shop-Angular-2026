@@ -1,6 +1,7 @@
 import { Routes } from '@angular/router';
 import { ConfirmationEmailComponent } from './pages/confirmation-email/confirmation-email.component';
 import { ContactComponent } from './pages/contact/contact.component';
+import { PolitiqueCookiesComponent } from './pages/politique-cookies/politique-cookies.component';
 
 export const routes: Routes = [
 
@@ -147,7 +148,9 @@ export const routes: Routes = [
     path: 'contact',
     component: ContactComponent
   },
-
+  {
+     path: 'politique-cookies', component: PolitiqueCookiesComponent 
+  },
   {
     path: '**',
     redirectTo: 'home'
