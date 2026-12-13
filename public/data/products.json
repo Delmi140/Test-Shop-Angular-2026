@@ -731,7 +731,7 @@
       "images/sneakers_set_3.jpg"
     ],
     "gender": "female",
-    "type": "trouser",
+    "type": "jeans",
     "title": "Straight-leg high-waist jeans",
     "prevPrice": 1400,
     "quantity": 1,
@@ -2651,7 +2651,7 @@
       "https://static.pullandbear.net/assets/public/d475/62d6/c50f4855af16/819ac0396884/03243501800-A1M/03243501800-A1M.jpg?ts=1738598531719&w=644&f=auto"
     ],
     "gender": "female",
-    "type": "jeans",
+    "type": "trouser",
     "title": "Classic Jean Pant",
     "prevPrice": 1345,
     "quantity": 1,
@@ -3491,7 +3491,7 @@
       "https://static.pullandbear.net/assets/public/b071/cd51/4faf4ea49462/ad6e5d978be4/07860535015-A1M/07860535015-A1M.jpg?ts=1725464271758&w=264&f=auto"
     ],
     "gender": "male",
-    "type": "jeans",
+    "type": "trouser",
     "title": "Men's Relaxed Track Jeans",
     "prevPrice": 1100,
     "price": 670,
@@ -3656,13 +3656,12 @@
   },
   {
     "id": "123",
-    "mainImage": "https://arianoboutique.com/96299-large_default/emporio-armani-abito.jpg",
+    "mainImage": "/assets/images/products/emporio-armani/image-4.jpg",
     "otherImages": [
-      "https://arianoboutique.com/96299-large_default/emporio-armani-abito.jpg",
-      "https://arianoboutique.com/96300-medium_default/emporio-armani-abito.jpg",
-      "https://arianoboutique.com/96301-medium_default/emporio-armani-abito.jpg",
-      "https://arianoboutique.com/96301-medium_default/emporio-armani-abito.jpg",
-      "https://arianoboutique.com/96302-medium_default/emporio-armani-abito.jpg"
+      "/assets/images/products/emporio-armani/image-4.jpg",
+      "/assets/images/products/emporio-armani/image-2.jpg",
+      "/assets/images/products/emporio-armani/image-3.jpg",
+      "/assets/images/products/emporio-armani/image-1.jpg"
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/f526/499a/12014642b5cd/1cd16ff17808/03248910401-a6m/03248910401-a6m.jpg?ts=1735837368495&w=264&f=auto",
@@ -4929,14 +4928,14 @@
   },
   {
     "id": "168",
-    "mainImage": "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1723446469/NF0A5GGGQLI-ALTFRONT/Womens-Hydrenalite-Down-Hoodie.png",
+    "mainImage": "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1723446467/NF0A5GGGQLI-HERO/Womens-Hydrenalite-Down-Hoodie.png",
     "otherImages": [
-      "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1723446469/NF0A5GGGQLI-ALTFRONT/Womens-Hydrenalite-Down-Hoodie.png",
+      "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1723446467/NF0A5GGGQLI-HERO/Womens-Hydrenalite-Down-Hoodie.png",
       "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1723446470/NF0A5GGGQLI-MODELHOOD2/Womens-Hydrenalite-Down-Hoodie.png",
       "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1723446471/NF0A5GGGQLI-MODEL34/Womens-Hydrenalite-Down-Hoodie.png",
       "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1723446468/NF0A5GGGQLI-BACK/Womens-Hydrenalite-Down-Hoodie.png",
-      "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1723446467/NF0A5GGGQLI-HERO/Womens-Hydrenalite-Down-Hoodie.png",
-      "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1723446468/NF0A5GGGQLI-HERO2/Womens-Hydrenalite-Down-Hoodie.png"
+      "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1723446468/NF0A5GGGQLI-HERO2/Womens-Hydrenalite-Down-Hoodie.png",
+      "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1723446469/NF0A5GGGQLI-ALTFRONT/Womens-Hydrenalite-Down-Hoodie.png"
     ],
     "completeSetImages": [
       "images/sneakers_set_1.jpg",
@@ -5529,7 +5528,7 @@
     "brand": "reebok"
   },
   {
-    "id": "188",
+    "id": "189",
     "mainImage": "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100205523_FR_Torso_eCom-tif.png?v=1734095744",
     "otherImages": [
       "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100205523_FR_Torso_eCom-tif.png?v=1734095744",
