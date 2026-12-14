@@ -20,14 +20,17 @@
     "gender": "Male",
     "type": "Shirt",
     "title": "Classic Black Cotton Shirt",
-    "prevPrice": 800,
-    "price": 700,
-    "quantity": 1,
+    "prevPrice": 24.99,
+    "price": 19.99,
+    "quantity": 35,
     "briefDescription": "A stylish and comfortable black cotton shirt, perfect for casual and formal wear.",
     "discount": false,
     "discountNumber": 18,
     "views": 2,
     "model": "Size L",
+    "color": "Noir",
+    "colorHex": "#000000",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
     "mustHaveCategory": "all",
     "brand": "newbalance"
   },
@@ -40,9 +43,8 @@
       "https://static.pullandbear.net/assets/public/1572/c820/8f63406d9860/a7a174f5d5de/03248502800-A2M/03248502800-A2M.jpg?ts=1739787172228&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/b9fe/f3e2/dd804549ba6a/f14b2127e606/03248502800-A3M/03248502800-A3M.jpg?ts=1739787172514&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/f05e/150e/789142ac955e/6196ec0a0433/03248502800-A4M/03248502800-A4M.jpg?ts=1739787171868&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/8ae1/e015/26704c8fbc36/f88d6c35c491/03248502800-a8m/03248502800-a8m.jpg?ts=1733910459330&w=644&f=auto",
-      "images/sneakers_7.jpg",
-      "images/sneakers_8.jpg"
+      "https://static.pullandbear.net/assets/public/8ae1/e015/26704c8fbc36/f88d6c35c491/03248502800-a8m/03248502800-a8m.jpg?ts=1733910459330&w=644&f=auto"
+      
     ],
     "completeSetImages": [
       "images/sneakers_set_1.jpg",
@@ -52,14 +54,17 @@
     "gender": "male",
     "type": "shirt",
     "title": "Black Vest",
-    "prevPrice": 300,
-    "price": 200,
-    "quantity": 1,
+    "prevPrice": 16.99,
+    "price": 12.99,
+    "quantity": 40,
     "discount": true,
     "discountNumber": 28,
     "views": 3,
     "briefDescription": "Vest top in ribbed fabric with a round neck. Made of stretch fabric.",
-    "model": "Size 42",
+    "model": "Size M",
+    "color": "Noir",
+    "colorHex": "#000000",
+    "sizes": ["XS", "S", "M", "L", "XL"],
     "mustHaveCategory": "all",
     "brand": "nortface"
   },
@@ -364,12 +369,15 @@
     "gender": "Unisex",
     "type": "Shirt",
     "title": "LIght pink Shirt",
-    "prevPrice": 1200,
-    "quantity": 1,
+    "prevPrice": 39.99,
+    "quantity": 25,
     "views": 8,
-    "price": 700,
+    "price": 34.99,
     "briefDescription": "Lightweight and durable shirt designed for everyday comfort and style.",
-    "model": "Size 42",
+    "model": "Size L",
+    "color": "Beige",
+    "colorHex": "#D8C3A5",
+    "sizes": ["S", "M", "L", "XL"],
     "mustHaveCategory": "man",
     "brand": "none"
   },
@@ -1388,14 +1396,8 @@
     "id": "46",
     "mainImage": "https://static.pullandbear.net/assets/public/53e8/d4d9/30f441a8a8e2/a2a6cb52788b/03248501250-a6m/03248501250-a6m.jpg?ts=1738598765797&w=428&f=auto",
     "otherImages": [
-      "https://static.pullandbear.net/assets/public/7de4/6317/2f374183bdb6/102f815ead81/03243501400-A1M/03243501400-A1M.jpg?ts=1738594952945&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/89de/0b10/5570497ebd26/be40e4c453ef/03243501400-A2M/03243501400-A2M.jpg?ts=1738594952420&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/9c2d/1f14/705c4a678e44/cbd7372371e0/03243501400-A3M/03243501400-A3M.jpg?ts=1738598532087&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/973d/c93b/5cac4d4e91b7/bc8d6516a22d/03243501400-A4M/03243501400-A4M.jpg?ts=1738595164469&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/953e/0562/18d94e9fa3c3/535456a79501/03243501400-A5M/03243501400-A5M.jpg?ts=1719938877713&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/1b22/885b/e0164f9887e3/e17d230e0f00/03243501400-A6M/03243501400-A6M.jpg?ts=1720788851869&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/723c/5c9b/4752424585e2/3222ada101b5/03243501400-A8M/03243501400-A8M.jpg?ts=1720789340351&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/723c/5c9b/4752424585e2/3222ada101b5/03243501400-A8M/03243501400-A8M.jpg?ts=1720789340351&w=644&f=auto"
+      "https://static.pullandbear.net/assets/public/53e8/d4d9/30f441a8a8e2/a2a6cb52788b/03248501250-a6m/03248501250-a6m.jpg?ts=1738598765797&w=428&f=auto"
+      
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/fa34/6f40/f1b046ee9832/7c3121ba4208/07694506434-A6M/07694506434-A6M.jpg?ts=1716823234204&w=264&f=auto",
@@ -1403,14 +1405,17 @@
       "https://static.pullandbear.net/assets/public/d475/62d6/c50f4855af16/819ac0396884/03243501800-A1M/03243501800-A1M.jpg?ts=1738598531719&w=644&f=auto"
     ],
     "gender": "Male",
-    "quantity": 1,
+    "quantity": 45,
     "type": "Shirt",
     "title": "Classic White Shirt",
-    "prevPrice": 700,
+    "prevPrice": 24.99,
     "views": 2,
-    "price": 550,
+    "price": 19.99,
     "briefDescription": "A stylish and comfortable cotton shirt, perfect for casual and formal wear.",
     "model": "Size L",
+    "color": "Blanc",
+    "colorHex": "#FFFFFF",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
     "mustHaveCategory": "none",
     "discountNumber": 13,
     "brand": "addidas",
@@ -1420,14 +1425,8 @@
     "id": "47",
     "mainImage": "https://static.pullandbear.net/assets/public/cff2/9f1d/5459447ea866/a926c33c1421/03248501800-a6m/03248501800-a6m.jpg?ts=1738598770001&w=428&f=auto",
     "otherImages": [
-      "https://static.pullandbear.net/assets/public/7de4/6317/2f374183bdb6/102f815ead81/03243501400-A1M/03243501400-A1M.jpg?ts=1738594952945&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/89de/0b10/5570497ebd26/be40e4c453ef/03243501400-A2M/03243501400-A2M.jpg?ts=1738594952420&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/9c2d/1f14/705c4a678e44/cbd7372371e0/03243501400-A3M/03243501400-A3M.jpg?ts=1738598532087&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/973d/c93b/5cac4d4e91b7/bc8d6516a22d/03243501400-A4M/03243501400-A4M.jpg?ts=1738595164469&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/953e/0562/18d94e9fa3c3/535456a79501/03243501400-A5M/03243501400-A5M.jpg?ts=1719938877713&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/1b22/885b/e0164f9887e3/e17d230e0f00/03243501400-A6M/03243501400-A6M.jpg?ts=1720788851869&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/723c/5c9b/4752424585e2/3222ada101b5/03243501400-A8M/03243501400-A8M.jpg?ts=1720789340351&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/723c/5c9b/4752424585e2/3222ada101b5/03243501400-A8M/03243501400-A8M.jpg?ts=1720789340351&w=644&f=auto"
+      "https://static.pullandbear.net/assets/public/cff2/9f1d/5459447ea866/a926c33c1421/03248501800-a6m/03248501800-a6m.jpg?ts=1738598770001&w=428&f=auto"
+      
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/fa34/6f40/f1b046ee9832/7c3121ba4208/07694506434-A6M/07694506434-A6M.jpg?ts=1716823234204&w=264&f=auto",
@@ -1437,12 +1436,15 @@
     "gender": "Male",
     "type": "Shirt",
     "title": "Classic Cotton Shirt",
-    "prevPrice": 39.88,
-    "quantity": 1,
+    "prevPrice": 34.99,
+    "quantity": 45,
     "views": 10,
-    "price": 25.99,
+    "price": 24.99,
     "briefDescription": "A stylish and comfortable cotton shirt, perfect for casual and formal wear.",
     "model": "Size L",
+    "color": "Noir",
+    "colorHex": "#000000",
+    "sizes": ["S", "M", "L", "XL"],
     "discountNumber": 18,
     "discount": true,
     "mustHaveCategory": "none",
@@ -1452,14 +1454,8 @@
     "id": "48",
     "mainImage": "https://static.pullandbear.net/assets/public/85c9/86f3/de9047e58ded/42f8e0892d1f/07249504500-A6M/07249504500-A6M.jpg?ts=1718615439501&w=428&f=auto",
     "otherImages": [
-      "https://static.pullandbear.net/assets/public/7de4/6317/2f374183bdb6/102f815ead81/03243501400-A1M/03243501400-A1M.jpg?ts=1738594952945&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/89de/0b10/5570497ebd26/be40e4c453ef/03243501400-A2M/03243501400-A2M.jpg?ts=1738594952420&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/9c2d/1f14/705c4a678e44/cbd7372371e0/03243501400-A3M/03243501400-A3M.jpg?ts=1738598532087&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/973d/c93b/5cac4d4e91b7/bc8d6516a22d/03243501400-A4M/03243501400-A4M.jpg?ts=1738595164469&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/953e/0562/18d94e9fa3c3/535456a79501/03243501400-A5M/03243501400-A5M.jpg?ts=1719938877713&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/1b22/885b/e0164f9887e3/e17d230e0f00/03243501400-A6M/03243501400-A6M.jpg?ts=1720788851869&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/723c/5c9b/4752424585e2/3222ada101b5/03243501400-A8M/03243501400-A8M.jpg?ts=1720789340351&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/723c/5c9b/4752424585e2/3222ada101b5/03243501400-A8M/03243501400-A8M.jpg?ts=1720789340351&w=644&f=auto"
+      "https://static.pullandbear.net/assets/public/85c9/86f3/de9047e58ded/42f8e0892d1f/07249504500-A6M/07249504500-A6M.jpg?ts=1718615439501&w=428&f=auto"
+      
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/fa34/6f40/f1b046ee9832/7c3121ba4208/07694506434-A6M/07694506434-A6M.jpg?ts=1716823234204&w=264&f=auto",
@@ -1468,13 +1464,16 @@
     ],
     "gender": "Male",
     "type": "Shirt",
-    "quantity": 1,
+    "quantity": 45,
     "title": "Classic Cotton Shirt",
-    "prevPrice": 39.88,
+    "prevPrice": 39.99,
     "views": 10,
-    "price": 25.99,
+    "price": 24.99,
     "briefDescription": "A stylish and comfortable cotton shirt, perfect for casual and formal wear.",
     "model": "Size L",
+    "color": "Vert",
+    "colorHex": "#008000",
+    "sizes": ["XS", "S", "M", "L", "XL"],
     "mustHaveCategory": "none",
     "brand": "addidas"
   },
@@ -1482,14 +1481,8 @@
     "id": "49",
     "mainImage": "https://static.pullandbear.net/assets/public/6b11/d031/7bc24b84ab1b/b66e5afd33a2/03590502500-A6M/03590502500-A6M.jpg?ts=1737127080027&w=428&f=auto",
     "otherImages": [
-      "https://static.pullandbear.net/assets/public/7de4/6317/2f374183bdb6/102f815ead81/03243501400-A1M/03243501400-A1M.jpg?ts=1738594952945&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/89de/0b10/5570497ebd26/be40e4c453ef/03243501400-A2M/03243501400-A2M.jpg?ts=1738594952420&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/9c2d/1f14/705c4a678e44/cbd7372371e0/03243501400-A3M/03243501400-A3M.jpg?ts=1738598532087&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/973d/c93b/5cac4d4e91b7/bc8d6516a22d/03243501400-A4M/03243501400-A4M.jpg?ts=1738595164469&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/953e/0562/18d94e9fa3c3/535456a79501/03243501400-A5M/03243501400-A5M.jpg?ts=1719938877713&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/1b22/885b/e0164f9887e3/e17d230e0f00/03243501400-A6M/03243501400-A6M.jpg?ts=1720788851869&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/723c/5c9b/4752424585e2/3222ada101b5/03243501400-A8M/03243501400-A8M.jpg?ts=1720789340351&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/723c/5c9b/4752424585e2/3222ada101b5/03243501400-A8M/03243501400-A8M.jpg?ts=1720789340351&w=644&f=auto"
+      "https://static.pullandbear.net/assets/public/6b11/d031/7bc24b84ab1b/b66e5afd33a2/03590502500-A6M/03590502500-A6M.jpg?ts=1737127080027&w=428&f=auto"
+      
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/fa34/6f40/f1b046ee9832/7c3121ba4208/07694506434-A6M/07694506434-A6M.jpg?ts=1716823234204&w=264&f=auto",
@@ -1498,13 +1491,16 @@
     ],
     "gender": "Male",
     "type": "Shirt",
-    "title": "Classic Cotton Sh   irt",
-    "prevPrice": 39.88,
+    "title": "Classic Cotton Shirt",
+    "prevPrice": 29.99,
     "views": 9,
-    "price": 25.99,
+    "price": 24.99,
     "briefDescription": "A stylish and comfortable cotton shirt, perfect for casual and formal wear.",
-    "quantity": 1,
+    "quantity": 31,
     "model": "Size L",
+    "color": "Gris",
+    "colorHex": "#808080",
+    "sizes": ["XS", "S", "M", "XL"],
     "discountNumber": 39,
     "discount": true,
     "mustHaveCategory": "none",
@@ -1834,13 +1830,14 @@
   },
   {
     "id": "61",
-    "mainImage": "https://static.pullandbear.net/assets/public/1b22/885b/e0164f9887e3/e17d230e0f00/03243501400-A6M/03243501400-A6M.jpg?ts=1720788851869&w=644&f=auto",
+    "mainImage": "https://static.pullandbear.net/assets/public/d50e/72df/d18a4fa7b0ee/ac6ad04c51e4/03248515400-A7M/03248515400-A7M.jpg?ts=1739445424865&w=644&f=auto",
     "otherImages": [
-      "https://static.pullandbear.net/assets/public/1b22/885b/e0164f9887e3/e17d230e0f00/03243501400-A6M/03243501400-A6M.jpg?ts=1720788851869&w=644&f=auto",
+      "https://static.pullandbear.net/assets/public/7de4/6317/2f374183bdb6/102f815ead81/03243501400-A1M/03243501400-A1M.jpg?ts=1738594952945&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/89de/0b10/5570497ebd26/be40e4c453ef/03243501400-A2M/03243501400-A2M.jpg?ts=1738594952420&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/9c2d/1f14/705c4a678e44/cbd7372371e0/03243501400-A3M/03243501400-A3M.jpg?ts=1738598532087&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/973d/c93b/5cac4d4e91b7/bc8d6516a22d/03243501400-A4M/03243501400-A4M.jpg?ts=1738595164469&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/953e/0562/18d94e9fa3c3/535456a79501/03243501400-A5M/03243501400-A5M.jpg?ts=1719938877713&w=644&f=auto",
+      "https://static.pullandbear.net/assets/public/1b22/885b/e0164f9887e3/e17d230e0f00/03243501400-A6M/03243501400-A6M.jpg?ts=1720788851869&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/723c/5c9b/4752424585e2/3222ada101b5/03243501400-A8M/03243501400-A8M.jpg?ts=1720789340351&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/723c/5c9b/4752424585e2/3222ada101b5/03243501400-A8M/03243501400-A8M.jpg?ts=1720789340351&w=644&f=auto"
     ],
@@ -1852,14 +1849,17 @@
     "gender": "Male",
     "type": "Shirt",
     "title": "Classic Cotton Shirt",
-    "prevPrice": 700,
-    "quantity": 1,
-    "views": 7,
-    "price": 599,
+    "prevPrice": 29.99,
+    "quantity": 31,
+    "views": 8,
+    "price": 24.99,
     "briefDescription": "A stylish and comfortable cotton shirt, perfect for casual and formal wear.",
     "model": "Size L",
+    "color": "Bleu",
+    "colorHex": "#0000FF",
+    "sizes": ["XS", "S", "M", "L"],
     "mustHaveCategory": "none",
-    "brand": "nike"
+    "brand": "northface"
   },
   {
     "id": "62",
@@ -1870,9 +1870,8 @@
       "https://static.pullandbear.net/assets/public/cf6b/1a32/7f274ee6b75c/209bad5013b3/03250511251-A8M/03250511251-A8M.jpg?ts=1741623193306&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/68cd/0b4b/ce884f939b31/7aa3c2f2d201/03250511251-A2M/03250511251-A2M.jpg?ts=1743766817732&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/700c/9f71/da954f30a972/666f64a58b1d/03250511251-A1M/03250511251-A1M.jpg?ts=1743766817468&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/d8fc/763a/4d324674b330/221c0d53188d/03250511251-A4M/03250511251-A4M.jpg?ts=1743766817948&w=644&f=auto",
-      "",
-      ""
+      "https://static.pullandbear.net/assets/public/d8fc/763a/4d324674b330/221c0d53188d/03250511251-A4M/03250511251-A4M.jpg?ts=1743766817948&w=644&f=auto"
+      
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/fa34/6f40/f1b046ee9832/7c3121ba4208/07694506434-A6M/07694506434-A6M.jpg?ts=1716823234204&w=264&f=auto",
@@ -1882,12 +1881,15 @@
     "gender": "Male",
     "type": "Shirt",
     "title": "White Cotton Shirt",
-    "prevPrice": 988,
-    "quantity": 1,
+    "prevPrice": 34.99,
+    "quantity": 38,
     "views": 8,
-    "price": 599,
+    "price": 29.99,
     "briefDescription": "A stylish and comfortable cotton shirt, perfect for casual and formal wear.",
     "model": "Size L",
+    "color": "Blanc",
+    "colorHex": "#FFFFFF",
+    "sizes": ["S", "M", "L", "XL"],
     "discount": true,
     "discountNumber": 25,
     "mustHaveCategory": "none",
@@ -1913,12 +1915,15 @@
     "gender": "Male",
     "type": "Shirt",
     "title": "Dark Grey Cotton Shirt",
-    "prevPrice": 880,
-    "quantity": 1,
+    "prevPrice": 39.99,
+    "quantity": 32,
     "views": 7,
-    "price": 670,
+    "price": 34.99,
     "briefDescription": "A stylish and comfortable cotton shirt, perfect for casual and formal wear.",
     "model": "Size L",
+    "color": "Noir",
+    "colorHex": "#000000",
+    "sizes": ["XS", "M", "L", "XXL"],
     "mustHaveCategory": "none",
     "brand": "nike"
   },
@@ -1931,8 +1936,8 @@
       "https://static.pullandbear.net/assets/public/22c7/dbc0/ef3641518782/016774d28669/03250510400-A8M/03250510400-A8M.jpg?ts=1741623193781&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/d9f5/6d43/2e1b462db784/021b3cf06797/03250510400-A3M/03250510400-A3M.jpg?ts=1743766815474&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/15dd/59ca/826e41b7ac82/0522c9ed32ab/03250510400-A2M/03250510400-A2M.jpg?ts=1743766815530&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/2000/ec5e/d36e4da8a6e3/b2cb575bec51/03250510400-A1M/03250510400-A1M.jpg?ts=1743766814800&w=644&f=auto",
-      ""
+      "https://static.pullandbear.net/assets/public/2000/ec5e/d36e4da8a6e3/b2cb575bec51/03250510400-A1M/03250510400-A1M.jpg?ts=1743766814800&w=644&f=auto"
+      
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/fa34/6f40/f1b046ee9832/7c3121ba4208/07694506434-A6M/07694506434-A6M.jpg?ts=1716823234204&w=264&f=auto",
@@ -1942,12 +1947,15 @@
     "gender": "Male",
     "type": "Shirt",
     "title": "Blue Cotton Shirt",
-    "prevPrice": 880,
-    "quantity": 1,
+    "prevPrice": 39.99,
+    "quantity": 38,
     "views": 6,
-    "price": 550,
+    "price": 34.99,
     "briefDescription": "A stylish and comfortable cotton shirt, perfect for casual and formal wear.",
     "model": "Size L",
+    "color": "Bleu",
+    "colorHex": "#0000FF",
+    "sizes": ["S", "M", "L", "XL"],
     "mustHaveCategory": "none",
     "brand": "nike"
   },
@@ -2198,10 +2206,8 @@
       "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/JPG-100249322_B_Torso_eCom.jpg?v=1740148647",
       "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/JPG-100249322_B_Model_eCom.jpg?v=1740148647",
       "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/JPG-100249322_Sid_Model_eCom.jpg?v=1740148647",
-      "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/JPG-100249322_F_Model_eCom.jpg?v=1740148647",
-      "https://static.pullandbear.net/assets/public/1b22/885b/e0164f9887e3/e17d230e0f00/03243501400-A6M/03243501400-A6M.jpg?ts=1720788851869&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/723c/5c9b/4752424585e2/3222ada101b5/03243501400-A8M/03243501400-A8M.jpg?ts=1720789340351&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/723c/5c9b/4752424585e2/3222ada101b5/03243501400-A8M/03243501400-A8M.jpg?ts=1720789340351&w=644&f=auto"
+      "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/JPG-100249322_F_Model_eCom.jpg?v=1740148647"
+
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/fa34/6f40/f1b046ee9832/7c3121ba4208/07694506434-A6M/07694506434-A6M.jpg?ts=1716823234204&w=264&f=auto",
@@ -2212,13 +2218,16 @@
     "type": "Shirt",
     "title": "Pique Polo Shirt",
     "discount": true,
-    "prevPrice": 800,
-    "quantity": 1,
+    "prevPrice": 44.99,
+    "quantity": 30,
     "discountNumber": 24,
     "views": 7,
-    "price": 700,
+    "price": 39.99,
     "briefDescription": "A comfortable golf polo that wicks sweat away from your skin.",
     "model": "Size L",
+    "color": "Vert",
+    "colorHex": "#008000",
+    "sizes": ["M", "L", "XL", "XXL"],
     "mustHaveCategory": "none",
     "brand": "reebok"
   },
@@ -2230,9 +2239,8 @@
       "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/JPG-100249319_B_Torso_eCom.jpg?v=1740147691",
       "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/JPG-100249319_B_Model_eCom.jpg?v=1740147691",
       "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/JPG-100249319_Sid_Model_eCom.jpg?v=1740147691",
-      "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/JPG-100249319_F_Model_eCom.jpg?v=1740147691",
-      "",
-      ""
+      "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/JPG-100249319_F_Model_eCom.jpg?v=1740147691"
+      
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/fa34/6f40/f1b046ee9832/7c3121ba4208/07694506434-A6M/07694506434-A6M.jpg?ts=1716823234204&w=264&f=auto",
@@ -2242,12 +2250,15 @@
     "gender": "Male",
     "type": "Shirt",
     "title": "Classic Red Shirt",
-    "prevPrice": 1800,
-    "quantity": 1,
+    "prevPrice": 44.99,
+    "quantity": 30,
     "views": 8,
-    "price": 1200,
+    "price": 39.99,
     "briefDescription": "  A lightweight and comfortable Red  polo shirt made for golf",
     "model": "Size L",
+    "color": "Rouge",
+    "colorHex": "#FF0000",
+    "sizes": ["XS", "S", "M", "L", "XL"],
     "mustHaveCategory": "none",
     "brand": "reebok"
   },
@@ -2270,45 +2281,19 @@
     "gender": "female",
     "type": "Shirt",
     "title": "Classic Cotton Shirt",
-    "prevPrice": 700,
-    "quantity": 1,
+    "prevPrice": 29.99,
+    "quantity": 38,
     "views": 9,
-    "price": 600,
+    "price": 24.99,
     "briefDescription": "A stylish and comfortable cotton shirt, perfect for casual and formal wear.",
     "model": "Size L",
+    "color": "Noir",
+    "colorHex": "#000000",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
     "mustHaveCategory": "none",
     "brand": "reebok"
   },
-  {
-    "id": "76",
-    "mainImage": "https://static.pullandbear.net/assets/public/d50e/72df/d18a4fa7b0ee/ac6ad04c51e4/03248515400-A7M/03248515400-A7M.jpg?ts=1739445424865&w=644&f=auto",
-    "otherImages": [
-      "https://static.pullandbear.net/assets/public/7de4/6317/2f374183bdb6/102f815ead81/03243501400-A1M/03243501400-A1M.jpg?ts=1738594952945&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/89de/0b10/5570497ebd26/be40e4c453ef/03243501400-A2M/03243501400-A2M.jpg?ts=1738594952420&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/9c2d/1f14/705c4a678e44/cbd7372371e0/03243501400-A3M/03243501400-A3M.jpg?ts=1738598532087&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/973d/c93b/5cac4d4e91b7/bc8d6516a22d/03243501400-A4M/03243501400-A4M.jpg?ts=1738595164469&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/953e/0562/18d94e9fa3c3/535456a79501/03243501400-A5M/03243501400-A5M.jpg?ts=1719938877713&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/1b22/885b/e0164f9887e3/e17d230e0f00/03243501400-A6M/03243501400-A6M.jpg?ts=1720788851869&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/723c/5c9b/4752424585e2/3222ada101b5/03243501400-A8M/03243501400-A8M.jpg?ts=1720789340351&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/723c/5c9b/4752424585e2/3222ada101b5/03243501400-A8M/03243501400-A8M.jpg?ts=1720789340351&w=644&f=auto"
-    ],
-    "completeSetImages": [
-      "https://static.pullandbear.net/assets/public/fa34/6f40/f1b046ee9832/7c3121ba4208/07694506434-A6M/07694506434-A6M.jpg?ts=1716823234204&w=264&f=auto",
-      "https://static.pullandbear.net/2/photos//2024/V/0/2/p/4892/552/250/4892552250_4_1_0.jpg?imwidth=%3Awidth%3A&ts=1704966611452&w=264&f=auto",
-      "https://static.pullandbear.net/assets/public/d475/62d6/c50f4855af16/819ac0396884/03243501800-A1M/03243501800-A1M.jpg?ts=1738598531719&w=644&f=auto"
-    ],
-    "gender": "Male",
-    "type": "Shirt",
-    "title": "Classic Cotton Shirt",
-    "prevPrice": 3200,
-    "quantity": 1,
-    "views": 10,
-    "price": 2200,
-    "briefDescription": "A stylish and comfortable cotton shirt, perfect for casual and formal wear.",
-    "model": "Size L",
-    "mustHaveCategory": "none",
-    "brand": "reebok"
-  },
+
   {
     "id": "77",
     "mainImage": "https://nb.scene7.com/is/image/NB/ms41504dus_nb_73_i?$dw_detail_main_lg$&bgc=f1f1f1&layer=1&bgcolor=f1f1f1&blendMode=mult&scale=10&wid=1600&hei=1600",
@@ -2375,8 +2360,8 @@
       "https://nb.scene7.com/is/image/NB/wt51930sst_nb_74_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
       "https://nb.scene7.com/is/image/NB/wt51930sst_nb_71_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
       "https://nb.scene7.com/is/image/NB/wt51930sst_nb_75_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
-      "https://nb.scene7.com/is/image/NB/wt51930sst_nb_72_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
-      ""
+      "https://nb.scene7.com/is/image/NB/wt51930sst_nb_72_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880"
+    
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/fa34/6f40/f1b046ee9832/7c3121ba4208/07694506434-A6M/07694506434-A6M.jpg?ts=1716823234204&w=264&f=auto",
@@ -2386,12 +2371,15 @@
     "gender": "female",
     "type": "Shirt",
     "title": "Classic Cotton Shirt",
-    "prevPrice": 1200,
-    "quantity": 1,
+    "prevPrice": 39.99,
+    "quantity": 40,
     "views": 7,
-    "price": 800,
+    "price": 34.99,
     "briefDescription": "A stylish and comfortable cotton shirt, perfect for casual and formal wear.",
     "model": "Size L",
+    "color": "Beige",
+    "colorHex": "#D8C3A5",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
     "mustHaveCategory": "none",
     "brand": "newbalance"
   },
@@ -2414,12 +2402,15 @@
     "gender": "female",
     "type": "Shirt",
     "title": "Debut Sculpture T-Shirt",
-    "prevPrice": 1100,
-    "quantity": 1,
+    "prevPrice": 39.99,
+    "quantity": 40,
     "views": 6,
-    "price": 900,
+    "price": 34.99,
     "briefDescription": "A stylish and comfortable cotton shirt, perfect for casual and formal wear.",
     "model": "Size L",
+    "color": "Rose",
+    "colorHex": "#FFC0CB",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
     "mustHaveCategory": "none",
     "brand": "newbalance"
   },
@@ -2443,12 +2434,15 @@
     "gender": "female",
     "type": "Shirt",
     "title": "Flower Cropped T-Shirt",
-    "prevPrice": 1200,
-    "quantity": 1,
+    "prevPrice": 39.99,
+    "quantity": 38,
     "views": 7,
-    "price": 700,
+    "price": 34.99,
     "briefDescription": "A stylish and comfortable cotton shirt, perfect for casual and formal wear.",
     "model": "Size L",
+    "color": "Violet",
+    "colorHex": "#800080",
+    "sizes": ["XS", "S", "M", "L", "XL"],
     "mustHaveCategory": "none",
     "brand": "newbalance"
   },
@@ -2459,10 +2453,8 @@
       "https://nb.scene7.com/is/image/NB/mt51674bk_nb_30_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
       "https://nb.scene7.com/is/image/NB/mt51674bk_nb_31_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
       "https://nb.scene7.com/is/image/NB/mt51674bk_nb_32_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
-      "https://nb.scene7.com/is/image/NB/mt51674bk_nb_33_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
-      "",
-      "",
-      ""
+      "https://nb.scene7.com/is/image/NB/mt51674bk_nb_33_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880"
+      
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/fa34/6f40/f1b046ee9832/7c3121ba4208/07694506434-A6M/07694506434-A6M.jpg?ts=1716823234204&w=264&f=auto",
@@ -2472,12 +2464,15 @@
     "gender": "unisex",
     "type": "Shirt",
     "title": "Shoe Schematics T-Shirt",
-    "prevPrice": 1200,
-    "quantity": 1,
+    "prevPrice": 34.99,
+    "quantity": 44,
     "views": 6,
-    "price": 800,
+    "price": 29.99,
     "briefDescription": "A stylish and comfortable cotton shirt, perfect for casual and formal wear.",
     "model": "Size L",
+    "color": "Noir",
+    "colorHex": "#000000",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
     "mustHaveCategory": "none",
     "brand": "newbalance"
   },
@@ -2488,12 +2483,8 @@
       "https://nb.scene7.com/is/image/NB/mt51676ahh_nb_31_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
       "https://nb.scene7.com/is/image/NB/mt51676ahh_nb_30_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
       "https://nb.scene7.com/is/image/NB/mt51676ahh_nb_33_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
-      "https://nb.scene7.com/is/image/NB/mt51676ahh_nb_32_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
-      "",
-      "",
-      "",
-      "",
-      ""
+      "https://nb.scene7.com/is/image/NB/mt51676ahh_nb_32_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880"
+      
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/fa34/6f40/f1b046ee9832/7c3121ba4208/07694506434-A6M/07694506434-A6M.jpg?ts=1716823234204&w=264&f=auto",
@@ -2503,12 +2494,15 @@
     "gender": "unisex",
     "type": "Shirt",
     "title": "Classic Crest Shirt",
-    "prevPrice": 1200,
-    "quantity": 1,
+    "prevPrice": 34.99,
+    "quantity": 30,
     "views": 5,
-    "price": 1100,
+    "price": 29.99,
     "briefDescription": "This midweight cotton tee offers a relaxed fit and timeless graphic for easy, everyday wear..",
     "model": "Size L",
+    "color": "Gris",
+    "colorHex": "#808080",
+    "sizes": ["XS", "S", "M", "L", "XXL"],
     "mustHaveCategory": "none",
     "brand": "newbalance"
   },
@@ -2518,12 +2512,8 @@
     "otherImages": [
       "https://nb.scene7.com/is/image/NB/mt51675wt_nb_30_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
       "https://nb.scene7.com/is/image/NB/mt51675wt_nb_31_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
-      "https://nb.scene7.com/is/image/NB/mt51675wt_nb_32_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
-      "",
-      "",
-      "",
-      "",
-      ""
+      "https://nb.scene7.com/is/image/NB/mt51675wt_nb_32_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880"
+      
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/fa34/6f40/f1b046ee9832/7c3121ba4208/07694506434-A6M/07694506434-A6M.jpg?ts=1716823234204&w=264&f=auto",
@@ -2533,14 +2523,17 @@
     "gender": "unisex",
     "type": "Shirt",
     "title": "574 Photoreal T-Shirt",
-    "prevPrice": 800,
-    "quantity": 1,
+    "prevPrice": 39.99,
+    "quantity": 29,
     "views": 3,
-    "price": 750,
+    "price": 34.99,
     "briefDescription": "This tee blends heritage and craftsmanship with a bold graphic on soft cotton for an elevated everyday look..",
     "discount": true,
     "discountNumber": 45,
     "model": "Size L",
+    "color": "Gris",
+    "colorHex": "#808080",
+    "sizes": ["XS", "M", "L", "XL"],
     "mustHaveCategory": "none",
     "brand": "newbalance"
   },
@@ -2553,9 +2546,8 @@
       "https://nb.scene7.com/is/image/NB/mt41502ag_nb_71_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
       "https://nb.scene7.com/is/image/NB/mt41502ag_nb_72_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
       "https://nb.scene7.com/is/image/NB/mt41502ag_nb_73_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
-      "https://nb.scene7.com/is/image/NB/mt41502ag_nb_50_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
-      "",
-      ""
+      "https://nb.scene7.com/is/image/NB/mt41502ag_nb_50_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880"
+      
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/fa34/6f40/f1b046ee9832/7c3121ba4208/07694506434-A6M/07694506434-A6M.jpg?ts=1716823234204&w=264&f=auto",
@@ -2565,12 +2557,15 @@
     "gender": "Male",
     "type": "Shirt",
     "title": "Essentials Logo T-Shirt",
-    "prevPrice": 900,
-    "quantity": 1,
+    "prevPrice": 34.99,
+    "quantity": 33,
     "views": 3,
-    "price": 800,
+    "price": 29.99,
     "briefDescription": "A stylish and comfortable cotton shirt, perfect for casual and formal wear.",
     "model": "Size L",
+    "color": "Gris",
+    "colorHex": "#808080",
+    "sizes": ["XS", "M", "L", "XL"],
     "mustHaveCategory": "none",
     "brand": "newbalance"
   },
@@ -2583,9 +2578,8 @@
       "https://nb.scene7.com/is/image/NB/mt51605lin_nb_71_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
       "https://nb.scene7.com/is/image/NB/mt51605lin_nb_72_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
       "https://nb.scene7.com/is/image/NB/mt51605lin_nb_74_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
-      "https://nb.scene7.com/is/image/NB/mt51605lin_nb_75_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
-      "",
-      ""
+      "https://nb.scene7.com/is/image/NB/mt51605lin_nb_75_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880"
+      
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/fa34/6f40/f1b046ee9832/7c3121ba4208/07694506434-A6M/07694506434-A6M.jpg?ts=1716823234204&w=264&f=auto",
@@ -2595,12 +2589,15 @@
     "gender": "Male",
     "type": "Shirt",
     "title": "Graphic Vintage T-Shirt",
-    "prevPrice": 1250,
-    "quantity": 1,
+    "prevPrice": 39.99,
+    "quantity": 40,
     "views": 2,
-    "price": 1200,
+    "price": 34.99,
     "briefDescription": "This vintage-inspired graphic tee elevates your look off-court with premium details and an oversized fit..",
     "model": "Size L",
+    "color": "Beige",
+    "colorHex": "#D8C3A5",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
     "mustHaveCategory": "none",
     "brand": "newbalance"
   },
@@ -2614,8 +2611,8 @@
       "https://nb.scene7.com/is/image/NB/mt51742bk_nb_71_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
       "https://nb.scene7.com/is/image/NB/mt51742bk_nb_72_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
       "https://nb.scene7.com/is/image/NB/mt51742bk_nb_75_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
-      "https://nb.scene7.com/is/image/NB/mt51742bk_nb_74_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
-      ""
+      "https://nb.scene7.com/is/image/NB/mt51742bk_nb_74_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880"
+     
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/fa34/6f40/f1b046ee9832/7c3121ba4208/07694506434-A6M/07694506434-A6M.jpg?ts=1716823234204&w=264&f=auto",
@@ -2625,12 +2622,15 @@
     "gender": "Male",
     "type": "Shirt",
     "title": "Two Swords T-Shirt",
-    "prevPrice": 700,
-    "quantity": 1,
+    "prevPrice": 39.99,
+    "quantity": 35,
     "views": 3,
-    "price": 500,
+    "price": 34.99,
     "briefDescription": "A stylish and comfortable cotton shirt, perfect for casual and formal wear.",
     "model": "Size L",
+    "color": "Noir",
+    "colorHex": "#000000",
+    "sizes": [ "S", "M", "XL"],
     "mustHaveCategory": "none",
     "brand": "newbalance"
   },
@@ -2726,9 +2726,8 @@
     "otherImages": [
       "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/629772/01/bv/fnd/PNA/fmt/png/Wardrobe-Essentials-Women's-Relaxed-Heavy-Tee",
       "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/629772/01/mod01/fnd/PNA/fmt/png/Wardrobe-Essentials-Women's-Relaxed-Heavy-Tee",
-      "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/629772/01/mod02/fnd/PNA/fmt/png/Wardrobe-Essentials-Women's-Relaxed-Heavy-Tee",
-      "",
-      ""
+      "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/629772/01/mod02/fnd/PNA/fmt/png/Wardrobe-Essentials-Women's-Relaxed-Heavy-Tee"
+      
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/fa34/6f40/f1b046ee9832/7c3121ba4208/07694506434-A6M/07694506434-A6M.jpg?ts=1716823234204&w=264&f=auto",
@@ -2738,12 +2737,15 @@
     "gender": "female",
     "type": "Shirt",
     "title": "Relaxed Heavy Tee",
-    "prevPrice": 1200,
-    "quantity": 1,
+    "prevPrice": 44.99,
+    "quantity": 37,
     "views": 6,
-    "price": 1100,
+    "price": 39.99,
     "briefDescription": "A stylish and comfortable cotton shirt, perfect for casual and formal wear.",
     "model": "Size L",
+    "color": "Noir",
+    "colorHex": "#000000",
+    "sizes": ["XS", "M", "L", "XL"],
     "discountNumber": 35,
     "discount": true,
     "mustHaveCategory": "none",
@@ -3035,9 +3037,8 @@
       "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1733517143/NF0A8B691OI-ALTFRONT/Mens-LongSleeve-Evolution-Tee.png",
       "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1733433291/NF0A8B691OI-BACK/Mens-LongSleeve-Evolution-Tee.png",
       "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1733433293/NF0A8B691OI-HERO2/Mens-LongSleeve-Evolution-Tee.png",
-      "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1733433292/NF0A8B691OI-HERO/Mens-LongSleeve-Evolution-Tee.png",
-      "",
-      ""
+      "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1733433292/NF0A8B691OI-HERO/Mens-LongSleeve-Evolution-Tee.png"
+      
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/fa34/6f40/f1b046ee9832/7c3121ba4208/07694506434-A6M/07694506434-A6M.jpg?ts=1716823234204&w=264&f=auto",
@@ -3047,12 +3048,15 @@
     "gender": "Male",
     "type": "Shirt",
     "title": "Classic Cotton Shirt",
-    "prevPrice": 1200,
-    "quantity": 1,
+    "prevPrice": 44.99,
+    "quantity": 35,
     "views": 5,
-    "price": 1000,
+    "price": 39.99,
     "briefDescription": "A stylish and comfortable cotton shirt, perfect for casual and formal wear.",
     "model": "Size L",
+    "color": "Marron",
+    "colorHex": "#8B4513",
+    "sizes": ["XS", "S", "M", "L", "XL"],
     "mustHaveCategory": "none",
     "brand": "northface"
   },
@@ -3063,9 +3067,8 @@
       "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1740090662/NF0A8B8BCQO-ALTFRONT/Womens-Core-Box-Half-Dome-ShortSleeve-Tee.png",
       "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1739469594/NF0A8B8BCQO-BACK/Womens-Core-Box-Half-Dome-ShortSleeve-Tee.png",
       "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1739469596/NF0A8B8BCQO-HERO/Womens-Core-Box-Half-Dome-ShortSleeve-Tee.png",
-      "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1739469597/NF0A8B8BCQO-HERO2/Womens-Core-Box-Half-Dome-ShortSleeve-Tee.png",
-      "",
-      ""
+      "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1739469597/NF0A8B8BCQO-HERO2/Womens-Core-Box-Half-Dome-ShortSleeve-Tee.png"
+      
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/fa34/6f40/f1b046ee9832/7c3121ba4208/07694506434-A6M/07694506434-A6M.jpg?ts=1716823234204&w=264&f=auto",
@@ -3075,12 +3078,15 @@
     "gender": "female",
     "type": "Shirt",
     "title": "Classic Cotton Shirt",
-    "prevPrice": 1200,
-    "quantity": 1,
+    "prevPrice": 34.99,
+    "quantity": 31,
     "views": 4,
-    "price": 800,
+    "price": 29.99,
     "briefDescription": "A stylish and comfortable cotton shirt, perfect for casual and formal wear.",
     "model": "Size L",
+    "color": "Gris",
+    "colorHex": "#808080",
+    "sizes": ["S", "M", "L", "XL"],
     "mustHaveCategory": "none",
     "brand": "northface"
   },
@@ -3092,11 +3098,8 @@
       "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1733432617/NF0A8B6YJK3-HERO/Womens-ShortSleeve-Evolution-Oversized-Tee.png",
       "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1733432620/NF0A8B6YJK3-HERO2/Womens-ShortSleeve-Evolution-Oversized-Tee.png",
       "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1733432622/NF0A8B6YJK3-HERO3/Womens-ShortSleeve-Evolution-Oversized-Tee.png",
-      "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1733432616/NF0A8B6YJK3-BACK/Womens-ShortSleeve-Evolution-Oversized-Tee.png",
-      "",
-      "",
-      "",
-      ""
+      "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1733432616/NF0A8B6YJK3-BACK/Womens-ShortSleeve-Evolution-Oversized-Tee.png"
+      
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/fa34/6f40/f1b046ee9832/7c3121ba4208/07694506434-A6M/07694506434-A6M.jpg?ts=1716823234204&w=264&f=auto",
@@ -3106,12 +3109,15 @@
     "gender": "unisex",
     "type": "Shirt",
     "title": "Classic Cotton Shirt",
-    "prevPrice": 1200,
-    "quantity": 1,
+    "prevPrice": 34.99,
+    "quantity": 35,
     "views": 3,
-    "price": 1100,
+    "price": 29.99,
     "briefDescription": "      An oversized length and soft materials will make the Women’s Short-Sleeve Evolution Oversized Tee an any-season go-to. This tee is made using at least 85% Climate Conscious Cotton grown in the U.S. by farmers practicing regenerative agriculture.",
     "model": "Size L",
+    "color": "Noir",
+    "colorHex": "#000000",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
     "mustHaveCategory": "none",
     "brand": "northface"
   },
@@ -3292,36 +3298,7 @@
     "mustHaveCategory": "none",
     "brand": "northface"
   },
-  {
-    "id": "111",
-    "mainImage": "https://static.pullandbear.net/assets/public/d50e/72df/d18a4fa7b0ee/ac6ad04c51e4/03248515400-A7M/03248515400-A7M.jpg?ts=1739445424865&w=644&f=auto",
-    "otherImages": [
-      "https://static.pullandbear.net/assets/public/7de4/6317/2f374183bdb6/102f815ead81/03243501400-A1M/03243501400-A1M.jpg?ts=1738594952945&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/89de/0b10/5570497ebd26/be40e4c453ef/03243501400-A2M/03243501400-A2M.jpg?ts=1738594952420&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/9c2d/1f14/705c4a678e44/cbd7372371e0/03243501400-A3M/03243501400-A3M.jpg?ts=1738598532087&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/973d/c93b/5cac4d4e91b7/bc8d6516a22d/03243501400-A4M/03243501400-A4M.jpg?ts=1738595164469&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/953e/0562/18d94e9fa3c3/535456a79501/03243501400-A5M/03243501400-A5M.jpg?ts=1719938877713&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/1b22/885b/e0164f9887e3/e17d230e0f00/03243501400-A6M/03243501400-A6M.jpg?ts=1720788851869&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/723c/5c9b/4752424585e2/3222ada101b5/03243501400-A8M/03243501400-A8M.jpg?ts=1720789340351&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/723c/5c9b/4752424585e2/3222ada101b5/03243501400-A8M/03243501400-A8M.jpg?ts=1720789340351&w=644&f=auto"
-    ],
-    "completeSetImages": [
-      "https://static.pullandbear.net/assets/public/fa34/6f40/f1b046ee9832/7c3121ba4208/07694506434-A6M/07694506434-A6M.jpg?ts=1716823234204&w=264&f=auto",
-      "https://static.pullandbear.net/2/photos//2024/V/0/2/p/4892/552/250/4892552250_4_1_0.jpg?imwidth=%3Awidth%3A&ts=1704966611452&w=264&f=auto",
-      "https://static.pullandbear.net/assets/public/d475/62d6/c50f4855af16/819ac0396884/03243501800-A1M/03243501800-A1M.jpg?ts=1738598531719&w=644&f=auto"
-    ],
-    "gender": "Male",
-    "type": "Shirt",
-    "title": "Classic Cotton Shirt",
-    "prevPrice": 3200,
-    "quantity": 1,
-    "views": 8,
-    "price": 2200,
-    "briefDescription": "A stylish and comfortable cotton shirt, perfect for casual and formal wear.",
-    "model": "Size L",
-    "mustHaveCategory": "none",
-    "brand": "northface"
-  },
+  
   {
     "id": "112",
     "mainImage": "https://static.pullandbear.net/assets/public/dee0/8243/81e145a38f29/4caa9268ae9c/03752405959-A6M/03752405959-A6M.jpg?ts=1738663926827&w=644&f=auto",
@@ -3888,13 +3865,10 @@
     "id": "131",
     "mainImage": "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/7bd5ad66e0b7407d8368315e1a88e293_9366/Essentials_Boyfriend_Tee_Black_IY7321_01_laydown.jpg",
     "otherImages": [
-      "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/7bd5ad66e0b7407d8368315e1a88e293_9366/Essentials_Boyfriend_Tee_Black_IY7321_01_laydown.jpg",
-      "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/1344594c36db443eb7a5db8e6871f380_9366/Essentials_Boyfriend_Tee_Black_IY7321_42_detail.jpg",
-      "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/e8a771fc156541cf8f58d362bb4ca358_9366/Essentials_Boyfriend_Tee_Black_IY7321_41_detail.jpg",
-      "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/8ebd28da22724168b75b58f14df6062a_9366/Essentials_Boyfriend_Tee_Black_IY7321_25_model.jpg",
-      "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/33094a4994f24864ba352ae485065499_9366/Essentials_Boyfriend_Tee_Black_IY7321_23_hover_model.jpg",
-      "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/ab7a331cc953476a933c2fd886bd075b_9366/Essentials_Boyfriend_Tee_Black_IY7321_21_model.jpg",
-      ""
+      "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/7bd5ad66e0b7407d8368315e1a88e293_9366/Essentials_Boyfriend_Tee_Black_IY7321_01_laydown.jpg"
+
+      
+      
     ],
     "completeSetImages": [
       "images/sneakers_set_1.jpg",
@@ -3904,12 +3878,15 @@
     "gender": "unisex",
     "type": "shirt",
     "title": "Essentials tee",
-    "quantity": 1,
-    "prevPrice": 970,
-    "price": 900,
+    "quantity": 30,
+    "prevPrice": 34.99,
+    "price": 29.99,
     "views": 4,
     "briefDescription": " Soft cotton jersey flows with your every movement while the relaxed shape creates an effortlessly cool vibe",
-    "model": "Size 42",
+    "model": "Size L",
+    "color": "Noir",
+    "colorHex": "#000000",
+    "sizes": ["XS", "M", "L", "XL"],
     "mustHaveCategory": "",
     "brand": "addidas"
   },
@@ -3917,12 +3894,8 @@
     "id": "132",
     "mainImage": "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/c9e5095e709c4e9883d83b3ff2060906_9366/Essentials_Ribbed_Tee_White_JC9026_01_laydown.jpg",
     "otherImages": [
-      "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/c9e5095e709c4e9883d83b3ff2060906_9366/Essentials_Ribbed_Tee_White_JC9026_01_laydown.jpg",
-      "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/550b3d8f0c5e4c0a9e5d92d2cb040b35_9366/Essentials_Ribbed_Tee_White_JC9026_41_detail.jpg",
-      "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/edb0e769719645cd9ad9ddbfa2039b67_9366/Essentials_Ribbed_Tee_White_JC9026_42_detail.jpg",
-      "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/8689cd9409a849adbc9f480a09ef2f2c_9366/Essentials_Ribbed_Tee_White_JC9026_21_model.jpg",
-      "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/d69281d86f2543f5a7821e6cd3a92384_9366/Essentials_Ribbed_Tee_White_JC9026_23_hover_model.jpg",
-      "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/2547250f75974cb4bbc45e87b8bbbf35_9366/Essentials_Ribbed_Tee_White_JC9026_25_model.jpg"
+      "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/c9e5095e709c4e9883d83b3ff2060906_9366/Essentials_Ribbed_Tee_White_JC9026_01_laydown.jpg"
+      
     ],
     "completeSetImages": [
       "images/sneakers_set_1.jpg",
@@ -3932,12 +3905,15 @@
     "gender": "female",
     "type": "shirt",
     "title": "White tshirt top",
-    "quantity": 1,
-    "prevPrice": 670,
-    "price": 600,
+    "quantity": 30,
+    "prevPrice": 39.99,
+    "price": 34.99,
     "views": 4,
     "briefDescription": " The fine rib knit and slim fit hug your shape while still allowing free range of movement",
-    "model": "Size 42",
+    "model": "Size M",
+    "color": "Blanc",
+    "colorHex": "#FFFFFF",
+    "sizes": ["S", "M", "L", "XXL"],
     "mustHaveCategory": "",
     "brand": "addidas"
   },
@@ -4204,10 +4180,8 @@
     "otherImages": [
       "https://static.pullandbear.net/assets/public/373d/cc8d/28694c89bc50/ae6ee88038b0/03245575800-M/03245575800-M.jpg?ts=1747651714519&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/5885/ae9f/781e4ad68740/a2e8bf0e72a4/03245575800-A2M/03245575800-A2M.jpg?ts=1747651723932&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/f4a9/ddec/8e3f4e8e94a9/7b2f8fb89585/03245575800-A3M/03245575800-A3M.jpg?ts=1747651725193&w=644&f=auto",
-      "",
-      "",
-      ""
+      "https://static.pullandbear.net/assets/public/f4a9/ddec/8e3f4e8e94a9/7b2f8fb89585/03245575800-A3M/03245575800-A3M.jpg?ts=1747651725193&w=644&f=auto"
+      
     ],
     "completeSetImages": [
       "images/sneakers_set_1.jpg",
@@ -4217,12 +4191,15 @@
     "gender": "female",
     "type": "shirt",
     "title": "chain print T-shirt",
-    "quantity": 1,
-    "prevPrice": 1300,
-    "price": 1250,
+    "quantity": 31,
+    "prevPrice": 39.99,
+    "price": 34.99,
     "views": 5,
     "briefDescription": "STWD T-shirt with a chain print, round neck, ripped details and short sleeves. Made of washed-effect fabric..",
-    "model": "Size 42",
+    "model": "Size L",
+    "color": "Noir",
+    "colorHex": "#000000",
+    "sizes": ["XS", "S", "L", "XL"],
     "mustHaveCategory": "",
     "brand": "nike"
   },
@@ -4234,8 +4211,8 @@
       "https://static.pullandbear.net/assets/public/8328/6d15/41d9425f9952/272693675ea0/03245593711-A8M/03245593711-A8M.jpg?ts=1747042876903&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/27b0/efe8/dcf243bf81ee/2c01abbca6eb/03245593711-A3M/03245593711-A3M.jpg?ts=1745837162373&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/622a/5b3e/66e6416692d4/a5c397afbec8/03245593711-A4M/03245593711-A4M.jpg?ts=1745837161966&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/a331/63cc/f90a4bd68ded/aae2b3df9d0b/03245593711-A5M/03245593711-A5M.jpg?ts=1745837163939&w=644&f=auto",
-      ""
+      "https://static.pullandbear.net/assets/public/a331/63cc/f90a4bd68ded/aae2b3df9d0b/03245593711-A5M/03245593711-A5M.jpg?ts=1745837163939&w=644&f=auto"
+      
     ],
     "completeSetImages": [
       "images/sneakers_set_1.jpg",
@@ -4245,12 +4222,15 @@
     "gender": "unisex",
     "type": "shirt",
     "title": "Nature embroidery t-shirt",
-    "quantity": 1,
-    "prevPrice": 1200,
-    "price": 1050,
+    "quantity": 25,
+    "prevPrice": 34.99,
+    "price": 29.99,
     "views": 5,
     "briefDescription": "Short sleeve T-shirt with an embroidered branch on the front, 'Nature's Wonders' embroidery on the back and a round neck..",
-    "model": "Size 42",
+    "model": "Size L",
+    "color": "Beige",
+    "colorHex": "#D8C3A5",
+    "sizes": [ "S", "L", "XL"],
     "mustHaveCategory": "",
     "brand": "nike"
   },
@@ -4430,8 +4410,8 @@
       "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100206426_B_Torso_eCom-tif.png?v=1734096237",
       "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100206426_F_Model_eCom-tif.png?v=1734096238",
       "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100206426_Sid_Model_eCom-tif.png?v=1734096238",
-      "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100206426_B_Model_eCom-tif.png?v=1734096238",
-      ""
+      "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100206426_B_Model_eCom-tif.png?v=1734096238"
+     
     ],
     "completeSetImages": [
       "images/sneakers_set_1.jpg",
@@ -4441,12 +4421,15 @@
     "gender": "unisex",
     "type": "shirt",
     "title": "Identity Big Logo T-Shirt",
-    "quantity": 1,
-    "prevPrice": 1300,
-    "price": 1250,
+    "quantity": 55,
+    "prevPrice": 34.99,
+    "price": 29.99,
     "views": 5,
     "briefDescription": "Wear your Reebok pride front and center. This women's t-shirt features a bold Vector logo to go with your sporty style.",
-    "model": "Size 42",
+    "model": "Size L",
+    "color": "Blanc",
+    "colorHex": "#FFFFFF",
+    "sizes": ["XS", "S", "M", "XL"],
     "mustHaveCategory": "",
     "brand": "reebok"
   },
@@ -5239,11 +5222,8 @@
     "mainImage": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/630624/01/fnd/PNA/fmt/png/BMW-M-Motorsport-Car-Graphic-Men's-Tee",
     "otherImages": [
       "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/630624/01/fnd/PNA/fmt/png/BMW-M-Motorsport-Car-Graphic-Men's-Tee",
-      "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/630624/01/bv/fnd/PNA/fmt/png/BMW-M-Motorsport-Car-Graphic-Men's-Tee",
-      "",
-      "",
-      "",
-      ""
+      "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/630624/01/bv/fnd/PNA/fmt/png/BMW-M-Motorsport-Car-Graphic-Men's-Tee"
+      
     ],
     "completeSetImages": [
       "images/sneakers_set_1.jpg",
@@ -5253,12 +5233,15 @@
     "gender": "male",
     "type": "shirt",
     "title": "Black Label Shirt",
-    "quantity": 1,
-    "prevPrice": 1100,
-    "price": 1050,
+    "quantity": 30,
+    "prevPrice": 39.99,
+    "price": 34.99,
     "views": 5,
     "briefDescription": ".Introducing our new BMW M Motorsport collection of graphic-driven sportswear. Crafted from high-quality materials, each piece is a fusion of comfort, style and Motorsport graphics, Inspired by the BMW GT4 & CSL our designs evoke the pulse of urban life. Whether you are hitting the streets or exploring the city, this graphic tee isn't just clothing, it's an expression",
-    "model": "Size 42",
+    "model": "Size L",
+    "color": "Noir",
+    "colorHex": "#000000",
+    "sizes": ["XS", "S", "M", "L", "XL"],
     "mustHaveCategory": "",
     "brand": "puma"
   },
@@ -5281,12 +5264,15 @@
     "gender": "unisex",
     "type": "shirt",
     "title": "Milkish WHite Shirt",
-    "quantity": 1,
-    "prevPrice": 1300,
-    "price": 750,
+    "quantity": 35,
+    "prevPrice": 24.99,
+    "price": 19.99,
     "views": 5,
     "briefDescription": "MMQ = “Macht’s mit Qualität.” Translated from German, it means “Made with Quality” and represents the finest in PUMA’s designs and materials. Minimalistic aesthetics, contemporary silhouettes, with a passion for sophisticated details. This tee reps the aesthetic and is crafted from a dense single jersey fabric and features a small PUMA logo on the chest.",
-    "model": "Size 42",
+    "model": "Size L",
+    "color": "Blanc",
+    "colorHex": "#FFFFFF",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
     "mustHaveCategory": "",
     "brand": "puma"
   },
