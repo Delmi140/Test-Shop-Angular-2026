@@ -175,9 +175,8 @@
       "https://static.pullandbear.net/assets/public/33d8/8051/6f4c4201bfda/f219dbd3326c/14073540050-a2m/14073540050-a2m.jpg?ts=1738080273302&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/5919/3719/48704dfd9f3a/e7f44db8a78d/14073540050-a3m/14073540050-a3m.jpg?ts=1738080273223&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/909b/9647/040943ff82bb/f36c91c02818/14073540050-a4m/14073540050-a4m.jpg?ts=1738080273061&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/c23e/360b/47d740d4a75f/d2c499788970/14073540050-a5m/14073540050-a5m.jpg?ts=1738080273552&w=644&f=auto",
-      "images/sneakers_7.jpg",
-      "images/sneakers_8.jpg"
+      "https://static.pullandbear.net/assets/public/c23e/360b/47d740d4a75f/d2c499788970/14073540050-a5m/14073540050-a5m.jpg?ts=1738080273552&w=644&f=auto"
+      
     ],
     "completeSetImages": [
       "images/sneakers_set_1.jpg",
@@ -187,13 +186,16 @@
     "gender": "female",
     "type": "bag",
     "title": "Studded mini crossbody bag",
-    "prevPrice": 7200,
-    "price": 5200,
-    "quantity": 1,
+    "prevPrice": 144.99,
+    "price": 139.99,
+    "quantity": 34,
     "discount": false,
     "views": 7,
     "briefDescription": "Lightweight and durable pink bag designed for everyday comfort and style.",
-    "model": "Size 42",
+    "model": "Taille unique",
+    "color": "Rose",
+    "colorHex": "#FFC0CB",
+    "sizes": ["Taille unique"],
     "mustHaveCategory": "all",
     "brand": "none"
   },
@@ -684,12 +686,8 @@
     "otherImages": [
       "https://static.pullandbear.net/assets/public/9502/c4f2/9f484e04b3c0/efb68da152e8/14275540002-a2m/14275540002-a2m.jpg?ts=1745915462472&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/bb56/8dc0/0ca1420ebfd9/e49ed82bef64/14275540002-a3m/14275540002-a3m.jpg?ts=1745915462730&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/e07d/1476/0e5340b88c23/2a2269248348/14275540002-a4m/14275540002-a4m.jpg?ts=1745915462744&w=644&f=auto",
-      "images/sneakers_4.jpg",
-      "images/sneakers_5.jpg",
-      "images/sneakers_6.jpg",
-      "images/sneakers_7.jpg",
-      "images/sneakers_8.jpg"
+      "https://static.pullandbear.net/assets/public/e07d/1476/0e5340b88c23/2a2269248348/14275540002-a4m/14275540002-a4m.jpg?ts=1745915462744&w=644&f=auto"
+      
     ],
     "completeSetImages": [
       "images/sneakers_set_1.jpg",
@@ -699,14 +697,17 @@
     "gender": "female",
     "type": "bag",
     "title": "Knitted Woolen Bag",
-    "quantity": 1,
-    "prevPrice": 7000,
+    "quantity": 45,
+    "prevPrice": 164.99,
     "discount": true,
     "discountNumber": 15,
     "views": 6,
-    "price": 6400,
+    "price": 159.99,
     "briefDescription": "Lightweight and durable bag designed for everyday comfort and style.",
-    "model": "Size 42",
+    "model": "Taille unique",
+    "color": "Blanc",
+    "colorHex": "#FFFFFF",
+    "sizes": ["Taille unique"],
     "mustHaveCategory": "women",
     "brand": ""
   },
@@ -718,10 +719,8 @@
       "https://static.pullandbear.net/assets/public/64c1/54b0/fbc04a3ca9b3/aec6b7cd5673/14274540105-a2m/14274540105-a2m.jpg?ts=1742486163254&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/0a89/47dd/62e84906b080/96348a95a196/14274540105-a3m/14274540105-a3m.jpg?ts=1742469890457&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/3fb8/b1e0/97af4fcba3c0/653747c247ba/14274540105-a4m/14274540105-a4m.jpg?ts=1742469890766&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/a63f/db20/18ec4b398698/ae9f5776900b/14274540105-a5m/14274540105-a5m.jpg?ts=1742469891172&w=644&f=auto",
-      "images/sneakers_6.jpg",
-      "images/sneakers_7.jpg",
-      "images/sneakers_8.jpg"
+      "https://static.pullandbear.net/assets/public/a63f/db20/18ec4b398698/ae9f5776900b/14274540105-a5m/14274540105-a5m.jpg?ts=1742469891172&w=644&f=auto"
+      
     ],
     "completeSetImages": [
       "images/sneakers_set_1.jpg",
@@ -732,11 +731,14 @@
     "views": 7,
     "type": "bag",
     "title": "Fringed shopper bag",
-    "prevPrice": 8500,
-    "quantity": 1,
-    "price": 7200,
+    "prevPrice": 154.99,
+    "quantity": 37,
+    "price": 149.99,
     "briefDescription": "Lightweight and durable bag designed for everyday comfort and style.",
-    "model": "Size 42",
+    "model": "Taille unique",
+    "color": "Marron",
+    "colorHex": "#8B4513",
+    "sizes": ["Taille unique"],
     "mustHaveCategory": "women",
     "brand": ""
   },
@@ -874,11 +876,8 @@
       "https://static.pullandbear.net/assets/public/e668/40a0/86ec4729a008/0cdf23ca4e37/15022540040-a2m/15022540040-a2m.jpg?ts=1733756389859&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/8bb3/922f/64ff4b6fa3ad/443761596cd8/15022540040-a3m/15022540040-a3m.jpg?ts=1733756405451&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/c3d7/c43c/d7a347f0ab61/9bbd34a4a012/15022540040-a4m/15022540040-a4m.jpg?ts=1733756397403&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/4004/3bd1/8acc4977a23f/469579df934f/15022540040-a5m/15022540040-a5m.jpg?ts=1733756400898&w=644&f=auto",
-      "images/sneakers_5.jpg",
-      "images/sneakers_6.jpg",
-      "images/sneakers_7.jpg",
-      "images/sneakers_8.jpg"
+      "https://static.pullandbear.net/assets/public/4004/3bd1/8acc4977a23f/469579df934f/15022540040-a5m/15022540040-a5m.jpg?ts=1733756400898&w=644&f=auto"
+      
     ],
     "completeSetImages": [
       "images/sneakers_set_1.jpg",
@@ -888,12 +887,15 @@
     "gender": "Unisex",
     "type": "bag",
     "title": "Crossbody bag with flap",
-    "prevPrice": 3200,
-    "price": 2200,
+    "prevPrice": 49.99,
+    "price": 44.99,
     "views": 9,
     "briefDescription": "Lightweight and durable Bag designed for everyday comfort and style.",
-    "quantity": 1,
-    "model": "Size 42",
+    "quantity": 39,
+    "model": "Taille unique",
+    "color": "Noir",
+    "colorHex": "#000000",
+    "sizes": ["Taille unique"],
     "mustHaveCategory": "bag",
     "brand": "newbalance"
   },
@@ -905,10 +907,8 @@
       "https://static.pullandbear.net/assets/public/51a8/e275/7e20470b9140/1d31c99a2971/15082440040-a7m/15082440040-a7m.jpg?ts=1730821278565&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/34db/1d95/75dd4f2eb9d1/9c5eb1551c02/15082440040-a2m/15082440040-a2m.jpg?ts=1729201229759&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/058c/7aa1/cc9846f6a2f8/4a25e74634c5/15082440040-a3m/15082440040-a3m.jpg?ts=1729201232770&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/1462/9d56/8d0448438bc5/92fa5f1cfa49/15082440040-a4m/15082440040-a4m.jpg?ts=1729201231973&w=644&f=auto",
-      "images/sneakers_6.jpg",
-      "images/sneakers_7.jpg",
-      "images/sneakers_8.jpg"
+      "https://static.pullandbear.net/assets/public/1462/9d56/8d0448438bc5/92fa5f1cfa49/15082440040-a4m/15082440040-a4m.jpg?ts=1729201231973&w=644&f=auto"
+      
     ],
     "completeSetImages": [
       "images/sneakers_set_1.jpg",
@@ -919,11 +919,14 @@
     "type": "bag",
     "views": 8,
     "title": "Distressed-effect shopper bag",
-    "prevPrice": 3200,
-    "quantity": 1,
-    "price": 2000,
+    "prevPrice": 94.99,
+    "quantity": 40,
+    "price": 89.99,
     "briefDescription": "Lightweight and durable sneakers designed for everyday comfort and style.",
-    "model": "Size 42",
+    "model": "Taille unique",
+    "color": "Noir",
+    "colorHex": "#000000",
+    "sizes": ["Taille unique"],
     "mustHaveCategory": "bag",
     "brand": "reebok"
   },
@@ -934,11 +937,8 @@
       "https://static.pullandbear.net/assets/public/6e2e/6eb8/5ae245c7a3ef/255bfa3ec523/15052540032-a1m/15052540032-a1m.jpg?ts=1732706898772&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/e0ca/0424/ff55471088e2/110e48445928/15052540032-a2m/15052540032-a2m.jpg?ts=1732706902287&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/ddbd/4cb9/134b41e58d4c/102dacbb5653/15052540032-a3m/15052540032-a3m.jpg?ts=1732706915874&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/07b4/8a98/5817441e8c6b/4dd65d38ce99/15052540032-a4m/15052540032-a4m.jpg?ts=1732706906820&w=644&f=auto",
-      "images/sneakers_5.jpg",
-      "images/sneakers_6.jpg",
-      "images/sneakers_7.jpg",
-      "images/sneakers_8.jpg"
+      "https://static.pullandbear.net/assets/public/07b4/8a98/5817441e8c6b/4dd65d38ce99/15052540032-a4m/15052540032-a4m.jpg?ts=1732706906820&w=644&f=auto"
+      
     ],
     "completeSetImages": [
       "images/sneakers_set_1.jpg",
@@ -949,11 +949,14 @@
     "type": "bag",
     "views": 7,
     "title": "Nylon belt bag",
-    "prevPrice": 3200,
-    "quantity": 1,
-    "price": 2200,
+    "prevPrice": 44.99,
+    "quantity": 39,
+    "price": 39.99,
     "briefDescription": "Lightweight and durable sneakers designed for everyday comfort and style.",
-    "model": "Size 42",
+    "model": "Taille unique",
+    "color": "Vert",
+    "colorHex": "#008000",
+    "sizes": ["Taille unique"],
     "discount": true,
     "discountNumber": 18,
     "mustHaveCategory": "bag",
@@ -968,9 +971,8 @@
       "https://static.pullandbear.net/assets/public/9c66/1958/18a842da8652/2c89f582b9ab/15076440004-a1m/15076440004-a1m.jpg?ts=1733758611769&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/60ed/fd31/966b4e019f51/4900a0ae75b5/15076440004-a3m/15076440004-a3m.jpg?ts=1733758636977&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/1dc0/f60c/dc5d426f9c61/4d2fe97a1ecb/15076440004-a4m/15076440004-a4m.jpg?ts=1733758633284&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/c713/7380/fd084d70ab80/a6a8a2d71d22/15076440004-a5m/15076440004-a5m.jpg?ts=1733758629992&w=644&f=auto",
-      "",
-      "images/sneakers_8.jpg"
+      "https://static.pullandbear.net/assets/public/c713/7380/fd084d70ab80/a6a8a2d71d22/15076440004-a5m/15076440004-a5m.jpg?ts=1733758629992&w=644&f=auto"
+     
     ],
     "completeSetImages": [
       "images/sneakers_set_1.jpg",
@@ -980,12 +982,15 @@
     "gender": "Unisex",
     "type": "bag",
     "title": "Rubberised backpack with multiple pockets",
-    "prevPrice": 3200,
-    "quantity": 1,
-    "price": 2200,
+    "prevPrice": 94.99,
+    "quantity": 42,
+    "price": 89.99,
     "views": 6,
     "briefDescription": "Lightweight and durable sneakers designed for everyday comfort and style.",
-    "model": "Size 42",
+    "model": "Taille unique",
+    "color": "Gris",
+    "colorHex": "#808080",
+    "sizes": ["Taille unique"],
     "mustHaveCategory": "bag",
     "brand": "none"
   },
@@ -996,11 +1001,8 @@
       "https://static.pullandbear.net/assets/public/7a69/dbdd/0354468b8503/115d484e86da/15091540102-a1m/15091540102-a1m.jpg?ts=1739188475631&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/74f7/bb02/66074326958a/cd4fb5bdbefd/15091540102-a2m/15091540102-a2m.jpg?ts=1739188475923&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/99fa/dcd7/47154d19892c/726e593ae1d1/15091540102-a3m/15091540102-a3m.jpg?ts=1739188476081&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/8a5e/42f1/df414c36b6f7/e2c887c3df9f/15091540102-a4m/15091540102-a4m.jpg?ts=1739188476534&w=644&f=auto",
-      "images/sneakers_5.jpg",
-      "images/sneakers_6.jpg",
-      "images/sneakers_7.jpg",
-      "images/sneakers_8.jpg"
+      "https://static.pullandbear.net/assets/public/8a5e/42f1/df414c36b6f7/e2c887c3df9f/15091540102-a4m/15091540102-a4m.jpg?ts=1739188476534&w=644&f=auto"
+      
     ],
     "completeSetImages": [
       "images/sneakers_set_1.jpg",
@@ -1010,14 +1012,17 @@
     "gender": "Unisex",
     "type": "bag",
     "title": "Nylon shopper bag",
-    "prevPrice": 3200,
-    "quantity": 1,
-    "price": 2200,
+    "prevPrice": 54.99,
+    "quantity": 45,
+    "price": 49.99,
     "briefDescription": "Lightweight and durable sneakers designed for everyday comfort and style.",
     "discount": true,
     "discountNumber": 16,
     "views": 5,
-    "model": "Size 42",
+    "model": "Taille unique",
+    "color": "Beige",
+    "colorHex": "#D8C3A5",
+    "sizes": ["Taille unique"],
     "mustHaveCategory": "bag",
     "brand": "nike"
   },
@@ -1030,9 +1035,8 @@
       "https://static.pullandbear.net/assets/public/52f4/2fa1/f2a948eaa61b/e6ce3282dbec/15054540100-a2m/15054540100-a2m.jpg?ts=1736514419106&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/cc61/2329/cb1f42eea38e/d0fba3a6599f/15054540100-a3m/15054540100-a3m.jpg?ts=1736514375457&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/17ff/6eb2/c4d641b5a0d3/f3eca8d16af7/15054540100-a4m/15054540100-a4m.jpg?ts=1736514524390&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/fe2e/4d68/d4284545a256/1ce6e95da435/15054540100-a5m/15054540100-a5m.jpg?ts=1736514440171&w=644&f=auto",
-      "images/sneakers_7.jpg",
-      "images/sneakers_8.jpg"
+      "https://static.pullandbear.net/assets/public/fe2e/4d68/d4284545a256/1ce6e95da435/15054540100-a5m/15054540100-a5m.jpg?ts=1736514440171&w=644&f=auto"
+     
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/a0f4/18f5/e1bb43c6827a/d834a5458047/07591513807-A6M/07591513807-A6M.jpg?ts=1720012535258&w=264&f=auto",
@@ -1042,12 +1046,15 @@
     "gender": "Unisex",
     "type": "bag",
     "title": "Nylon backpack",
-    "prevPrice": 3200,
-    "quantity": 1,
+    "prevPrice": 84.99,
+    "quantity": 45,
     "views": 4,
-    "price": 2200,
+    "price": 79.99,
     "briefDescription": "Lightweight and durable sneakers designed for everyday comfort and style.",
-    "model": "Size 42",
+    "model": "Taille unique",
+    "color": "Marron",
+    "colorHex": "#8B4513",
+    "sizes": ["Taille unique"],
     "mustHaveCategory": "bag",
     "brand": "northface"
   },
@@ -1059,10 +1066,8 @@
       "https://static.pullandbear.net/assets/public/c14a/1b02/dbcb44fd8a4a/87de7e63ab03/15028540040-a2m/15028540040-a2m.jpg?ts=1733907418908&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/185c/7013/408745d0b4ce/79bcbbc4b961/15028540040-a3m/15028540040-a3m.jpg?ts=1733907429498&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/7729/a545/e7424187afae/25873a841bde/15028540040-a4m/15028540040-a4m.jpg?ts=1733907433058&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/81a7/e02a/42e345fb8aa1/0cd0a12dee30/15028540040-a5m/15028540040-a5m.jpg?ts=1733907425893&w=644&f=auto",
-      "images/sneakers_6.jpg",
-      "images/sneakers_7.jpg",
-      "images/sneakers_8.jpg"
+      "https://static.pullandbear.net/assets/public/81a7/e02a/42e345fb8aa1/0cd0a12dee30/15028540040-a5m/15028540040-a5m.jpg?ts=1733907425893&w=644&f=auto"
+      
     ],
     "completeSetImages": [
       "images/sneakers_set_1.jpg",
@@ -1072,11 +1077,14 @@
     "gender": "female",
     "type": "bag",
     "title": "Multi-pocket shopper bag",
-    "prevPrice": 3200,
-    "quantity": 1,
-    "price": 2200,
+    "prevPrice": 184.99,
+    "quantity": 41,
+    "price": 179.99,
     "briefDescription": "Lightweight and durable sneakers designed for everyday comfort and style.",
-    "model": "Size 42",
+    "model": "Taille unique",
+    "color": "Noir",
+    "colorHex": "#000000",
+    "sizes": ["Taille unique"],
     "discount": true,
     "discountNumber": 22,
     "views": 3,
@@ -1091,10 +1099,8 @@
       "https://static.pullandbear.net/assets/public/cae4/c52d/d14a445da72b/9b5a2b76bf4f/15055540100-a2m/15055540100-a2m.jpg?ts=1732701726491&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/b807/6652/824f4774ba07/14de1e90010a/15055540100-a3m/15055540100-a3m.jpg?ts=1732701715305&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/ea85/94a7/505b4361af3b/26030d2217a0/15055540100-a4m/15055540100-a4m.jpg?ts=1732701734356&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/8d0f/e38c/8af6485e83d1/fe16eb80167c/15055540100-a5m/15055540100-a5m.jpg?ts=1732701742658&w=644&f=auto",
-      "images/sneakers_6.jpg",
-      "images/sneakers_7.jpg",
-      "images/sneakers_8.jpg"
+      "https://static.pullandbear.net/assets/public/8d0f/e38c/8af6485e83d1/fe16eb80167c/15055540100-a5m/15055540100-a5m.jpg?ts=1732701742658&w=644&f=auto"
+      
     ],
     "completeSetImages": [
       "images/sneakers_set_1.jpg",
@@ -1104,11 +1110,14 @@
     "gender": "Unisex",
     "type": "bag",
     "title": "Contrast belt bag",
-    "prevPrice": 3200,
-    "quantity": 1,
-    "price": 2200,
+    "prevPrice": 49.99,
+    "quantity": 41,
+    "price": 44.99,
     "briefDescription": "Lightweight and durable sneakers designed for everyday comfort and style.",
-    "model": "Size 42",
+    "model": "Taille unique",
+    "color": "Marron",
+    "colorHex": "#8B4513",
+    "sizes": ["Taille unique"],
     "views": 3,
     "mustHaveCategory": "bag",
     "brand": "addidas"
@@ -1120,11 +1129,8 @@
       "https://static.pullandbear.net/assets/public/3334/68fe/ca814f8b8c25/f66201890ad4/15090540004-a1m/15090540004-a1m.jpg?ts=1738844840884&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/0403/c090/77dd48ac9d04/14e5b92adc33/15090540004-a2m/15090540004-a2m.jpg?ts=1738844844382&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/7cf7/a067/04744764be8f/c4b961320cd6/15090540004-a3m/15090540004-a3m.jpg?ts=1738844843482&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/b7f9/2d50/7fdc4006b5f6/525f5630d8c9/15090540004-a4m/15090540004-a4m.jpg?ts=1738844841144&w=644&f=auto",
-      "images/sneakers_5.jpg",
-      "images/sneakers_6.jpg",
-      "images/sneakers_7.jpg",
-      "images/sneakers_8.jpg"
+      "https://static.pullandbear.net/assets/public/b7f9/2d50/7fdc4006b5f6/525f5630d8c9/15090540004-a4m/15090540004-a4m.jpg?ts=1738844841144&w=644&f=auto"
+      
     ],
     "completeSetImages": [
       "images/sneakers_set_1.jpg",
@@ -1132,14 +1138,17 @@
       "images/sneakers_set_3.jpg"
     ],
     "gender": "male",
-    "quantity": 1,
+    "quantity": 39,
     "type": "bag",
     "title": "Nylon maxi shopper bag",
-    "prevPrice": 3200,
-    "price": 2200,
+    "prevPrice": 54.99,
+    "price": 49.99,
     "views": 2,
     "briefDescription": "Lightweight and durable sneakers designed for everyday comfort and style.",
-    "model": "Size 42",
+    "model": "Taille unique",
+    "color": "Gris",
+    "colorHex": "#808080",
+    "sizes": ["Taille unique"],
     "mustHaveCategory": "bag",
     "brand": "addidas"
   },
@@ -2194,12 +2203,8 @@
     "mainImage": "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100214660_FR_eCom-tif.png?v=1734098677",
     "otherImages": [
       "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100214660_FR_eCom-tif.png?v=1734098677",
-      "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100214660_B_eCom-tif.png?v=1734098677",
-      "",
-      "",
-      "",
-      "",
-      ""
+      "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100214660_B_eCom-tif.png?v=1734098677"
+      
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/fa34/6f40/f1b046ee9832/7c3121ba4208/07694506434-A6M/07694506434-A6M.jpg?ts=1716823234204&w=264&f=auto",
@@ -2209,12 +2214,15 @@
     "gender": "Male",
     "type": "bag",
     "title": "Campbell Backpack",
-    "prevPrice": 700,
-    "quantity": 1,
+    "prevPrice": 44.99,
+    "quantity": 34,
     "views": 4,
-    "price": 400,
+    "price": 39.99,
     "briefDescription": "A simple Bagpack, perfect for casual and formal wear.",
-    "model": "Size L",
+    "model": "Taille unique",
+    "color": "Noir",
+    "colorHex": "#000000",
+    "sizes": ["Taille unique"],
     "mustHaveCategory": "none",
     "brand": "reebok"
   },
@@ -2954,12 +2962,15 @@
     "gender": "unisex",
     "type": "bag",
     "title": "Grip Bag",
-    "prevPrice": 5400,
-    "quantity": 1,
+    "prevPrice": 149.99,
+    "quantity": 39,
     "views": 10,
-    "price": 4900,
+    "price": 144.99,
     "briefDescription": "Grip Bag Featuring a padded laptop sleeve, adjustable shoulder strap",
-    "model": "Size L",
+    "model": "Taille unique",
+    "color": "Marron",
+    "colorHex": "#8B4513",
+    "sizes": ["Taille unique"],
     "mustHaveCategory": "none",
     "brand": "puma"
   },
@@ -3055,8 +3066,8 @@
       "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/091137/03/dt01/fnd/PNA/fmt/png/Archive-Mini-Grip-Bag",
       "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/091137/03/bv/fnd/PNA/fmt/png/Archive-Mini-Grip-Bag",
       "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/091137/03/dt03/fnd/PNA/fmt/png/Archive-Mini-Grip-Bag",
-      "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/091137/03/dt02/fnd/PNA/fmt/png/Archive-Mini-Grip-Bag",
-      ""
+      "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/091137/03/dt02/fnd/PNA/fmt/png/Archive-Mini-Grip-Bag"
+    
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/fa34/6f40/f1b046ee9832/7c3121ba4208/07694506434-A6M/07694506434-A6M.jpg?ts=1716823234204&w=264&f=auto",
@@ -3066,12 +3077,15 @@
     "gender": "Male",
     "type": "bag",
     "title": "Mini Grip Bag",
-    "prevPrice": 3200,
-    "quantity": 1,
+    "prevPrice": 139.99,
+    "quantity": 43,
     "views": 8,
-    "price": 2200,
+    "price": 134.99,
     "briefDescription": "Versatile bag. Featuring a two-way zip opening, tubular carry handles.",
-    "model": "Size L",
+    "model": "Taille unique",
+    "color": "Blanc",
+    "colorHex": "#FFFFFF",
+    "sizes": ["Taille unique"],
     "mustHaveCategory": "none",
     "brand": "puma"
   },
@@ -3111,10 +3125,8 @@
       "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1723442898/NF0A52SE4HF-FRONT34/Borealis-Backpack.png",
       "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1723442903/NF0A52SE4HF-INT/Borealis-Backpack.png",
       "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1723442905/NF0A52SE4HF-DETAIL1/Borealis-Backpack.png",
-      "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1723442902/NF0A52SE4HF-MODELBACK/Borealis-Backpack.png",
-      "",
-      "",
-      ""
+      "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1723442902/NF0A52SE4HF-MODELBACK/Borealis-Backpack.png"
+      
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/fa34/6f40/f1b046ee9832/7c3121ba4208/07694506434-A6M/07694506434-A6M.jpg?ts=1716823234204&w=264&f=auto",
@@ -3124,14 +3136,17 @@
     "gender": "Male",
     "type": "bag",
     "title": "Borealis Backpack",
-    "prevPrice": 9200,
+    "prevPrice": 64.99,
     "discount": true,
-    "quantity": 1,
+    "quantity": 32,
     "discountNumber": 15,
     "views": 6,
-    "price": 8900,
+    "price": 59.99,
     "briefDescription": "210D recycled nylon ripstop with non-PFC durable water-repellent (non-PFC DWR) finish",
-    "model": "Size L",
+    "model": "Taille unique",
+    "color": "Noir",
+    "colorHex": "#000000",
+    "sizes": ["Taille unique"],
     "mustHaveCategory": "none",
     "brand": "northface"
   },
@@ -3325,8 +3340,8 @@
       "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1739473859/NF0A81C3C0O-BACK/Womens-Isabella-Sling.png",
       "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1739473862/NF0A81C3C0O-INT/Womens-Isabella-Sling.png",
       "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1739473846/NF0A81C3C0O-ALT2/Womens-Isabella-Sling.png",
-      "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1739469904/NF0A81C3C0O-MODELBACK/Womens-Isabella-Sling.png",
-      ""
+      "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1739469904/NF0A81C3C0O-MODELBACK/Womens-Isabella-Sling.png"
+      
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/fa34/6f40/f1b046ee9832/7c3121ba4208/07694506434-A6M/07694506434-A6M.jpg?ts=1716823234204&w=264&f=auto",
@@ -3336,12 +3351,15 @@
     "gender": "female",
     "type": "bag",
     "title": "Women’s Isabella Sling",
-    "prevPrice": 3200,
-    "quantity": 1,
+    "prevPrice": 84.99,
+    "quantity": 37,
     "views": 6,
-    "price": 2200,
+    "price": 79.99,
     "briefDescription": "      Designed in partnership with The North Face® team athlete, Margo Hayes, the Isabella Sling refines fit and function with a minimalist aesthetic. Made from 100% recycled fabrics, this sling is large enough to comfortably hold your tablet, phone, and everyday necessities.",
-    "model": "Size L",
+    "model": "Taille unique",
+    "color": "Rose",
+    "colorHex": "#FFC0CB",
+    "sizes": ["Taille unique"],
     "discount": true,
     "discountNumber": 35,
     "mustHaveCategory": "none",
@@ -4149,10 +4167,8 @@
       "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/b6e4f251ee98414093b0c760ff672be8_9366/Terrace_Crossbody_Bag_White_JJ7608_01_standard.jpg",
       "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/1d816a62d3ac49e6b1fad48acb4aa001_9366/Terrace_Crossbody_Bag_White_JJ7608_02_standard.jpg",
       "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/9a56e1a47ef54ec3a6689c45c3c9d0c9_9366/Terrace_Crossbody_Bag_White_JJ7608_05_hover_standard.jpg",
-      "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/b4a05d6d56754eb7bdcd41575f1c2fcc_9366/Terrace_Crossbody_Bag_White_JJ7608_42_detail.jpg",
-      "",
-      "",
-      ""
+      "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/b4a05d6d56754eb7bdcd41575f1c2fcc_9366/Terrace_Crossbody_Bag_White_JJ7608_42_detail.jpg"
+    
     ],
     "completeSetImages": [
       "images/sneakers_set_1.jpg",
@@ -4162,12 +4178,15 @@
     "gender": "female",
     "type": "bag",
     "title": "Terrace bag",
-    "quantity": 1,
-    "prevPrice": 2300,
-    "price": 2250,
+    "quantity": 34,
+    "prevPrice": 74.99,
+    "price": 69.99,
     "views": 5,
     "briefDescription": "Plush polyurethane suede and premium metal hardware give this adidas crossbody bag a touch of elegance to complement its sporty functionality.",
-    "model": "Size 42",
+    "model": "Taille unique",
+    "color": "Beige",
+    "colorHex": "#D8C3A5",
+    "sizes": ["Taille unique"],
     "mustHaveCategory": "",
     "brand": "addidas"
   },
@@ -4465,12 +4484,15 @@
     "gender": "male",
     "type": "bag",
     "title": "Nike Varsity Backpack",
-    "quantity": 1,
-    "prevPrice": 2300,
-    "price": 2250,
+    "quantity": 43,
+    "prevPrice": 74.99,
+    "price": 69.99,
     "views": 5,
     "briefDescription": "The Varsity Elite backpack holds everything you need to hoop. A large main compartment fits up to a full-size basketball.",
-    "model": "Size 42",
+    "model": "Taille unique",
+    "color": "Rouge",
+    "colorHex": "#FF0000",
+    "sizes": ["Taille unique"],
     "mustHaveCategory": "",
     "brand": "nike"
   },
@@ -4479,11 +4501,8 @@
     "mainImage": "https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco/b6349037-d70d-4e4d-a6f3-dc2771815afb/NK+AM90+CARD+WALLET+SNAKE.png",
     "otherImages": [
       "https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco/b6349037-d70d-4e4d-a6f3-dc2771815afb/NK+AM90+CARD+WALLET+SNAKE.png",
-      "https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco/f381e482-a99e-485b-acf7-be48e0d8717b/NK+AM90+CARD+WALLET+SNAKE.png",
-      "",
-      "",
-      "",
-      ""
+      "https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco/f381e482-a99e-485b-acf7-be48e0d8717b/NK+AM90+CARD+WALLET+SNAKE.png"
+      
     ],
     "completeSetImages": [
       "images/sneakers_set_1.jpg",
@@ -4493,12 +4512,15 @@
     "gender": "female",
     "type": "bag",
     "title": "Card Wallet Bag",
-    "quantity": 1,
-    "prevPrice": 1300,
-    "price": 750,
+    "quantity": 45,
+    "prevPrice": 44.99,
+    "price": 39.99,
     "views": 5,
     "briefDescription": "Inspired by the iconic Nike Air Max 90, this snakeskin-embossed card wallet features two card sleeves and three slots to store your cash, cards and IDs.",
-    "model": "Size 42",
+    "model": "Taille unique",
+    "color": "Beige",
+    "colorHex": "#D8C3A5",
+    "sizes": ["Taille unique"],
     "mustHaveCategory": "",
     "brand": "nike"
   },
@@ -4626,11 +4648,8 @@
     "mainImage": "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100245913_FR_eCom-tif.png?v=1736268451&width=800",
     "otherImages": [
       "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100245913_FR_eCom-tif.png?v=1736268451&width=800",
-      "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100245913_B_eCom-tif.png?v=1736268451",
-      "",
-      "",
-      "",
-      ""
+      "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100245913_B_eCom-tif.png?v=1736268451"
+      
     ],
     "completeSetImages": [
       "images/sneakers_set_1.jpg",
@@ -4640,12 +4659,15 @@
     "gender": "female",
     "type": "bag",
     "title": "Med Duffel Bag",
-    "quantity": 1,
-    "prevPrice": 2300,
-    "price": 2250,
+    "quantity": 43,
+    "prevPrice": 114.99,
+    "price": 109.99,
     "views": 5,
     "briefDescription": "Throw your gear in and go. This roomy, versatile duffel bag gets you where you need to be in sporty style.",
-    "model": "Size 42",
+    "model": "Taille unique",
+    "color": "Rose",
+    "colorHex": "#FFC0CB",
+    "sizes": ["Taille unique"],
     "mustHaveCategory": "",
     "brand": "reebok"
   },
@@ -4934,9 +4956,8 @@
       "https://nb.scene7.com/is/image/NB/lab23178nwg_nb_03_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
       "https://nb.scene7.com/is/image/NB/lab23178nwg_nb_04_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
       "https://nb.scene7.com/is/image/NB/lab23178nwg_nb_05_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
-      "https://nb.scene7.com/is/image/NB/lab23178nwg_nb_07_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880",
-      "",
-      ""
+      "https://nb.scene7.com/is/image/NB/lab23178nwg_nb_07_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880"
+      
     ],
     "completeSetImages": [
       "images/sneakers_set_1.jpg",
@@ -4946,12 +4967,15 @@
     "gender": "male",
     "type": "bag",
     "title": "Classic Canvas Tote",
-    "quantity": 1,
-    "prevPrice": 2300,
-    "price": 2250,
+    "quantity": 41,
+    "prevPrice": 54.99,
+    "price": 49.99,
     "views": 5,
     "briefDescription": "A classic tote for on-the-go organization and storage..",
-    "model": "Size 42",
+    "model": "Taille unique",
+    "color": "Beige",
+    "colorHex": "#D8C3A5",
+    "sizes": ["Taille unique"],
     "mustHaveCategory": "",
     "brand": "newbalance"
   },
@@ -5623,12 +5647,8 @@
     "otherImages": [
       "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/942570/02/fnd/PNA/fmt/png/Lush-Tote-Bag",
       "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/942570/02/mod01/fnd/PNA/fmt/png/Lush-Tote-Bag",
-      "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/942570/02/mod02/fnd/PNA/fmt/png/Lush-Tote-Bag",
-      "",
-      "",
-      "",
-      "",
-      ""
+      "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/942570/02/mod02/fnd/PNA/fmt/png/Lush-Tote-Bag"
+      
     ],
     "completeSetImages": [
       "images/sneakers_set_1.jpg",
@@ -5638,12 +5658,15 @@
     "gender": "female",
     "type": "bag",
     "title": "Black Puma Bag",
-    "quantity": 1,
-    "prevPrice": 1800,
-    "price": 1650,
+    "quantity": 43,
+    "prevPrice": 84.99,
+    "price": 79.99,
     "views": 5,
     "briefDescription": "Add some magic to your look with PUMA x HARRY POTTER. This new collab is a mashup of Quidditch™ and soccer aesthetics, reinterpreting Gryffindor™ and Slytherin™ team uniforms with classic streetwear and terrace cues. Soccer shirts, T7 track suits, and other essentials feature Hogwarts™-inspired details and a Golden Snitch™ embroidered on each piece. Rounded off with classic kicks like Palermo and Easy Rider, this collection is serving spellbinding style, whether you live in the Muggle™ world or the wizarding world..",
-    "model": "Size 42",
+    "model": "Taille unique",
+    "color": "Noir",
+    "colorHex": "#000000",
+    "sizes": ["Taille unique"],
     "mustHaveCategory": "",
     "brand": "puma"
   },
