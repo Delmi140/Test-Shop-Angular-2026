@@ -435,11 +435,8 @@
       "https://static.pullandbear.net/assets/public/6cb3/3a3d/140e4f23b064/850bdf6073c8/03834502500-A1M/03834502500-A1M.jpg?ts=1733137074550&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/9741/0d7e/83674a0b8eb1/6d1b290d3f68/03834502500-a2m/03834502500-a2m.jpg?ts=1732530459685&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/2fb2/293b/f2bf41568ed7/bdcb167c2912/03834502500-A3M/03834502500-A3M.jpg?ts=1733137068557&w=5152&f=auto",
-      "https://static.pullandbear.net/assets/public/f38c/003d/a11b42748f12/7c0831c89370/03834502500-A4M/03834502500-A4M.jpg?ts=1733137090693&w=644&f=auto",
-      "images/sneakers_5.jpg",
-      "images/sneakers_6.jpg",
-      "images/sneakers_7.jpg",
-      "images/sneakers_8.jpg"
+      "https://static.pullandbear.net/assets/public/f38c/003d/a11b42748f12/7c0831c89370/03834502500-A4M/03834502500-A4M.jpg?ts=1733137090693&w=644&f=auto"
+      
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/0f3e/8e7a/80c848789c6a/9b0742f77b68/03243501250-A6M/03243501250-A6M.jpg?ts=1740398070970&w=264&f=auto",
@@ -449,12 +446,15 @@
     "gender": "Unisex",
     "type": "hat",
     "title": "Corduroy STWD bucket hat",
-    "prevPrice": 400,
-    "price": 350,
+    "prevPrice": 59.99,
+    "price": 54.99,
     "briefDescription": "Lightweight and durable bucket hat designed for everyday comfort and style.",
-    "quantity": 1,
+    "quantity": 33,
     "views": 6,
-    "model": "Size 42",
+    "model": "Taille unique",
+    "color": "Vert",
+    "colorHex": "#008000",
+    "sizes": ["Taille unique"],
     "mustHaveCategory": "man",
     "brand": ""
   },
@@ -500,10 +500,8 @@
       "https://static.pullandbear.net/assets/public/fd38/2b31/48944942949f/a54d06385ff0/03873501800-A1M/03873501800-A1M.jpg?ts=1737978962437&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/9726/44df/86fb475391a8/51a5c0953654/03873501800-A2M/03873501800-A2M.jpg?ts=1739273475840&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/98e8/7721/57c14a04bf71/189d71a32164/03873501800-A3M/03873501800-A3M.jpg?ts=1737978963312&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/fcbd/9fc3/a67b4eefbc3b/7330191ead04/03873501800-A4M/03873501800-A4M.jpg?ts=1737978964475&w=644&f=auto",
-      "images/sneakers_6.jpg",
-      "images/sneakers_7.jpg",
-      "images/sneakers_8.jpg"
+      "https://static.pullandbear.net/assets/public/fcbd/9fc3/a67b4eefbc3b/7330191ead04/03873501800-A4M/03873501800-A4M.jpg?ts=1737978964475&w=644&f=auto"
+      
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/82bc/8cdb/6e9747b1843a/4a2b7311b98f/07685524922-A6M/07685524922-A6M.jpg?ts=1737532022697&w=264&f=auto",
@@ -513,12 +511,15 @@
     "gender": "Unisex",
     "type": "belt",
     "title": "Black Leather Belt  ",
-    "prevPrice": 788,
-    "quantity": 1,
-    "price": 499,
+    "prevPrice": 64.99,
+    "quantity": 54,
+    "price": 59.99,
     "briefDescription": "Thick and durable Black Leather Bag designed for everyday comfort and style.",
     "views": 4,
-    "model": "Size 42",
+    "model": "Taille unique",
+    "color": "Noir",
+    "colorHex": "#000000",
+    "sizes": ["Taille unique"],
     "mustHaveCategory": "man",
     "brand": "nike"
   },
@@ -529,11 +530,8 @@
       "https://static.pullandbear.net/assets/public/70bd/0f1f/986d46b2aa54/f57dbb5c5f78/03895535500-A1M/03895535500-A1M.jpg?ts=1737978964439&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/c8f6/e807/03e548788ae1/2e427ee8005f/03895535500-A2M/03895535500-A2M.jpg?ts=1737978964494&w=5152&f=auto",
       "https://static.pullandbear.net/assets/public/f77b/df46/3f3c4a8ea3c0/7305b9588851/03895535500-A3M/03895535500-A3M.jpg?ts=1739273478548&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/a040/7f21/c69f4a1f99ef/88ad459553b2/03895535500-A4M/03895535500-A4M.jpg?ts=1737978964269&w=644&f=auto",
-      "images/sneakers_5.jpg",
-      "images/sneakers_6.jpg",
-      "images/sneakers_7.jpg",
-      "images/sneakers_8.jpg"
+      "https://static.pullandbear.net/assets/public/a040/7f21/c69f4a1f99ef/88ad459553b2/03895535500-A4M/03895535500-A4M.jpg?ts=1737978964269&w=644&f=auto"
+      
     ],
     "completeSetImages": [
       "images/sneakers_set_1.jpg",
@@ -543,12 +541,23 @@
     "gender": "Unisex",
     "type": "socks",
     "title": "Pack of 3 pairs of socks",
-    "prevPrice": 900,
-    "quantity": 1,
+    "prevPrice": 44.99,
+    "quantity": 51,
     "views": 3,
-    "price": 850,
+    "price": 39.99,
     "briefDescription": "Lightweight and durable socks designed for everyday comfort and style.",
-    "model": "Size 42",
+    "model": "Taille unique",
+    "colors": [
+      {
+        "name": "Vert",
+        "hex": "#008000"
+      },
+      {
+        "name": "Blanc",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "sizes": ["Taille unique"],
     "mustHaveCategory": "man",
     "brand": ""
   },
@@ -812,12 +821,8 @@
     "otherImages": [
       "https://static.pullandbear.net/assets/public/8ab4/b2e1/8c8d41869226/d5f78b4cba0a/03873343700-A1M/03873343700-A1M.jpg?ts=1744645843060&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/efcf/6956/0d6448ebbf3f/b404ea81de23/03873343700-A4M/03873343700-A4M.jpg?ts=1744639467956&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/60b6/d7be/1c4b4dcaaf25/a1815c25e220/03873343700-A3M/03873343700-A3M.jpg?ts=1744639466794&w=644&f=auto",
-      "images/sneakers_4.jpg",
-      "images/sneakers_5.jpg",
-      "images/sneakers_6.jpg",
-      "images/sneakers_7.jpg",
-      "images/sneakers_8.jpg"
+      "https://static.pullandbear.net/assets/public/60b6/d7be/1c4b4dcaaf25/a1815c25e220/03873343700-A3M/03873343700-A3M.jpg?ts=1744639466794&w=644&f=auto"
+      
     ],
     "completeSetImages": [
       "images/sneakers_set_1.jpg",
@@ -827,12 +832,15 @@
     "gender": "female",
     "type": "belt",
     "title": "Wide faux suede belt",
-    "prevPrice": 880,
-    "quantity": 1,
-    "price": 590,
+    "prevPrice": 74.99,
+    "quantity": 43,
+    "price": 69.99,
     "views": 10,
     "briefDescription": "Wide faux suede belt with a metallic buckle. designed for everyday comfort and style.",
-    "model": "Size 42",
+    "model": "Taille unique",
+    "color": "Beige",
+    "colorHex": "#D8C3A5",
+    "sizes": ["Taille unique"],
     "mustHaveCategory": "women",
     "brand": "puma"
   },
@@ -2980,11 +2988,8 @@
     "otherImages": [
       "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/025974/01/fnd/PNA/fmt/png/PREMIUM-ESS-CLASSIC-Baseball-Cap",
       "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/025974/01/bv/fnd/PNA/fmt/png/PREMIUM-ESS-CLASSIC-Baseball-Cap",
-      "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/025974/01/mod02/fnd/PNA/fmt/png/PREMIUM-ESS-CLASSIC-Baseball-Cap",
-      "",
-      "",
-      "",
-      ""
+      "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/025974/01/mod02/fnd/PNA/fmt/png/PREMIUM-ESS-CLASSIC-Baseball-Cap"
+      
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/fa34/6f40/f1b046ee9832/7c3121ba4208/07694506434-A6M/07694506434-A6M.jpg?ts=1716823234204&w=264&f=auto",
@@ -2994,12 +2999,15 @@
     "gender": "unisex",
     "type": "hat",
     "title": "Baseball Cap",
-    "prevPrice": 670,
-    "quantity": 1,
+    "prevPrice": 54.99,
+    "quantity": 42,
     "views": 10,
-    "price": 600,
+    "price": 49.99,
     "briefDescription": "A stylish and comfortable hat, perfect for casual and formal wear.",
-    "model": "Size L",
+    "model": "Taille unique",
+    "color": "Noir",
+    "colorHex": "#000000",
+    "sizes": ["Taille unique"],
     "mustHaveCategory": "none",
     "brand": "puma"
   },
@@ -3722,10 +3730,8 @@
     "otherImages": [
       "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1722981892/NF0A81E253R-HERO/Sunriser-Run-Belt.png",
       "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1722981894/NF0A81E253R-INT/Sunriser-Run-Belt.png",
-      "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1722981897/NF0A81E253R-MODELBACK/Sunriser-Run-Belt.png",
-      "",
-      "",
-      ""
+      "https://assets.thenorthface.com/images/t_img/f_auto,h_400,w_344,e_unsharp_mask:100/dpr_2.0/v1722981897/NF0A81E253R-MODELBACK/Sunriser-Run-Belt.png"
+     
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/f526/499a/12014642b5cd/1cd16ff17808/03248910401-a6m/03248910401-a6m.jpg?ts=1735837368495&w=264&f=auto",
@@ -3735,14 +3741,17 @@
     "gender": "male",
     "type": "belt",
     "title": "Sunriser Run Belt",
-    "prevPrice": 1100,
-    "price": 980,
-    "quantity": 1,
+    "prevPrice": 49.99,
+    "price": 44.99,
+    "quantity": 35,
     "discount": true,
     "discountNumber": 18,
     "views": 5,
     "briefDescription": "The Sunriser Run Belt uses a streamlined design to minimize bulk and reduce bounce while running",
-    "model": "Size 42",
+    "model": "Taille unique",
+    "color": "Noir",
+    "colorHex": "#000000",
+    "sizes": ["Taille unique"],
     "mustHaveCategory": "",
     "brand": ""
   },
