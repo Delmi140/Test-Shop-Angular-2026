@@ -608,8 +608,8 @@
       "https://static.pullandbear.net/assets/public/b8c7/6cc7/67b240418987/3a3b189e63b2/07470437802-A2M/07470437802-A2M.jpg?ts=1735810667283&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/bc9a/a0d1/69594f7ba97e/97605ee5720e/07470437802-A3M/07470437802-A3M.jpg?ts=1735811185598&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/1cb9/e3ed/92cb4b9eaf76/89b6604414c2/07470437802-A4M/07470437802-A4M.jpg?ts=1735810654968&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/00c2/ad8c/db034040a4ad/cac8312fe67e/07470437802-A8M/07470437802-A8M.jpg?ts=1727881493321&w=644&f=auto",
-      "images/sneakers_8.jpg"
+      "https://static.pullandbear.net/assets/public/00c2/ad8c/db034040a4ad/cac8312fe67e/07470437802-A8M/07470437802-A8M.jpg?ts=1727881493321&w=644&f=auto"
+    
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/be67/5900/c110479c8cd6/09c714021b98/07678479802-A6M/07678479802-A6M.jpg?ts=1728488472095&w=264&f=auto",
@@ -619,11 +619,14 @@
     "gender": "female",
     "type": "top",
     "title": "NavyBlue Sil Top",
-    "prevPrice": 700,
-    "quantity": 1,
-    "price": 650,
+    "prevPrice": 59.99,
+    "quantity": 43,
+    "price": 54.99,
     "briefDescription": "Lightweight and durable top designed for everyday comfort and style.",
-    "model": "Size 42",
+    "model": "Size M",
+    "color": "Gris",
+    "colorHex": "#808080",
+    "sizes": ["XS", "S", "M", "L", "XL"],
     "mustHaveCategory": "women",
     "views": 3,
     "brand": ""
@@ -636,10 +639,8 @@
       "https://static.pullandbear.net/assets/public/479a/8602/acbd44acb585/7f1a02f08520/03245448401-A7M/03245448401-A7M.jpg?ts=1740584299745&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/ebbb/38b4/f977409bbf17/0985eef0275e/03245448401-A1M/03245448401-A1M.jpg?ts=1740673616256&w=644&f=auto",
       "https://static.pullandbear.net/assets/public/1a44/0610/632b4764b9bc/da41e7631ee2/03245448401-A3M/03245448401-A3M.jpg?ts=1740673616769&w=644&f=auto",
-      "https://static.pullandbear.net/assets/public/0964/8c73/6eab4ca4905d/e76ac85b2548/03245448401-A4M/03245448401-A4M.jpg?ts=1740673616563&w=644&f=auto",
-      "images/sneakers_6.jpg",
-      "images/sneakers_7.jpg",
-      "images/sneakers_8.jpg"
+      "https://static.pullandbear.net/assets/public/0964/8c73/6eab4ca4905d/e76ac85b2548/03245448401-A4M/03245448401-A4M.jpg?ts=1740673616563&w=644&f=auto"
+      
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/7e78/53b2/3c3f41edb19b/14ffb686912b/03680434401-A6M/03680434401-A6M.jpg?ts=1740054053609&w=264&f=auto",
@@ -649,14 +650,17 @@
     "gender": "female",
     "type": "top",
     "title": "Halter top with contrast trims",
-    "prevPrice": 600,
+    "prevPrice": 54.99,
     "discount": true,
     "discountNumber": 14,
     "views": 4,
-    "quantity": 1,
-    "price": 500,
+    "quantity": 37,
+    "price": 49.99,
     "briefDescription": "Lightweight and durable top designed for everyday comfort and style.",
-    "model": "Size 42",
+    "model": "Size M",
+    "color": "Bleu",
+    "colorHex": "#0000FF",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
     "mustHaveCategory": "women"
   },
   {
@@ -2878,23 +2882,26 @@
       "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/629765/01/bv/fnd/PNA/fmt/png/Wardrobe-Essentials-Women's-Ribbed-Crop-Top",
       "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/629765/01/mod02/fnd/PNA/fmt/png/Wardrobe-Essentials-Women's-Ribbed-Crop-Top",
       "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/629765/01/mod05/fnd/PNA/fmt/png/Wardrobe-Essentials-Women's-Ribbed-Crop-Top",
-      "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/629765/01/mod01/fnd/PNA/fmt/png/Wardrobe-Essentials-Women's-Ribbed-Crop-Top",
-      ""
+      "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/629765/01/mod01/fnd/PNA/fmt/png/Wardrobe-Essentials-Women's-Ribbed-Crop-Top"
+      
     ],
     "completeSetImages": [
       "https://static.pullandbear.net/assets/public/fa34/6f40/f1b046ee9832/7c3121ba4208/07694506434-A6M/07694506434-A6M.jpg?ts=1716823234204&w=264&f=auto",
       "https://static.pullandbear.net/2/photos//2024/V/0/2/p/4892/552/250/4892552250_4_1_0.jpg?imwidth=%3Awidth%3A&ts=1704966611452&w=264&f=auto",
       "https://static.pullandbear.net/assets/public/d475/62d6/c50f4855af16/819ac0396884/03243501800-A1M/03243501800-A1M.jpg?ts=1738598531719&w=644&f=auto"
     ],
-    "gender": "Male",
+    "gender": "female",
     "type": "top",
     "title": "Classic Cotton Shirt",
-    "prevPrice": 3200,
-    "quantity": 1,
+    "prevPrice": 49.99,
+    "quantity": 43,
     "views": 7,
-    "price": 2200,
+    "price": 44.99,
     "briefDescription": "A stylish and comfortable cotton top, perfect for casual and formal wear.",
-    "model": "Size L",
+    "model": "Size M",
+    "color": "Noir",
+    "colorHex": "#000000",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
     "mustHaveCategory": "none",
     "brand": "puma"
   },
