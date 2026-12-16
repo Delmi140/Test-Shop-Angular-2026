@@ -62,6 +62,137 @@
   font-size: 18px;
 }
 
+/* BARRE DES FILTRES */
+.filters-bar {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.filters-bar button {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 12px 30px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filters-bar button:hover {
+  background: #000;
+  color: white;
+}
+
+/* MENUS DÉROULANTS */
+.filter-dropdown {
+  max-width: 700px;
+  margin: 0 auto 30px;
+  padding: 25px;
+  background: #fff;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.filter-dropdown h3 {
+  font-size: 18px;
+  margin: 0 0 20px;
+}
+
+/* OPTIONS DES FILTRES */
+.filter-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px 25px;
+}
+
+.filter-options label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.filter-options input[type="checkbox"] {
+  cursor: pointer;
+}
+
+/* PASTILLES DE COULEUR */
+.color-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.color-swatch {
+  width: 20px;
+  height: 20px;
+  border: 1px solid #ccc;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+/* FILTRE DE PRIX */
+.price-range {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.price-values {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+}
+
+.price-range label {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.price-range input[type="range"] {
+  width: 100%;
+  cursor: pointer;
+  accent-color: #000;
+}
+
+/* BOUTONS D'ACTION */
+.filter-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.filter-actions button {
+  padding: 10px 22px;
+  border: 1px solid #000;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.filter-actions button:first-child {
+  background: white;
+  color: #000;
+}
+
+.filter-actions button:first-child:hover {
+  background: #eee;
+}
+
+.filter-actions button:last-child {
+  background: #000;
+  color: white;
+}
+
+.filter-actions button:last-child:hover {
+  background: #333;
+}
 
 
 @media (max-width: 900px) {
@@ -73,5 +204,17 @@
 @media (max-width: 550px) {
   .products-grid {
     grid-template-columns: 1fr;
+  }
+
+  .filter-dropdown {
+    padding: 18px;
+  }
+
+  .filters-bar {
+    gap: 8px;
+  }
+
+  .filters-bar button {
+    padding: 10px 18px;
   }
 }

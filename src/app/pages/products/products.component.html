@@ -10,11 +10,160 @@
     </p>
   </div>
 
+  <!-- Barre des filtres -->
+  <div class="filters-bar">
+
+    <button
+      type="button"
+      (click)="toggleSizeFilter()">
+      Taille
+    </button>
+
+    <button
+      type="button"
+      (click)="toggleColorFilter()">
+      Couleur
+    </button>
+
+    <button
+      type="button"
+      (click)="togglePriceFilter()">
+      Prix
+    </button>
+
+  </div>
+
+  <!-- Menu du filtre Taille -->
+  <div class="filter-dropdown" *ngIf="isSizeFilterOpen">
+
+    <h3>Choisir les tailles</h3>
+
+    <div class="filter-options">
+      <label *ngFor="let size of availableSizes">
+        <input
+          type="checkbox"
+          [checked]="selectedSizes.includes(size)"
+          (change)="toggleSizeSelection(size)">
+        {{ size }}
+      </label>
+    </div>
+
+    <div class="filter-actions">
+      <button
+        type="button"
+        (click)="cancelFilters()">
+        Annuler
+      </button>
+
+      <button
+        type="button"
+        (click)="applyFilters()">
+        Afficher
+      </button>
+    </div>
+
+  </div>
+
+  <!-- Menu du filtre Couleur -->
+  <div class="filter-dropdown" *ngIf="isColorFilterOpen">
+
+    <h3>Choisir les couleurs</h3>
+
+    <div class="filter-options">
+      <label
+        *ngFor="let color of availableColors"
+        class="color-option">
+
+        <input
+          type="checkbox"
+          [checked]="selectedColors.includes(color.name)"
+          (change)="toggleColorSelection(color.name)">
+
+        <span
+          class="color-swatch"
+          [style.backgroundColor]="color.hex">
+        </span>
+
+        {{ color.name }}
+
+      </label>
+    </div>
+
+    <div class="filter-actions">
+
+      <button
+        type="button"
+        (click)="cancelFilters()">
+        Annuler
+      </button>
+
+      <button
+        type="button"
+        (click)="applyFilters()">
+        Afficher
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- Menu du filtre Prix -->
+  <div class="filter-dropdown" *ngIf="isPriceFilterOpen">
+
+    <h3>Filtrer par prix</h3>
+
+    <div class="price-range">
+
+      <div class="price-values">
+        <span>{{ selectedMinPrice }} €</span>
+        <span>{{ selectedMaxPrice }} €</span>
+      </div>
+
+      <label>
+        Prix minimum
+        <input
+          type="range"
+          [min]="minPrice"
+          [max]="selectedMaxPrice"
+          [value]="selectedMinPrice"
+          (input)="selectedMinPrice = +$any($event.target).value">
+      </label>
+
+      <label>
+        Prix maximum
+        <input
+          type="range"
+          [min]="selectedMinPrice"
+          [max]="maxPrice"
+          [value]="selectedMaxPrice"
+          (input)="selectedMaxPrice = +$any($event.target).value">
+      </label>
+
+    </div>
+
+    <div class="filter-actions">
+
+      <button
+        type="button"
+        (click)="cancelFilters()">
+        Annuler
+      </button>
+
+      <button
+        type="button"
+        (click)="applyFilters()">
+        Afficher
+      </button>
+
+    </div>
+
+  </div>
+
   <div class="products-grid">
 
     <a
       class="product-card"
-      *ngFor="let product of products"
+      *ngFor="let product of filteredProducts"
       [routerLink]="['/product', createSlug(product.title), product.id]">
 
       <img
@@ -36,7 +185,7 @@
 
   </div>
 
-  <p *ngIf="products.length === 0">
+  <p *ngIf="filteredProducts.length === 0">
     Aucun produit trouvé dans cette collection.
   </p>
 

@@ -10,4 +10,8 @@ export interface Product {
   quantity: number;
   briefDescription: string;
   brand: string;
+
+  color: string;
+  colorHex: string;
+  sizes: string[];
 }

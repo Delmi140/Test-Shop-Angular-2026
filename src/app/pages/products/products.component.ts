@@ -18,6 +18,35 @@ import { ProductService } from '../../services/product.service';
 export class ProductsComponent implements OnInit {
 
   products: Product[] = [];
+  filteredProducts: Product[] = [];
+
+  // Gestion des menus de filtres
+  isSizeFilterOpen = false;
+  isColorFilterOpen = false;
+  isPriceFilterOpen = false;
+
+  // Tailles sélectionnées
+  selectedSizes: string[] = [];
+
+  // Couleurs sélectionnées
+  selectedColors: string[] = [];
+
+  // Sauvegarde des filtres appliqués
+  appliedSizes: string[] = [];
+  appliedColors: string[] = [];
+  appliedMinPrice = 0;
+  appliedMaxPrice = 0;
+
+  // Prix sélectionnés
+  minPrice = 0;
+  maxPrice = 0;
+  selectedMinPrice = 0;
+  selectedMaxPrice = 0;
+
+  // Options disponibles dans les produits affichés
+  availableSizes: string[] = [];
+  availableColors: { name: string; hex: string }[] = [];
+
   pageTitle = 'Tous nos produits';
 
   // Correspondance entre les catégories et les valeurs du JSON
@@ -98,6 +127,12 @@ export class ProductsComponent implements OnInit {
 
           console.log('Produits affichés :', this.products);
 
+          this.filteredProducts = [...this.products];
+
+          this.updateAvailableFilters();
+
+          this.updatePriceRange();
+
         });
 
       },
@@ -108,6 +143,131 @@ export class ProductsComponent implements OnInit {
 
     });
 
+  }
+
+  toggleSizeFilter(): void {
+    this.isSizeFilterOpen = !this.isSizeFilterOpen;
+    this.isColorFilterOpen = false;
+    this.isPriceFilterOpen = false;
+  }
+
+  toggleColorFilter(): void {
+    this.isColorFilterOpen = !this.isColorFilterOpen;
+    this.isSizeFilterOpen = false;
+    this.isPriceFilterOpen = false;
+  }
+
+  togglePriceFilter(): void {
+    this.isPriceFilterOpen = !this.isPriceFilterOpen;
+    this.isSizeFilterOpen = false;
+    this.isColorFilterOpen = false;
+  }
+
+  closeFilters(): void {
+    this.isSizeFilterOpen = false;
+    this.isColorFilterOpen = false;
+    this.isPriceFilterOpen = false;
+  }
+
+  toggleSizeSelection(size: string): void {
+    if (this.selectedSizes.includes(size)) {
+      this.selectedSizes = this.selectedSizes.filter(s => s !== size);
+    } else {
+      this.selectedSizes = [...this.selectedSizes, size];
+    }
+  }
+
+  toggleColorSelection(color: string): void {
+    if (this.selectedColors.includes(color)) {
+      this.selectedColors = this.selectedColors.filter(c => c !== color);
+    } else {
+      this.selectedColors = [...this.selectedColors, color];
+    }
+  }
+
+  applyFilters(): void {
+
+    // Sauvegarder les filtres validés
+    this.appliedSizes = [...this.selectedSizes];
+    this.appliedColors = [...this.selectedColors];
+    this.appliedMinPrice = this.selectedMinPrice;
+    this.appliedMaxPrice = this.selectedMaxPrice;
+
+    this.filteredProducts = this.products.filter(product => {
+
+      const sizeMatch =
+        this.appliedSizes.length === 0 ||
+        this.appliedSizes.some(size =>
+          product.sizes?.includes(size)
+        );
+
+      const colorMatch =
+        this.appliedColors.length === 0 ||
+        this.appliedColors.includes(product.color);
+
+      const priceMatch =
+        product.price >= this.appliedMinPrice &&
+        product.price <= this.appliedMaxPrice;
+
+      return sizeMatch && colorMatch && priceMatch;
+    });
+
+    this.closeFilters();
+  }
+
+  cancelFilters(): void {
+    this.selectedSizes = [...this.appliedSizes];
+    this.selectedColors = [...this.appliedColors];
+    this.selectedMinPrice = this.appliedMinPrice;
+    this.selectedMaxPrice = this.appliedMaxPrice;
+
+    this.closeFilters();
+  }
+
+  updatePriceRange(): void {
+    if (this.products.length === 0) {
+      this.minPrice = 0;
+      this.maxPrice = 0;
+      this.selectedMinPrice = 0;
+      this.selectedMaxPrice = 0;
+      return;
+    }
+
+    const prices = this.products.map(product => product.price);
+
+    this.minPrice = Math.min(...prices);
+    this.maxPrice = Math.max(...prices);
+
+    this.selectedMinPrice = this.minPrice;
+    this.selectedMaxPrice = this.maxPrice;
+    this.appliedMinPrice = this.minPrice;
+    this.appliedMaxPrice = this.maxPrice;
+  }
+
+  updateAvailableFilters(): void {
+
+    // Récupérer toutes les tailles disponibles
+    this.availableSizes = [
+      ...new Set(
+        this.products.flatMap(product => product.sizes ?? [])
+      )
+    ].sort();
+
+    // Récupérer toutes les couleurs disponibles
+    const colors = this.products
+      .filter(product => product.color && product.colorHex)
+      .map(product => ({
+        name: product.color,
+        hex: product.colorHex
+      }));
+
+    // Supprimer les couleurs en double
+    this.availableColors = Array.from(
+      new Map(colors.map(color => [color.name, color])).values()
+    );
+
+    console.log('Tailles disponibles :', this.availableSizes);
+    console.log('Couleurs disponibles :', this.availableColors);
   }
 
   createSlug(title: string): string {
