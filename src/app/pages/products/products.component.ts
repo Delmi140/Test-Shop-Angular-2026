@@ -30,6 +30,10 @@ export class ProductsComponent implements OnInit {
   isModalColorOpen = false;
   isModalPriceOpen = false;
 
+  isGenderFilterOpen = false;
+  selectedGender = '';
+  appliedGender = '';
+
   // Tailles sélectionnées
   selectedSizes: string[] = [];
 
@@ -82,7 +86,10 @@ export class ProductsComponent implements OnInit {
           this.appliedMaxPrice !== this.maxPrice;
   }
 
+
   pageTitle = 'Tous nos produits';
+
+  showGenderFilter = false;
 
   // Correspondance entre les catégories et les valeurs du JSON
   categories = [
@@ -118,6 +125,12 @@ export class ProductsComponent implements OnInit {
           const categoryParam = params.get('category');
           const typesParam = params.get('types');
           const excludeParam = params.get('exclude');
+
+          this.showGenderFilter =
+            !genderParam &&
+            !categoryParam &&
+            !typesParam &&
+            !excludeParam;
 
           const genders = genderParam
             ? genderParam.split(',').map(g => g.trim().toLowerCase())
@@ -202,6 +215,7 @@ export class ProductsComponent implements OnInit {
   }
 
   closeFilters(): void {
+    this.isGenderFilterOpen = false;
     this.isSizeFilterOpen = false;
     this.isColorFilterOpen = false;
     this.isPriceFilterOpen = false;
@@ -255,6 +269,7 @@ export class ProductsComponent implements OnInit {
   applyFilters(): void {
 
     // Sauvegarder les filtres validés
+    this.appliedGender = this.selectedGender;
     this.appliedSizes = [...this.selectedSizes];
     this.appliedColors = [...this.selectedColors];
     this.appliedJacketSizes = [...this.selectedJacketSizes];
@@ -264,6 +279,13 @@ export class ProductsComponent implements OnInit {
     this.appliedMaxPrice = this.selectedMaxPrice;
 
     this.filteredProducts = this.products.filter(product => {
+
+      const productGender = product.gender?.trim().toLowerCase();
+
+      const genderMatch =
+        this.appliedGender === '' ||
+        productGender === 'unisex' ||
+        productGender === this.appliedGender;
 
       // Filtre des tailles classiques
       const sizeMatch =
@@ -307,6 +329,7 @@ export class ProductsComponent implements OnInit {
         product.price <= this.appliedMaxPrice;
 
       return (
+        genderMatch &&
         sizeMatch &&
         jacketSizeMatch &&
         trouserSizeMatch &&
@@ -322,6 +345,7 @@ export class ProductsComponent implements OnInit {
 
 
   cancelFilters(): void {
+    this.selectedGender = this.appliedGender;
     this.selectedSizes = [...this.appliedSizes];
     this.selectedColors = [...this.appliedColors];
 
@@ -526,6 +550,23 @@ export class ProductsComponent implements OnInit {
 
   toggleModalPrice(): void {
     this.isModalPriceOpen = !this.isModalPriceOpen;
+  }
+
+  toggleGenderFilter(): void {
+    this.isGenderFilterOpen = !this.isGenderFilterOpen;
+
+    this.isSizeFilterOpen = false;
+    this.isColorFilterOpen = false;
+    this.isPriceFilterOpen = false;
+    this.isRelevanceMenuOpen = false;
+  }
+
+  selectGender(gender: string): void {
+    if (this.selectedGender === gender) {
+      this.selectedGender = '';
+    } else {
+      this.selectedGender = gender;
+    }
   }
     
 

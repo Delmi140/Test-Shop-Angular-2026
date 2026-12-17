@@ -19,6 +19,75 @@
         Tous les filtres
       </button>
 
+      <div class="gender-filter-container" *ngIf="showGenderFilter">
+
+        <button
+          type="button"
+          (click)="toggleGenderFilter()">
+
+          Genre
+
+          <span
+            class="filter-chevron"
+            [class.open]="isGenderFilterOpen">
+          </span>
+
+        </button>
+
+        <div
+        class="filter-dropdown gender-dropdown"
+        *ngIf="isGenderFilterOpen">
+
+        <h3>Choisir un genre</h3>
+
+        <div class="gender-options">
+
+          <label
+            class="gender-option"
+            [class.selected]="selectedGender === 'female'">
+
+            <input
+              type="checkbox"
+              name="gender"
+              [checked]="selectedGender === 'female'"
+              (change)="selectGender('female')">
+
+            <span>Femme</span>
+
+          </label>
+
+          <label
+            class="gender-option"
+            [class.selected]="selectedGender === 'male'">
+
+            <input
+              type="checkbox"
+              name="gender"
+              [checked]="selectedGender === 'male'"
+              (change)="selectGender('male')">
+
+            <span>Homme</span>
+
+          </label>
+
+        </div>
+
+        <div class="filter-actions">
+
+          <button type="button" (click)="cancelFilters()">
+            Annuler
+          </button>
+
+          <button type="button" (click)="applyFilters()">
+            Afficher
+          </button>
+
+        </div>
+
+      </div>
+
+      </div>
+
       <button type="button" (click)="toggleSizeFilter()">
         Taille
 
