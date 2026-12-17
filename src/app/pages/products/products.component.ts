@@ -25,6 +25,11 @@ export class ProductsComponent implements OnInit {
   isColorFilterOpen = false;
   isPriceFilterOpen = false;
 
+  isAllFiltersOpen = false;
+  isModalSizeOpen = false;
+  isModalColorOpen = false;
+  isModalPriceOpen = false;
+
   // Tailles sélectionnées
   selectedSizes: string[] = [];
 
@@ -201,6 +206,7 @@ export class ProductsComponent implements OnInit {
     this.isColorFilterOpen = false;
     this.isPriceFilterOpen = false;
     this.isRelevanceMenuOpen = false;
+    this.isAllFiltersOpen = false;
   }
 
   toggleSizeSelection(size: string): void {
@@ -488,17 +494,39 @@ export class ProductsComponent implements OnInit {
   }
 
   @HostListener('document:click', ['$event'])
-    onDocumentClick(event: MouseEvent): void {
-      const target = event.target as HTMLElement;
+  onDocumentClick(event: MouseEvent): void {
+    const target = event.target as HTMLElement;
 
-      if (!target.closest('.filters-bar') &&
-          !target.closest('.size-filter-container') &&
-          !target.closest('.color-filter-container') &&
-          !target.closest('.price-filter-container')) {
+    if (!target.closest('.filters-bar') &&
+        !target.closest('.size-filter-container') &&
+        !target.closest('.color-filter-container') &&
+        !target.closest('.price-filter-container') &&
+        !target.closest('.all-filters-modal')) {
 
-        this.closeFilters();
-      }
+      this.closeFilters();
     }
+  }
+
+  toggleAllFilters(): void {
+    this.isAllFiltersOpen = !this.isAllFiltersOpen;
+
+    this.isSizeFilterOpen = false;
+    this.isColorFilterOpen = false;
+    this.isPriceFilterOpen = false;
+    this.isRelevanceMenuOpen = false;
+  }
+
+  toggleModalSize(): void {
+    this.isModalSizeOpen = !this.isModalSizeOpen;
+  }
+
+  toggleModalColor(): void {
+    this.isModalColorOpen = !this.isModalColorOpen;
+  }
+
+  toggleModalPrice(): void {
+    this.isModalPriceOpen = !this.isModalPriceOpen;
+  }
     
 
   createSlug(title: string): string {
