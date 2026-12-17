@@ -28,6 +28,18 @@ export class ProductsComponent implements OnInit {
   // Tailles sélectionnées
   selectedSizes: string[] = [];
 
+  // Tailles sélectionnées pour les costumes
+  selectedJacketSizes: string[] = [];
+  selectedTrouserSizes: string[] = [];
+
+  // Tailles de costumes appliquées
+  appliedJacketSizes: string[] = [];
+  appliedTrouserSizes: string[] = [];
+
+  // Tailles disponibles pour les costumes
+  availableJacketSizes: string[] = [];
+  availableTrouserSizes: string[] = [];
+
   // Couleurs sélectionnées
   selectedColors: string[] = [];
 
@@ -185,39 +197,103 @@ export class ProductsComponent implements OnInit {
     }
   }
 
+  // Sélection des tailles de veste
+  toggleJacketSizeSelection(size: string): void {
+    if (this.selectedJacketSizes.includes(size)) {
+      this.selectedJacketSizes =
+        this.selectedJacketSizes.filter(s => s !== size);
+    } else {
+      this.selectedJacketSizes = [
+        ...this.selectedJacketSizes,
+        size
+      ];
+    }
+  }
+
+  // Sélection des tailles de pantalon
+  toggleTrouserSizeSelection(size: string): void {
+    if (this.selectedTrouserSizes.includes(size)) {
+      this.selectedTrouserSizes =
+        this.selectedTrouserSizes.filter(s => s !== size);
+    } else {
+      this.selectedTrouserSizes = [
+        ...this.selectedTrouserSizes,
+        size
+      ];
+    }
+  }
+
+  
   applyFilters(): void {
 
     // Sauvegarder les filtres validés
     this.appliedSizes = [...this.selectedSizes];
     this.appliedColors = [...this.selectedColors];
+    this.appliedJacketSizes = [...this.selectedJacketSizes];
+    this.appliedTrouserSizes = [...this.selectedTrouserSizes];
+
     this.appliedMinPrice = this.selectedMinPrice;
     this.appliedMaxPrice = this.selectedMaxPrice;
 
     this.filteredProducts = this.products.filter(product => {
 
+      // Filtre des tailles classiques
       const sizeMatch =
         this.appliedSizes.length === 0 ||
         this.appliedSizes.some(size =>
           product.sizes?.includes(size)
         );
 
+      // Filtre des tailles de veste
+      const jacketSizeMatch =
+        this.appliedJacketSizes.length === 0 ||
+        (
+          product.type?.trim().toLowerCase() === 'suit' &&
+          this.appliedJacketSizes.some(size =>
+            product.jacketSizes?.includes(size)
+          )
+        );
+
+      // Filtre des tailles de pantalon
+      const trouserSizeMatch =
+        this.appliedTrouserSizes.length === 0 ||
+        (
+          product.type?.trim().toLowerCase() === 'suit' &&
+          this.appliedTrouserSizes.some(size =>
+            product.trouserSizes?.includes(size)
+          )
+        );
+
+      // Filtre des couleurs
       const colorMatch =
         this.appliedColors.length === 0 ||
         this.appliedColors.includes(product.color);
 
+      // Filtre des prix
       const priceMatch =
         product.price >= this.appliedMinPrice &&
         product.price <= this.appliedMaxPrice;
 
-      return sizeMatch && colorMatch && priceMatch;
+      return (
+        sizeMatch &&
+        jacketSizeMatch &&
+        trouserSizeMatch &&
+        colorMatch &&
+        priceMatch
+      );
     });
 
     this.closeFilters();
   }
 
+
   cancelFilters(): void {
     this.selectedSizes = [...this.appliedSizes];
     this.selectedColors = [...this.appliedColors];
+
+    this.selectedJacketSizes = [...this.appliedJacketSizes];
+    this.selectedTrouserSizes = [...this.appliedTrouserSizes];
+
     this.selectedMinPrice = this.appliedMinPrice;
     this.selectedMaxPrice = this.appliedMaxPrice;
 
@@ -230,6 +306,8 @@ export class ProductsComponent implements OnInit {
       this.maxPrice = 0;
       this.selectedMinPrice = 0;
       this.selectedMaxPrice = 0;
+      this.appliedMinPrice = 0;
+      this.appliedMaxPrice = 0;
       return;
     }
 
@@ -268,6 +346,25 @@ export class ProductsComponent implements OnInit {
 
     console.log('Tailles disponibles :', this.availableSizes);
     console.log('Couleurs disponibles :', this.availableColors);
+
+    // Tailles disponibles pour les vestes
+    this.availableJacketSizes = [
+      ...new Set(
+        this.products
+          .filter(product => product.type?.trim().toLowerCase() === 'suit')
+          .flatMap(product => product.jacketSizes ?? [])
+      )
+    ].sort((a, b) => Number(a) - Number(b));
+
+    // Tailles disponibles pour les pantalons
+    this.availableTrouserSizes = [
+      ...new Set(
+        this.products
+          .filter(product => product.type?.trim().toLowerCase() === 'suit')
+          .flatMap(product => product.trouserSizes ?? [])
+      )
+    ].sort((a, b) => Number(a) - Number(b));
+
   }
 
   createSlug(title: string): string {

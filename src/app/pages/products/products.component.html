@@ -38,7 +38,11 @@
 
     <h3>Choisir les tailles</h3>
 
-    <div class="filter-options">
+
+    <!-- Tailles classiques -->
+    <div class="filter-options" *ngIf="availableSizes.length > 0">
+      <h4>Tailles classiques</h4>
+
       <label *ngFor="let size of availableSizes">
         <input
           type="checkbox"
@@ -48,6 +52,33 @@
       </label>
     </div>
 
+    <!-- Tailles des vestes -->
+    <div class="filter-options" *ngIf="availableJacketSizes.length > 0">
+      <h4>Tailles des vestes</h4>
+
+      <label *ngFor="let size of availableJacketSizes">
+        <input
+          type="checkbox"
+          [checked]="selectedJacketSizes.includes(size)"
+          (change)="toggleJacketSizeSelection(size)">
+        {{ size }}
+      </label>
+    </div>
+
+    <!-- Tailles des pantalons -->
+    <div class="filter-options" *ngIf="availableTrouserSizes.length > 0">
+      <h4>Tailles des pantalons</h4>
+
+      <label *ngFor="let size of availableTrouserSizes">
+        <input
+          type="checkbox"
+          [checked]="selectedTrouserSizes.includes(size)"
+          (change)="toggleTrouserSizeSelection(size)">
+        {{ size }}
+      </label>
+    </div>
+
+    
     <div class="filter-actions">
       <button
         type="button"

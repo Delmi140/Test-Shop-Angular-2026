@@ -194,6 +194,27 @@
   background: #333;
 }
 
+/* SECTIONS DES TAILLES */
+.filter-options h4 {
+  width: 100%;
+  margin: 15px 0 5px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.filter-options h4:first-child {
+  margin-top: 0;
+}
+
+.filter-options {
+  margin-bottom: 15px;
+}
+
+/* ESPACEMENT DES OPTIONS */
+.filter-options label {
+  min-width: 45px;
+}
+
 
 @media (max-width: 900px) {
   .products-grid {

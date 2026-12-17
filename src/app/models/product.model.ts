@@ -14,4 +14,6 @@ export interface Product {
   color: string;
   colorHex: string;
   sizes: string[];
+  jacketSizes?: string[];
+  trouserSizes?: string[];
 }
