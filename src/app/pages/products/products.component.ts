@@ -332,12 +332,40 @@ export class ProductsComponent implements OnInit {
 
   updateAvailableFilters(): void {
 
+    // Tailles disponibles classées de la plus petite à la plus grande
+    const sizeOrder = [
+      
+      'XS',
+      'S',
+      'M',
+      'L',
+      'XL',
+      'XXL'
+      
+    ];
+
     // Récupérer toutes les tailles disponibles
     this.availableSizes = [
       ...new Set(
         this.products.flatMap(product => product.sizes ?? [])
       )
-    ].sort();
+    ].sort((a, b) => {
+
+      const indexA = sizeOrder.indexOf(a.toUpperCase());
+      const indexB = sizeOrder.indexOf(b.toUpperCase());
+
+      // Tailles connues : classement alphabétique personnalisé
+      if (indexA !== -1 && indexB !== -1) {
+        return indexA - indexB;
+      }
+
+      // Tailles non répertoriées : classement alphabétique
+      if (indexA === -1 && indexB === -1) {
+        return a.localeCompare(b);
+      }
+
+      return indexA === -1 ? 1 : -1;
+    });
 
     // Récupérer les groupes de couleurs disponibles
     const colors = this.products.flatMap(product => {
