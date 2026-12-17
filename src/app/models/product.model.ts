@@ -1,3 +1,8 @@
+export interface ProductColor {
+  name: string;
+  hex: string;
+}
+
 export interface Product {
   id: string;
   mainImage: string;
@@ -11,8 +16,9 @@ export interface Product {
   briefDescription: string;
   brand: string;
 
-  color: string;
-  colorHex: string;
+  color?: string;
+  colorHex?: string;
+  colors?: ProductColor[];
   sizes: string[];
   jacketSizes?: string[];
   trouserSizes?: string[];

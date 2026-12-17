@@ -110,9 +110,14 @@
           [checked]="selectedColors.includes(color.name)"
           (change)="toggleColorSelection(color.name)">
 
-        <span
-          class="color-swatch"
-          [style.backgroundColor]="color.hex">
+        <span class="color-swatches">
+          <span
+            *ngFor="let swatch of color.colors"
+            class="color-swatch"
+            [style.backgroundColor]="swatch.hex"
+            [attr.aria-label]="swatch.name"
+            [title]="swatch.name">
+          </span>
         </span>
 
         {{ color.name }}

@@ -215,6 +215,13 @@
   min-width: 45px;
 }
 
+/* Affichage des couleurs côte à côte */
+.color-swatches {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
 
 @media (max-width: 900px) {
   .products-grid {

@@ -57,7 +57,11 @@ export class ProductsComponent implements OnInit {
 
   // Options disponibles dans les produits affichés
   availableSizes: string[] = [];
-  availableColors: { name: string; hex: string }[] = [];
+  availableColors: {
+    name: string;
+    hex: string;
+    colors?: { name: string; hex: string }[];
+  }[] = [];
 
   pageTitle = 'Tous nos produits';
 
@@ -265,9 +269,13 @@ export class ProductsComponent implements OnInit {
         );
 
       // Filtre des couleurs
+      const productColorKey = product.colors?.length
+        ? product.colors.map(color => color.name).join(' / ')
+        : (product.color ?? '');
+
       const colorMatch =
         this.appliedColors.length === 0 ||
-        this.appliedColors.includes(product.color);
+        this.appliedColors.includes(productColorKey);
 
       // Filtre des prix
       const priceMatch =
@@ -331,19 +339,42 @@ export class ProductsComponent implements OnInit {
       )
     ].sort();
 
-    // Récupérer toutes les couleurs disponibles
-    const colors = this.products
-      .filter(product => product.color && product.colorHex)
-      .map(product => ({
-        name: product.color,
-        hex: product.colorHex
-      }));
+    // Récupérer les groupes de couleurs disponibles
+    const colors = this.products.flatMap(product => {
 
-    // Supprimer les couleurs en double
+      // Nouveau format : plusieurs couleurs
+      if (product.colors && product.colors.length > 0) {
+        const productColors = product.colors;
+
+        return [{
+          name: productColors.map(color => color.name).join(' / '),
+          hex: productColors[0].hex,
+          colors: productColors
+        }];
+      }
+
+      // Ancien format : une seule couleur
+      if (product.color && product.colorHex) {
+        return [{
+          name: product.color,
+          hex: product.colorHex,
+          colors: [{
+            name: product.color,
+            hex: product.colorHex
+          }]
+        }];
+      }
+
+      return [];
+    });
+
+    // Supprimer les groupes en double
     this.availableColors = Array.from(
-      new Map(colors.map(color => [color.name, color])).values()
+      new Map(
+        colors.map(color => [color.name, color])
+      ).values()
     );
-
+    
     console.log('Tailles disponibles :', this.availableSizes);
     console.log('Couleurs disponibles :', this.availableColors);
 
