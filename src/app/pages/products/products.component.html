@@ -35,172 +35,223 @@
 
     </div>
 
-    <button type="button" class="relevance-button">
-      Pertinence
-    </button>
-
-  </div>
-
-  <!-- Menu du filtre Taille -->
-  <div class="filter-dropdown" *ngIf="isSizeFilterOpen">
-
-    <h3>Choisir les tailles</h3>
-
-
-    <!-- Tailles classiques -->
-    <div class="filter-options" *ngIf="availableSizes.length > 0">
-      <h4>Tailles classiques</h4>
-
-      <label *ngFor="let size of availableSizes">
-        <input
-          type="checkbox"
-          [checked]="selectedSizes.includes(size)"
-          (change)="toggleSizeSelection(size)">
-        {{ size }}
-      </label>
-    </div>
-
-    <!-- Tailles des vestes -->
-    <div class="filter-options" *ngIf="availableJacketSizes.length > 0">
-      <h4>Tailles des vestes</h4>
-
-      <label *ngFor="let size of availableJacketSizes">
-        <input
-          type="checkbox"
-          [checked]="selectedJacketSizes.includes(size)"
-          (change)="toggleJacketSizeSelection(size)">
-        {{ size }}
-      </label>
-    </div>
-
-    <!-- Tailles des pantalons -->
-    <div class="filter-options" *ngIf="availableTrouserSizes.length > 0">
-      <h4>Tailles des pantalons</h4>
-
-      <label *ngFor="let size of availableTrouserSizes">
-        <input
-          type="checkbox"
-          [checked]="selectedTrouserSizes.includes(size)"
-          (change)="toggleTrouserSizeSelection(size)">
-        {{ size }}
-      </label>
-    </div>
-
-    
-    <div class="filter-actions">
-      <button
-        type="button"
-        (click)="cancelFilters()">
-        Annuler
-      </button>
+    <div class="relevance-container">
 
       <button
         type="button"
-        (click)="applyFilters()">
-        Afficher
-      </button>
-    </div>
+        class="relevance-button"
+        (click)="toggleRelevanceMenu()">
 
-  </div>
+        Pertinence
 
-  <!-- Menu du filtre Couleur -->
-  <div class="filter-dropdown" *ngIf="isColorFilterOpen">
-
-    <h3>Choisir les couleurs</h3>
-
-    <div class="filter-options">
-      <label
-        *ngFor="let color of availableColors"
-        class="color-option">
-
-        <input
-          type="checkbox"
-          [checked]="selectedColors.includes(color.name)"
-          (change)="toggleColorSelection(color.name)">
-
-        <span class="color-swatches">
-          <span
-            *ngFor="let swatch of color.colors"
-            class="color-swatch"
-            [style.backgroundColor]="swatch.hex"
-            [attr.aria-label]="swatch.name"
-            [title]="swatch.name">
-          </span>
+        <span
+          class="filter-chevron"
+          [class.open]="isRelevanceMenuOpen">
         </span>
 
-        {{ color.name }}
-
-      </label>
-    </div>
-
-    <div class="filter-actions">
-
-      <button
-        type="button"
-        (click)="cancelFilters()">
-        Annuler
       </button>
 
-      <button
-        type="button"
-        (click)="applyFilters()">
-        Afficher
-      </button>
+      <div
+        class="relevance-dropdown"
+        *ngIf="isRelevanceMenuOpen">
+
+        <button
+          type="button"
+          (click)="selectSort('price-asc')">
+          Prix croissant
+        </button>
+
+        <button
+          type="button"
+          (click)="selectSort('price-desc')">
+          Prix décroissant
+        </button>
+
+        <button
+          type="button"
+          (click)="selectSort('name-asc')">
+          A → Z
+        </button>
+
+        <button
+          type="button"
+          (click)="selectSort('name-desc')">
+          Z → A
+        </button>
+
+      </div>
 
     </div>
 
   </div>
 
-  <!-- Menu du filtre Prix -->
-  <div class="filter-dropdown" *ngIf="isPriceFilterOpen">
+  <div class="size-filter-container">
+    <!-- Menu du filtre Taille -->
+    <div class="filter-dropdown" *ngIf="isSizeFilterOpen">
 
-    <h3>Filtrer par prix</h3>
+      <h3>Choisir les tailles</h3>
 
-    <div class="price-range">
 
-      <div class="price-values">
-        <span>{{ selectedMinPrice }} €</span>
-        <span>{{ selectedMaxPrice }} €</span>
+      <!-- Tailles classiques -->
+      <div class="filter-options" *ngIf="availableSizes.length > 0">
+        <h4>Tailles classiques</h4>
+
+        <label *ngFor="let size of availableSizes">
+          <input
+            type="checkbox"
+            [checked]="selectedSizes.includes(size)"
+            (change)="toggleSizeSelection(size)">
+          {{ size }}
+        </label>
       </div>
 
-      <label>
-        Prix minimum
-        <input
-          type="range"
-          [min]="minPrice"
-          [max]="selectedMaxPrice"
-          [value]="selectedMinPrice"
-          (input)="selectedMinPrice = +$any($event.target).value">
-      </label>
+      <!-- Tailles des vestes -->
+      <div class="filter-options" *ngIf="availableJacketSizes.length > 0">
+        <h4>Tailles des vestes</h4>
 
-      <label>
-        Prix maximum
-        <input
-          type="range"
-          [min]="selectedMinPrice"
-          [max]="maxPrice"
-          [value]="selectedMaxPrice"
-          (input)="selectedMaxPrice = +$any($event.target).value">
-      </label>
+        <label *ngFor="let size of availableJacketSizes">
+          <input
+            type="checkbox"
+            [checked]="selectedJacketSizes.includes(size)"
+            (change)="toggleJacketSizeSelection(size)">
+          {{ size }}
+        </label>
+      </div>
+
+      <!-- Tailles des pantalons -->
+      <div class="filter-options" *ngIf="availableTrouserSizes.length > 0">
+        <h4>Tailles des pantalons</h4>
+
+        <label *ngFor="let size of availableTrouserSizes">
+          <input
+            type="checkbox"
+            [checked]="selectedTrouserSizes.includes(size)"
+            (change)="toggleTrouserSizeSelection(size)">
+          {{ size }}
+        </label>
+      </div>
+
+      
+      <div class="filter-actions">
+        <button
+          type="button"
+          (click)="cancelFilters()">
+          Annuler
+        </button>
+
+        <button
+          type="button"
+          (click)="applyFilters()">
+          Afficher
+        </button>
+      </div>
 
     </div>
 
-    <div class="filter-actions">
+  </div>
 
-      <button
-        type="button"
-        (click)="cancelFilters()">
-        Annuler
-      </button>
+  <div class="color-filter-container">
+    <!-- Menu du filtre Couleur -->
+    <div class="filter-dropdown" *ngIf="isColorFilterOpen">
 
-      <button
-        type="button"
-        (click)="applyFilters()">
-        Afficher
-      </button>
+      <h3>Choisir les couleurs</h3>
+
+      <div class="filter-options">
+        <label
+          *ngFor="let color of availableColors"
+          class="color-option">
+
+          <input
+            type="checkbox"
+            [checked]="selectedColors.includes(color.name)"
+            (change)="toggleColorSelection(color.name)">
+
+          <span class="color-swatches">
+            <span
+              *ngFor="let swatch of color.colors"
+              class="color-swatch"
+              [style.backgroundColor]="swatch.hex"
+              [attr.aria-label]="swatch.name"
+              [title]="swatch.name">
+            </span>
+          </span>
+
+          {{ color.name }}
+
+        </label>
+      </div>
+
+      <div class="filter-actions">
+
+        <button
+          type="button"
+          (click)="cancelFilters()">
+          Annuler
+        </button>
+
+        <button
+          type="button"
+          (click)="applyFilters()">
+          Afficher
+        </button>
+
+      </div>
 
     </div>
+  </div>
 
+  <div class="price-filter-container">
+    <!-- Menu du filtre Prix -->
+    <div class="filter-dropdown" *ngIf="isPriceFilterOpen">
+
+      <h3>Filtrer par prix</h3>
+
+      <div class="price-range">
+
+        <div class="price-values">
+          <span>{{ selectedMinPrice }} €</span>
+          <span>{{ selectedMaxPrice }} €</span>
+        </div>
+
+        <label>
+          Prix minimum
+          <input
+            type="range"
+            [min]="minPrice"
+            [max]="selectedMaxPrice"
+            [value]="selectedMinPrice"
+            (input)="selectedMinPrice = +$any($event.target).value">
+        </label>
+
+        <label>
+          Prix maximum
+          <input
+            type="range"
+            [min]="selectedMinPrice"
+            [max]="maxPrice"
+            [value]="selectedMaxPrice"
+            (input)="selectedMaxPrice = +$any($event.target).value">
+        </label>
+
+      </div>
+
+      <div class="filter-actions">
+
+        <button
+          type="button"
+          (click)="cancelFilters()">
+          Annuler
+        </button>
+
+        <button
+          type="button"
+          (click)="applyFilters()">
+          Afficher
+        </button>
+
+      </div>
+
+    </div>
   </div>
 
   <div class="products-grid">

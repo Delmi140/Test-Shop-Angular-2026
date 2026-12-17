@@ -1,5 +1,5 @@
 
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, HostListener } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { RouterLink } from '@angular/router';
 import { ActivatedRoute } from '@angular/router';
@@ -62,6 +62,9 @@ export class ProductsComponent implements OnInit {
     hex: string;
     colors?: { name: string; hex: string }[];
   }[] = [];
+
+  isRelevanceMenuOpen = false;
+  selectedSort = 'relevance';
 
   pageTitle = 'Tous nos produits';
 
@@ -165,24 +168,28 @@ export class ProductsComponent implements OnInit {
     this.isSizeFilterOpen = !this.isSizeFilterOpen;
     this.isColorFilterOpen = false;
     this.isPriceFilterOpen = false;
+    this.isRelevanceMenuOpen = false;
   }
 
   toggleColorFilter(): void {
     this.isColorFilterOpen = !this.isColorFilterOpen;
     this.isSizeFilterOpen = false;
     this.isPriceFilterOpen = false;
+    this.isRelevanceMenuOpen = false;
   }
 
   togglePriceFilter(): void {
     this.isPriceFilterOpen = !this.isPriceFilterOpen;
     this.isSizeFilterOpen = false;
     this.isColorFilterOpen = false;
+    this.isRelevanceMenuOpen = false;
   }
 
   closeFilters(): void {
     this.isSizeFilterOpen = false;
     this.isColorFilterOpen = false;
     this.isPriceFilterOpen = false;
+    this.isRelevanceMenuOpen = false;
   }
 
   toggleSizeSelection(size: string): void {
@@ -290,6 +297,8 @@ export class ProductsComponent implements OnInit {
         priceMatch
       );
     });
+
+    this.sortProducts();
 
     this.closeFilters();
   }
@@ -425,6 +434,60 @@ export class ProductsComponent implements OnInit {
     ].sort((a, b) => Number(a) - Number(b));
 
   }
+
+  toggleRelevanceMenu(): void {
+    this.isRelevanceMenuOpen = !this.isRelevanceMenuOpen;
+    this.isSizeFilterOpen = false;
+    this.isColorFilterOpen = false;
+    this.isPriceFilterOpen = false;
+  }
+
+  selectSort(sort: string): void {
+    this.selectedSort = sort;
+    this.isRelevanceMenuOpen = false;
+    this.sortProducts();
+  }
+
+  sortProducts(): void {
+    this.filteredProducts = [...this.filteredProducts].sort((a, b) => {
+
+      switch (this.selectedSort) {
+
+        case 'price-asc':
+          return a.price - b.price;
+
+        case 'price-desc':
+          return b.price - a.price;
+
+        case 'name-asc':
+          return a.title.localeCompare(b.title, 'fr', {
+            sensitivity: 'base'
+          });
+
+        case 'name-desc':
+          return b.title.localeCompare(a.title, 'fr', {
+            sensitivity: 'base'
+          });
+
+        default:
+          return 0;
+      }
+
+    });
+  }
+
+  @HostListener('document:click', ['$event'])
+    onDocumentClick(event: MouseEvent): void {
+      const target = event.target as HTMLElement;
+
+      if (!target.closest('.filters-bar') &&
+          !target.closest('.size-filter-container') &&
+          !target.closest('.color-filter-container') &&
+          !target.closest('.price-filter-container')) {
+
+        this.closeFilters();
+      }
+    }
 
   createSlug(title: string): string {
     return title

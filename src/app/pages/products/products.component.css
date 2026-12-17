@@ -257,6 +257,84 @@
   margin-left: auto;
 }
 
+.relevance-container {
+  position: relative;
+}
+
+.relevance-dropdown {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  min-width: 190px;
+  background-color: white;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+}
+
+.relevance-dropdown button {
+  width: 100%;
+  padding: 12px 16px;
+  text-align: left;
+  border: none;
+  background: white;
+  cursor: pointer;
+}
+
+.relevance-dropdown button:hover {
+  background-color: #f5f5f5;
+}
+
+.size-filter-container {
+  position: relative;
+}
+
+.size-filter-container .filter-dropdown {
+  position: absolute;
+  top: -10px;
+  left: 180px;
+  z-index: 100;
+  width: 320px;
+  max-height: 450px;
+  overflow-y: auto;
+  background-color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.color-filter-container {
+  position: relative;
+}
+
+.color-filter-container .filter-dropdown {
+  position: absolute;
+  top: -10px;
+  left: 340px;
+  z-index: 100;
+  width: 320px;
+  max-height: 450px;
+  overflow-y: auto;
+  background-color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.price-filter-container {
+  position: relative;
+}
+
+.price-filter-container .filter-dropdown {
+  position: absolute;
+  top: -10px;
+  left: 515px;
+  z-index: 100;
+  width: 320px;
+  max-height: 450px;
+  overflow-y: auto;
+  background-color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
 
 @media (max-width: 900px) {
   .products-grid {
