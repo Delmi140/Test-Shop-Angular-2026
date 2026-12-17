@@ -20,16 +20,27 @@
 
       <button type="button" (click)="toggleSizeFilter()">
         Taille
+
+        <span *ngIf="appliedSizeCount > 0" class="filter-count">
+          {{ appliedSizeCount }}
+        </span>
+
         <span class="filter-chevron" [class.open]="isSizeFilterOpen"></span>
       </button>
 
       <button type="button" (click)="toggleColorFilter()">
         Couleur
+        <span *ngIf="appliedColors.length > 0" class="filter-count">
+          {{ appliedColors.length }}
+        </span>
         <span class="filter-chevron" [class.open]="isColorFilterOpen"></span>
       </button>
 
       <button type="button" (click)="togglePriceFilter()">
         Prix
+        <span *ngIf="isPriceFilterApplied" class="filter-count">
+          1
+        </span>
         <span class="filter-chevron" [class.open]="isPriceFilterOpen"></span>
       </button>
 
@@ -85,57 +96,53 @@
 
   </div>
 
+  <!-- Menu du filtre Taille -->
   <div class="size-filter-container">
-    <!-- Menu du filtre Taille -->
     <div class="filter-dropdown" *ngIf="isSizeFilterOpen">
 
       <h3>Choisir les tailles</h3>
 
-
       <!-- Tailles classiques -->
-      <div class="filter-options" *ngIf="availableSizes.length > 0">
+      <div class="filter-options size-options" *ngIf="availableSizes.length > 0">
         <h4>Tailles classiques</h4>
 
-        <label *ngFor="let size of availableSizes">
+        <label class="size-option" *ngFor="let size of availableSizes">
           <input
             type="checkbox"
             [checked]="selectedSizes.includes(size)"
             (change)="toggleSizeSelection(size)">
-          {{ size }}
+          <span>{{ size }}</span>
         </label>
       </div>
 
       <!-- Tailles des vestes -->
-      <div class="filter-options" *ngIf="availableJacketSizes.length > 0">
+      <div class="filter-options size-options" *ngIf="availableJacketSizes.length > 0">
         <h4>Tailles des vestes</h4>
 
-        <label *ngFor="let size of availableJacketSizes">
+        <label class="size-option" *ngFor="let size of availableJacketSizes">
           <input
             type="checkbox"
             [checked]="selectedJacketSizes.includes(size)"
             (change)="toggleJacketSizeSelection(size)">
-          {{ size }}
+          <span>{{ size }}</span>
         </label>
       </div>
 
       <!-- Tailles des pantalons -->
-      <div class="filter-options" *ngIf="availableTrouserSizes.length > 0">
+      <div class="filter-options size-options" *ngIf="availableTrouserSizes.length > 0">
         <h4>Tailles des pantalons</h4>
 
-        <label *ngFor="let size of availableTrouserSizes">
+        <label class="size-option" *ngFor="let size of availableTrouserSizes">
           <input
             type="checkbox"
             [checked]="selectedTrouserSizes.includes(size)"
             (change)="toggleTrouserSizeSelection(size)">
-          {{ size }}
+          <span>{{ size }}</span>
         </label>
       </div>
 
-      
       <div class="filter-actions">
-        <button
-          type="button"
-          (click)="cancelFilters()">
+        <button type="button" (click)="cancelFilters()">
           Annuler
         </button>
 
@@ -147,16 +154,19 @@
       </div>
 
     </div>
-
   </div>
 
+  
+  <!-- Menu du filtre Couleur -->
+  
   <div class="color-filter-container">
-    <!-- Menu du filtre Couleur -->
+
     <div class="filter-dropdown" *ngIf="isColorFilterOpen">
 
       <h3>Choisir les couleurs</h3>
 
-      <div class="filter-options">
+      <div class="filter-options color-options">
+
         <label
           *ngFor="let color of availableColors"
           class="color-option">
@@ -166,19 +176,25 @@
             [checked]="selectedColors.includes(color.name)"
             (change)="toggleColorSelection(color.name)">
 
-          <span class="color-swatches">
-            <span
-              *ngFor="let swatch of color.colors"
-              class="color-swatch"
-              [style.backgroundColor]="swatch.hex"
-              [attr.aria-label]="swatch.name"
-              [title]="swatch.name">
+          <span class="color-checkbox">
+
+            <span class="color-swatch">
+              <span
+                *ngFor="let swatch of color.colors"
+                [style.backgroundColor]="swatch.hex">
+              </span>
             </span>
+
+            <span class="color-name">
+              {{ color.name }}
+            </span>
+
+            <span class="custom-check"></span>
+
           </span>
 
-          {{ color.name }}
-
         </label>
+
       </div>
 
       <div class="filter-actions">
@@ -198,10 +214,12 @@
       </div>
 
     </div>
+
   </div>
 
+  <!-- Menu du filtre Prix -->
   <div class="price-filter-container">
-    <!-- Menu du filtre Prix -->
+
     <div class="filter-dropdown" *ngIf="isPriceFilterOpen">
 
       <h3>Filtrer par prix</h3>

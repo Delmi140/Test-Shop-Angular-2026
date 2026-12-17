@@ -119,20 +119,7 @@
   cursor: pointer;
 }
 
-/* PASTILLES DE COULEUR */
-.color-option {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
 
-.color-swatch {
-  width: 20px;
-  height: 20px;
-  border: 1px solid #ccc;
-  border-radius: 50%;
-  display: inline-block;
-}
 
 /* FILTRE DE PRIX */
 .price-range {
@@ -215,12 +202,7 @@
   min-width: 45px;
 }
 
-/* Affichage des couleurs côte à côte */
-.color-swatches {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-}
+
 
 .filter-chevron {
   display: inline-block;
@@ -333,6 +315,190 @@
   overflow-y: auto;
   background-color: white;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* AFFICHAGE DES TAILLES SUR 3 COLONNES */
+.size-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* Le titre occupe toute la largeur */
+.size-options h4 {
+  grid-column: 1 / -1;
+  margin: 0 0 8px;
+  width: 100%;
+}
+
+/* Chaque taille devient une case */
+.size-options .size-option {
+  display: block;
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  cursor: pointer;
+}
+
+/* On masque la case à cocher native */
+.size-options .size-option input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Apparence de la case */
+.size-options .size-option span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 42px;
+  box-sizing: border-box;
+  border: 1px solid #d5d5d5;
+  background: white;
+  color: #222;
+  transition: all 0.2s ease;
+}
+
+/* Survol */
+.size-options .size-option:hover span {
+  border-color: #222;
+}
+
+/* Taille sélectionnée */
+.size-options .size-option input:checked + span {
+  background: #222;
+  color: white;
+  border-color: #222;
+}
+
+/* Compteur de tailles sélectionnées */
+.filter-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  margin-left: 6px;
+  padding: 0 5px;
+  border-radius: 50%;
+  background-color: #222;
+  color: white;
+  font-size: 12px;
+  line-height: 1;
+}
+
+/* Liste des couleurs : une couleur par ligne */
+.color-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Chaque ligne de couleur */
+.color-options .color-option {
+  display: block;
+  width: 100%;
+  margin: 0;
+  cursor: pointer;
+}
+
+/* Masquer la checkbox native */
+.color-option input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Case contenant la couleur et son nom */
+.color-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 42px;
+  padding: 8px 12px;
+  box-sizing: border-box;
+  border: 1px solid #ddd;
+  background: white;
+  transition: all 0.2s ease;
+}
+
+/* Carré de couleur */
+.color-swatch {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+/* Nom de la couleur */
+.color-name {
+  flex: 1;
+  font-size: 14px;
+}
+
+/* Indicateur de sélection */
+.custom-check {
+  width: 17px;
+  height: 17px;
+  border: 1px solid #aaa;
+  flex-shrink: 0;
+  position: relative;
+}
+
+/* Survol */
+.color-option:hover .color-checkbox {
+  border-color: #222;
+}
+
+/* Couleur sélectionnée */
+.color-option input:checked + .color-checkbox {
+  border-color: #222;
+  background-color: #f5f5f5;
+}
+
+/* Coche */
+.color-option input:checked + .color-checkbox .custom-check {
+  background-color: #222;
+  border-color: #222;
+}
+
+.color-option input:checked + .color-checkbox .custom-check::after {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 1px;
+  width: 5px;
+  height: 10px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.color-options .color-option {
+  display: block;
+  min-width: 0;
+  font-size: 14px;
+}
+
+.color-swatch {
+  display: flex;
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  overflow: hidden;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+.color-swatch span {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
 }
 
 

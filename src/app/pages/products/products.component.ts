@@ -66,6 +66,17 @@ export class ProductsComponent implements OnInit {
   isRelevanceMenuOpen = false;
   selectedSort = 'relevance';
 
+  get appliedSizeCount(): number {
+    return this.appliedSizes.length +
+          this.appliedJacketSizes.length +
+          this.appliedTrouserSizes.length;
+  }
+
+  get isPriceFilterApplied(): boolean {
+    return this.appliedMinPrice !== this.minPrice ||
+          this.appliedMaxPrice !== this.maxPrice;
+  }
+
   pageTitle = 'Tous nos produits';
 
   // Correspondance entre les catégories et les valeurs du JSON
@@ -488,6 +499,7 @@ export class ProductsComponent implements OnInit {
         this.closeFilters();
       }
     }
+    
 
   createSlug(title: string): string {
     return title
