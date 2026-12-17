@@ -10,25 +10,33 @@
     </p>
   </div>
 
-  <!-- Barre des filtres -->
   <div class="filters-bar">
 
-    <button
-      type="button"
-      (click)="toggleSizeFilter()">
-      Taille
-    </button>
+    <div class="filters-left">
 
-    <button
-      type="button"
-      (click)="toggleColorFilter()">
-      Couleur
-    </button>
+      <button type="button">
+        Tous les filtres
+      </button>
 
-    <button
-      type="button"
-      (click)="togglePriceFilter()">
-      Prix
+      <button type="button" (click)="toggleSizeFilter()">
+        Taille
+        <span class="filter-chevron" [class.open]="isSizeFilterOpen"></span>
+      </button>
+
+      <button type="button" (click)="toggleColorFilter()">
+        Couleur
+        <span class="filter-chevron" [class.open]="isColorFilterOpen"></span>
+      </button>
+
+      <button type="button" (click)="togglePriceFilter()">
+        Prix
+        <span class="filter-chevron" [class.open]="isPriceFilterOpen"></span>
+      </button>
+
+    </div>
+
+    <button type="button" class="relevance-button">
+      Pertinence
     </button>
 
   </div>
