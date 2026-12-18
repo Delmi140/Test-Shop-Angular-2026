@@ -2,6 +2,49 @@
 <section class="products-page">
 
   <div class="products-intro">
+
+    <nav class="breadcrumb">
+
+      <a routerLink="/" class="breadcrumb-home" aria-label="Accueil" title="Accueil">
+        <i class="fa-solid fa-house"></i>
+      </a>
+
+      <span>/</span>
+
+      <ng-container *ngIf="breadcrumbGender; else allProductsBreadcrumb">
+
+        <ng-container *ngIf="breadcrumbCategory; else genderBreadcrumb">
+
+          <a
+            routerLink="/products"
+            [queryParams]="{ gender: breadcrumbGenderParam }">
+
+            Tous nos produits{{ breadcrumbGender }}
+
+          </a>
+
+          <span>/</span>
+
+          <span class="breadcrumb-current">
+            {{ breadcrumbCategory }}{{ breadcrumbGender }}
+          </span>
+
+        </ng-container>
+
+        <ng-template #genderBreadcrumb>
+          <span class="breadcrumb-current">
+            Tous nos produits{{ breadcrumbGender }}
+          </span>
+        </ng-template>
+
+      </ng-container>
+
+      <ng-template #allProductsBreadcrumb>
+        <span class="breadcrumb-current">Tous nos produits</span>
+      </ng-template>
+
+    </nav>
+
     <h1>{{ pageTitle }}</h1>
 
     <p>
@@ -103,7 +146,7 @@
         </button>
 
         <div class="filter-dropdown category-dropdown" *ngIf="isCategoryFilterOpen">
-          <h3>Choisir une catégorie</h3>
+          <h3>Choisir les catégories</h3>
 
           <div class="category-options">
             <label

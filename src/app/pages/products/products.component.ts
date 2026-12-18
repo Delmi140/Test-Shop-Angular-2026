@@ -97,6 +97,10 @@ export class ProductsComponent implements OnInit {
 
   pageTitle = 'Tous nos produits';
 
+  breadcrumbGender = '';
+  breadcrumbCategory = '';
+  breadcrumbGenderParam = '';
+
   showGenderFilter = false;
 
   
@@ -135,6 +139,8 @@ export class ProductsComponent implements OnInit {
           const categoryParam = params.get('category');
           const typesParam = params.get('types');
           const excludeParam = params.get('exclude');
+
+          this.updatePageTitle(genderParam, categoryParam, typesParam);
 
           this.showGenderFilter =
             !genderParam &&
@@ -645,7 +651,75 @@ export class ProductsComponent implements OnInit {
       ];
     }
   }
-    
+
+
+  updatePageTitle(
+    genderParam: string | null,
+    categoryParam: string | null,
+    typesParam: string | null
+  ): void {
+
+    const genders = genderParam
+      ? genderParam.split(',').map(g => g.trim().toLowerCase())
+      : [];
+
+    let genderLabel = '';
+
+    if (genders.includes('male') && !genders.includes('female')) {
+      genderLabel = ' homme';
+    } else if (genders.includes('female') && !genders.includes('male')) {
+      genderLabel = ' femme';
+    }
+
+    const categoryLabels: { [key: string]: string } = {
+      't-shirts': 'T-shirts',
+      'tops': 'Tops',
+      'pulls': 'Pulls',
+      'jeans': 'Jeans',
+      'pantalons': 'Pantalons',
+      'costumes': 'Costumes',
+      'robes': 'Robes',
+      'vestes': 'Vestes',
+      'chaussures': 'Chaussures',
+      'shorts': 'Shorts',
+      'sacs': 'Sacs',
+      'accessoires': 'Accessoires'
+    };
+
+    let categorySlug = categoryParam;
+
+    // Si la catégorie est transmise par le paramètre types
+    if (!categorySlug && typesParam) {
+      const includedTypes = typesParam
+        .split(',')
+        .map(type => type.trim().toLowerCase());
+
+      const matchingCategory = this.categories.find(category =>
+        category.types.length === includedTypes.length &&
+        category.types.every(type => includedTypes.includes(type))
+      );
+
+      categorySlug = matchingCategory?.slug ?? null;
+    }
+
+    const categoryLabel = categorySlug
+      ? categoryLabels[categorySlug.toLowerCase()] ?? null
+      : null;
+
+    this.breadcrumbGender = genderLabel;
+    this.breadcrumbCategory = categoryLabel ?? '';
+    this.breadcrumbGenderParam = genderParam ?? '';
+
+    if (categoryLabel) {
+      this.pageTitle = ` ${categoryLabel}${genderLabel}`;
+    } else if (genderLabel) {
+      this.pageTitle = `Tous nos produits${genderLabel}`;
+    } else {
+      this.pageTitle = 'Tous nos produits';
+    }
+  }
+
+      
 
   createSlug(title: string): string {
     return title
