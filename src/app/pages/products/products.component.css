@@ -728,6 +728,50 @@ button i {
   accent-color: #222;
 }
 
+
+/* GENRE ET CATÉGORIE DANS LE MODAL TOUS LES FILTRES */
+
+.all-filters-section .gender-options,
+.all-filters-section .category-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+}
+
+.all-filters-section .gender-option,
+.all-filters-section .category-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.all-filters-section .gender-option:hover,
+.all-filters-section .category-option:hover {
+  border-color: #222;
+}
+
+.all-filters-section .gender-option.selected,
+.all-filters-section .category-option.selected {
+  border-color: #222;
+  background: #f5f5f5;
+}
+
+.all-filters-section .gender-option input,
+.all-filters-section .category-option input {
+  accent-color: #222;
+  cursor: pointer;
+}
+
+
 @media (max-width: 900px) {
   .products-grid {
     grid-template-columns: repeat(2, 1fr);

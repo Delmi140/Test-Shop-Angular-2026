@@ -29,6 +29,8 @@ export class ProductsComponent implements OnInit {
   isModalSizeOpen = false;
   isModalColorOpen = false;
   isModalPriceOpen = false;
+  isModalGenderOpen = false;
+  isModalCategoryOpen = false;
 
   isGenderFilterOpen = false;
   selectedGender = '';
@@ -141,7 +143,7 @@ export class ProductsComponent implements OnInit {
             !excludeParam;
 
           this.showCategoryFilter =
-            !genderParam &&
+            (!genderParam || genderParam === 'female,unisex' || genderParam === 'male,unisex') &&
             !categoryParam &&
             !typesParam &&
             !excludeParam;
@@ -591,6 +593,14 @@ export class ProductsComponent implements OnInit {
 
   toggleModalPrice(): void {
     this.isModalPriceOpen = !this.isModalPriceOpen;
+  }
+
+  toggleModalGender(): void {
+    this.isModalGenderOpen = !this.isModalGenderOpen;
+  }
+
+  toggleModalCategory(): void {
+    this.isModalCategoryOpen = !this.isModalCategoryOpen;
   }
 
   toggleGenderFilter(): void {

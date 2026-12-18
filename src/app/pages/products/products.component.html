@@ -383,6 +383,90 @@
         </button>
       </div>
 
+      <!-- FILTRE GENRE -->
+      <div class="all-filters-section" *ngIf="showGenderFilter">
+
+        <button
+          type="button"
+          class="all-filters-title"
+          (click)="toggleModalGender()">
+
+          Genre
+          <span class="filter-chevron" [class.open]="isModalGenderOpen"></span>
+        </button>
+
+        <div *ngIf="isModalGenderOpen">
+
+          <div class="gender-options">
+
+            <label
+              class="gender-option"
+              [class.selected]="selectedGender === 'female'">
+
+              <input
+                type="checkbox"
+                [checked]="selectedGender === 'female'"
+                (change)="selectGender('female')">
+
+              <span>Femme</span>
+            </label>
+
+            <label
+              class="gender-option"
+              [class.selected]="selectedGender === 'male'">
+
+              <input
+                type="checkbox"
+                [checked]="selectedGender === 'male'"
+                (change)="selectGender('male')">
+
+              <span>Homme</span>
+            </label>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- FILTRE CATÉGORIE -->
+      <div class="all-filters-section" *ngIf="showCategoryFilter">
+
+        <button
+          type="button"
+          class="all-filters-title"
+          (click)="toggleModalCategory()">
+
+          Catégorie
+          <span class="filter-chevron" [class.open]="isModalCategoryOpen"></span>
+        </button>
+
+        <div *ngIf="isModalCategoryOpen">
+
+          <div class="category-options">
+
+            <label
+              class="category-option"
+              *ngFor="let category of categories"
+              [class.selected]="selectedCategories.includes(category.slug)">
+
+              <input
+                type="checkbox"
+                [checked]="selectedCategories.includes(category.slug)"
+                (change)="selectCategory(category.slug)">
+
+              <span>{{ category.slug }}</span>
+
+            </label>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
       <!-- FILTRE TAILLE -->
       <div class="all-filters-section">
 
