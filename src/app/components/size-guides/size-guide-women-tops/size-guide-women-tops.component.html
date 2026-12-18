@@ -1,0 +1,130 @@
+
+<div class="size-guide-overlay" (click)="closeModal()">
+
+  <div class="size-guide-modal" (click)="$event.stopPropagation()">
+
+    <!-- EN-TÊTE -->
+    <div class="size-guide-header">
+
+      <h2>Guide des tailles</h2>
+
+      <button
+        type="button"
+        class="size-guide-close"
+        (click)="closeModal()"
+        aria-label="Fermer">
+        &times;
+      </button>
+
+    </div>
+
+    <!-- CONTENU -->
+    <div class="size-guide-content">
+
+      <h3 class="size-guide-subtitle">Femme - Hauts</h3>
+
+      <div class="size-guide-layout">
+
+        <!-- COLONNE GAUCHE : TABLEAU DES TAILLES -->
+        <div class="size-guide-left">
+
+          <!-- TABLEAU DES TAILLES -->
+          <div class="size-guide-table-container">
+
+            <table class="size-guide-table">
+
+              <thead>
+                <tr>
+                  <th>Taille (FR)</th>
+                  <th>Taille (US)</th>
+                  <th>Poitrine (cm)</th>
+                  <th>Taille (cm)</th>
+                  <th>Hanches (cm)</th>
+                  <th>Manche standard (cm)</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr><td>34</td><td>XS / 0</td><td>82</td><td>65</td><td>89,5</td><td>78</td></tr>
+                <tr><td>34</td><td>XS / 2</td><td>84</td><td>67</td><td>92</td><td>79</td></tr>
+                <tr><td>36</td><td>S / 4</td><td>87</td><td>70</td><td>95</td><td>79</td></tr>
+                <tr><td>38</td><td>S / 6</td><td>89</td><td>72</td><td>97</td><td>80</td></tr>
+                <tr><td>40</td><td>M / 8</td><td>92</td><td>75</td><td>100</td><td>80</td></tr>
+                <tr><td>42</td><td>M / 10</td><td>94</td><td>77,5</td><td>102</td><td>81</td></tr>
+                <tr><td>44</td><td>L / 12</td><td>98</td><td>81</td><td>106</td><td>82</td></tr>
+                <tr><td>46</td><td>L / 14</td><td>102</td><td>85</td><td>110</td><td>83</td></tr>
+                <tr><td>48</td><td>XL / 16</td><td>107</td><td>90</td><td>115</td><td>83</td></tr>
+                <tr><td>50</td><td>XL / 18</td><td>111</td><td>95</td><td>120</td><td>84</td></tr>
+              </tbody>
+
+            </table>
+
+          </div>
+
+        </div>
+
+        <!-- COLONNE DROITE : IMAGE ET EXPLICATIONS -->
+        <div class="size-guide-right">
+
+          <!-- IMAGE DES MESURES -->
+          <div class="size-guide-image-container">
+
+            <img
+              src="/assets/images/size-guide/size-guide-women-tops.png"
+              alt="Guide illustré pour prendre les mesures des hauts femme"
+              class="size-guide-image">
+
+          </div>
+
+          <!-- EXPLICATIONS -->
+          <div class="size-guide-explanations">
+
+            <h3>Comment prendre vos mesures ?</h3>
+
+            <div>
+              <strong>Tour de poitrine</strong>
+              <p>
+                Mesurez le tour de poitrine à l’aide d’un mètre ruban de couturière,
+                en position debout, de préférence sur le corps nu. Levez légèrement
+                les bras et enroulez le mètre sous les aisselles, en passant sur
+                la partie la plus large de la poitrine.
+              </p>
+            </div>
+
+            <div>
+              <strong>Tour de taille</strong>
+              <p>
+                Mesurez en position debout, à l’aide d’un mètre ruban enroulé
+                horizontalement autour de votre taille, légèrement au-dessus
+                du nombril.
+              </p>
+            </div>
+
+            <div>
+              <strong>Tour de hanches</strong>
+              <p>
+                Tenez-vous droit, les pieds joints. Mesurez autour de la partie
+                la plus large de vos hanches.
+              </p>
+            </div>
+
+            <div>
+              <strong>Longueur de manche</strong>
+              <p>
+                Mesurez la longueur de manche en position debout, le bras posé
+                sur la hanche. Placez le mètre au milieu de la nuque, à l’arrière,
+                puis mesurez en suivant l’épaule, le coude et jusqu’au poignet.
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

@@ -674,7 +674,7 @@ export class ProductsComponent implements OnInit {
     const categoryLabels: { [key: string]: string } = {
       't-shirts': 'T-shirts',
       'tops': 'Tops',
-      'pulls': 'Pulls',
+      'pulls': 'Pulls et sweats',
       'jeans': 'Jeans',
       'pantalons': 'Pantalons',
       'costumes': 'Costumes',

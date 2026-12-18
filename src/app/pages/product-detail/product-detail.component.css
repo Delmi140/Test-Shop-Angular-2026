@@ -79,7 +79,7 @@
 
 /* INFORMATIONS */
 .product-information {
-  padding-top: 15px;
+  padding-top: 0;
 }
 
 .product-brand {
@@ -98,6 +98,7 @@
   display: flex;
   align-items: center;
   gap: 15px;
+  margin-top: 40px;
   margin-bottom: 30px;
 }
 
@@ -154,6 +155,121 @@
 .add-to-cart-button:hover {
   background-color: #f0c040;
   color: #222;
+}
+
+/* TAILLES DU PRODUIT */
+.product-detail-sizes {
+  margin: 20px 0;
+}
+
+.product-detail-sizes h2 {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.product-detail-size-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.product-detail-size-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.size-group-label {
+  font-size: 13px;
+  color: #777;
+  margin-right: 3px;
+}
+
+.size-box {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 95px;
+  height: 50px;
+  padding: 0 10px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+  font-size: 14px;
+  color: #222;
+}
+
+/* COULEURS DU PRODUIT */
+.product-detail-colors {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 8px 0;
+}
+
+.product-detail-color-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.product-detail-color-item {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.product-detail-color-swatch {
+  width: 18px;
+  height: 18px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+/* EN-TÊTE DES TAILLES */
+.size-guide-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.size-guide-heading h2 {
+  margin: 0;
+  font-size: 16px;
+}
+
+/* LIEN GUIDE DES TAILLES */
+.size-guide-link {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 0;
+  border: none;
+  background: none;
+  color: #555;
+  font-size: 14px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.size-guide-link i {
+  font-size: 18px;
+  transform: rotate(-90deg);
+  align-self: center;
+}
+
+.size-guide-link:hover span {
+  text-decoration: underline;
+}
+
+.size-guide-link:hover {
+  color: #000;
 }
 
 /* MOBILE */

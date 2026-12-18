@@ -1,13 +1,26 @@
 
 <section class="product-detail-page" *ngIf="product; else productNotFound">
 
+  
   <!-- FIL D'ARIANE -->
   <div class="breadcrumb">
-    <a routerLink="/home">Accueil</a>
+
+    <a routerLink="/" class="breadcrumb-home" aria-label="Accueil" title="Accueil">
+      <i class="fa-solid fa-house"></i>
+    </a>
+
     <span>/</span>
-    <a routerLink="/products">Produits</a>
+
+    <a
+      [routerLink]="['/products']"
+      [queryParams]="breadcrumbQueryParams">
+      {{ breadcrumbCategory.label }} {{ breadcrumbGenderLabel }}
+    </a>
+
     <span>/</span>
+
     <span>{{ product.title }}</span>
+
   </div>
 
   <div class="product-detail">
@@ -57,59 +70,183 @@
     <!-- INFORMATIONS PRODUIT -->
     <div class="product-information">
 
-      <p class="product-brand">
-        {{ product.brand }}
-      </p>
-
       <h1>{{ product.title }}</h1>
 
+      <!-- TAILLES -->
+      <div
+        class="product-detail-sizes"
+        *ngIf="product.sizes?.length || product.jacketSizes?.length || product.trouserSizes?.length">
+
+        <div class="size-guide-heading">
+
+          <h2>Tailles disponibles</h2>
+
+          <button
+            *ngIf="showWomenTopSizeGuide"
+            type="button"
+            class="size-guide-link"
+            (click)="openSizeGuide()">
+
+            <i class="fa-solid fa-ruler-vertical"></i>
+            <span>Guide des tailles</span>
+          </button>
+
+        </div>
+
+        <div class="product-detail-size-list">
+
+          <ng-container
+            *ngIf="product.jacketSizes?.length || product.trouserSizes?.length; else standardSizes">
+
+            <div
+              class="product-detail-size-group"
+              *ngIf="product.jacketSizes?.length">
+
+              <span class="size-group-label">Veste</span>
+
+              <span
+                class="size-box"
+                *ngFor="let size of product.jacketSizes">
+                {{ size }}
+              </span>
+
+            </div>
+
+            <div
+              class="product-detail-size-group"
+              *ngIf="product.trouserSizes?.length">
+
+              <span class="size-group-label">Pantalon</span>
+
+              <span
+                class="size-box"
+                *ngFor="let size of product.trouserSizes">
+                {{ size }}
+              </span>
+
+            </div>
+
+          </ng-container>
+
+          <ng-template #standardSizes>
+
+            <span
+              class="size-box"
+              *ngFor="let size of product.sizes">
+              {{ size }}
+            </span>
+
+          </ng-template>
+
+        </div>
+
+      </div>
+
+      <!-- PRIX -->
       <div class="product-prices">
 
         <strong class="current-price">
           {{ product.price }} €
         </strong>
 
-        <del *ngIf="product.prevPrice > product.price">
-          {{ product.prevPrice }} €
-        </del>
+        
 
-    </div>
-
-        <button
-            type="button"
-            class="add-to-cart-button"
-            (click)="addToCart()">
-            Ajouter au panier
-        </button>
-
-      <div class="product-description">
-        <h2>Description</h2>
-        <p>{{ product.briefDescription }}</p>
       </div>
 
+      <!-- AJOUT AU PANIER -->
+      <button
+        type="button"
+        class="add-to-cart-button"
+        (click)="addToCart()">
+        Ajouter au panier
+      </button>
+
+      <!-- DESCRIPTION -->
+      <div class="product-description">
+
+        <h2>Description</h2>
+
+        <p>{{ product.briefDescription }}</p>
+
+      </div>
+
+      <!-- INFORMATIONS DU PRODUIT -->
       <div class="product-characteristics">
 
         <h2>Informations du produit</h2>
 
         <p>
           <strong>Genre :</strong>
-          {{ product.gender }}
+          {{ product.gender.toLowerCase() === 'male' ? 'Homme' :
+            product.gender.toLowerCase() === 'female' ? 'Femme' :
+            product.gender.toLowerCase() === 'unisex' ? 'Unisexe' :
+            product.gender }}
         </p>
 
         <p>
           <strong>Catégorie :</strong>
-          {{ product.type }}
+          {{ product.type.toLowerCase() === 'trouser' ? 'Pantalon' :
+            product.type.toLowerCase() === 'shirt' ? 'T-shirt' :
+            product.type.toLowerCase() === 'jeans' ? 'Jean' :
+            product.type.toLowerCase() === 'suit' ? 'Costume' :
+            product.type.toLowerCase() === 'dress' ? 'Robe' :
+            product.type.toLowerCase() === 'jacket' ? 'Veste' :
+            product.type.toLowerCase() === 'hoodie' ? 'Pull' :
+            product.type.toLowerCase() === 'shoe' ? 'Chaussures' :
+            product.type.toLowerCase() === 'short' ? 'Short' :
+            product.type.toLowerCase() === 'bag' ? 'Sac' :
+            product.type.toLowerCase() === 'hat' ? 'Chapeau' :
+            product.type.toLowerCase() === 'belt' ? 'Ceinture' :
+            product.type.toLowerCase() === 'socks' ? 'Chaussettes' :
+            product.type.toLowerCase() === 'top' ? 'Haut' :
+            product.type }}
         </p>
 
-        <p>
-          <strong>Marque :</strong>
-          {{ product.brand }}
-        </p>
+        <!-- COULEURS -->
+        <div
+          class="product-detail-colors"
+          *ngIf="product.colors?.length || product.color">
 
-        <p>
-          <strong>Quantité disponible :</strong>
-          {{ product.quantity }}
-        </p>
+          <strong>Couleur :</strong>
+
+          <div class="product-detail-color-list">
+
+            <ng-container
+              *ngIf="product.colors?.length; else singleColor">
+
+              <div
+                class="product-detail-color-item"
+                *ngFor="let color of product.colors">
+
+                <span
+                  class="product-detail-color-swatch"
+                  [style.backgroundColor]="color.hex || '#ffffff'">
+                </span>
+
+                <span>{{ color.name }}</span>
+
+              </div>
+
+            </ng-container>
+
+            <ng-template #singleColor>
+
+              <div class="product-detail-color-item">
+
+                <span
+                  class="product-detail-color-swatch"
+                  [style.backgroundColor]="product.colorHex || '#ffffff'">
+                </span>
+
+                <span>{{ product.color }}</span>
+
+              </div>
+
+            </ng-template>
+
+          </div>
+
+        </div>
 
       </div>
 
@@ -117,16 +254,25 @@
 
   </div>
 
+  <!-- MODAL GUIDE DES TAILLES HAUTS FEMME -->
+  <app-size-guide-women-tops
+    *ngIf="isSizeGuideModalOpen"
+    (close)="closeSizeGuide()">
+  </app-size-guide-women-tops>
+
 </section>
 
 <!-- PRODUIT INTROUVABLE -->
 <ng-template #productNotFound>
 
   <section class="product-not-found">
+
     <h1>Produit introuvable</h1>
+
     <p>Ce produit n'existe pas ou n'est plus disponible.</p>
+
     <a routerLink="/products">Retour aux produits</a>
+
   </section>
 
 </ng-template>
-

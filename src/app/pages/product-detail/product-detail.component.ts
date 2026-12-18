@@ -8,10 +8,12 @@ import { Product } from '../../models/product.model';
 import { ProductService } from '../../services/product.service';
 import { CartService } from '../../services/cart.service';
 
+import { SizeGuideWomenTopsComponent } from '../../components/size-guides/size-guide-women-tops/size-guide-women-tops.component';
+
 @Component({
   selector: 'app-product-detail',
   standalone: true,
-  imports: [CommonModule, RouterLink],
+  imports: [CommonModule, RouterLink, SizeGuideWomenTopsComponent],
   templateUrl: './product-detail.component.html',
   styleUrl: './product-detail.component.css'
 })
@@ -20,6 +22,8 @@ export class ProductDetailComponent implements OnInit {
   product: Product | null = null;
 
   selectedImage = '';
+
+  isSizeGuideModalOpen = false;
 
   constructor(
     private productService: ProductService,
@@ -74,6 +78,76 @@ export class ProductDetailComponent implements OnInit {
 
   selectImage(image: string): void {
     this.selectedImage = image;
+  }
+
+  get showWomenTopSizeGuide(): boolean {
+    if (!this.product) {
+      return false;
+    }
+
+    const gender = this.product.gender.trim().toLowerCase();
+    const type = this.product.type.trim().toLowerCase();
+
+    return gender === 'female' &&
+      ['shirt', 'jacket', 'top', 'dress', 'hoodie'].includes(type);
+  }
+
+
+  get breadcrumbCategory(): { slug: string; label: string } {
+    if (!this.product) {
+      return { slug: '', label: 'Produits' };
+    }
+
+    const type = this.product.type.trim().toLowerCase();
+
+    const categories: Record<string, { slug: string; label: string }> = {
+      shirt: { slug: 't-shirts', label: 'T-shirts' },
+      top: { slug: 'tops', label: 'Tops' },
+      hoodie: { slug: 'pulls', label: 'Pulls et sweats' },
+      jeans: { slug: 'jeans', label: 'Jeans' },
+      trouser: { slug: 'pantalons', label: 'Pantalons' },
+      suit: { slug: 'costumes', label: 'Costumes' },
+      dress: { slug: 'robes', label: 'Robes' },
+      jacket: { slug: 'vestes', label: 'Vestes' },
+      shoe: { slug: 'chaussures', label: 'Chaussures' },
+      short: { slug: 'shorts', label: 'Shorts' },
+      bag: { slug: 'sacs', label: 'Sacs' },
+      hat: { slug: 'accessoires', label: 'Accessoires' },
+      belt: { slug: 'accessoires', label: 'Accessoires' },
+      socks: { slug: 'accessoires', label: 'Accessoires' }
+    };
+
+    return categories[type] ?? { slug: '', label: 'Produits' };
+  }
+
+  get breadcrumbGenderLabel(): string {
+    if (!this.product) {
+      return '';
+    }
+
+    return this.product.gender.trim().toLowerCase() === 'female'
+      ? 'femme'
+      : 'homme';
+  }
+
+  get breadcrumbQueryParams(): { gender: string; category: string } {
+    return {
+      gender: this.breadcrumbGenderLabel === 'femme'
+        ? 'female,unisex'
+        : 'male,unisex',
+      category: this.breadcrumbCategory.slug
+    };
+  }
+
+
+  openSizeGuide(): void {
+    if (this.showWomenTopSizeGuide) {
+      this.isSizeGuideModalOpen = true;
+    }
+  }
+
+  closeSizeGuide(): void {
+    this.isSizeGuideModalOpen = false;
   }
 
 }
