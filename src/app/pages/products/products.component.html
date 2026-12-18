@@ -679,10 +679,6 @@
   </div>
 
 
-  
-  
-  
-  
   <div class="products-grid">
 
     <a
@@ -690,14 +686,66 @@
       *ngFor="let product of filteredProducts"
       [routerLink]="['/product', createSlug(product.title), product.id]">
 
-      <img
-        [src]="product.mainImage"
-        [alt]="product.title"
-        class="product-image">
+      <div class="product-image-container">
+        <img
+          [src]="product.mainImage"
+          [alt]="product.title"
+          class="product-image">
+
+        <div
+          class="product-sizes-overlay"
+          *ngIf="product.sizes?.length || product.jacketSizes?.length || product.trouserSizes?.length">
+
+          <div class="product-sizes-list">
+
+            <ng-container *ngIf="product.jacketSizes?.length || product.trouserSizes?.length; else standardSizes">
+
+              <span *ngFor="let size of product.jacketSizes">
+                Veste {{ size }}
+              </span>
+
+              <span *ngFor="let size of product.trouserSizes">
+                Pantalon {{ size }}
+              </span>
+
+            </ng-container>
+
+            <ng-template #standardSizes>
+              <span *ngFor="let size of product.sizes">
+                {{ size }}
+              </span>
+            </ng-template>
+
+          </div>
+        </div>
+        
+      </div>
 
       <div class="product-info">
 
         <h2>{{ product.title }}</h2>
+
+        <div class="product-color" *ngIf="product.colors?.length || product.color">
+          <ng-container *ngIf="product.colors?.length; else singleColor">
+            <div class="product-color-item" *ngFor="let color of product.colors">
+              <span
+                class="product-color-swatch"
+                [style.backgroundColor]="color.hex || '#ffffff'">
+              </span>
+              <span class="product-color-name">{{ color.name }}</span>
+            </div>
+          </ng-container>
+
+          <ng-template #singleColor>
+            <div class="product-color-item">
+              <span
+                class="product-color-swatch"
+                [style.backgroundColor]="product.colorHex || '#ffffff'">
+              </span>
+              <span class="product-color-name">{{ product.color }}</span>
+            </div>
+          </ng-template>
+        </div>
 
         <div class="product-prices">
           <strong>{{ product.price }} €</strong>
