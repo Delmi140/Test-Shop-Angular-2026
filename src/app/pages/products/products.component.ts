@@ -34,6 +34,12 @@ export class ProductsComponent implements OnInit {
   selectedGender = '';
   appliedGender = '';
 
+  // Filtre Catégorie
+  isCategoryFilterOpen = false;
+  selectedCategories: string[] = [];
+  appliedCategories: string[] = [];
+  showCategoryFilter = false;
+
   // Tailles sélectionnées
   selectedSizes: string[] = [];
 
@@ -91,6 +97,8 @@ export class ProductsComponent implements OnInit {
 
   showGenderFilter = false;
 
+  
+
   // Correspondance entre les catégories et les valeurs du JSON
   categories = [
     { slug: 't-shirts', types: ['shirt'] },
@@ -127,6 +135,12 @@ export class ProductsComponent implements OnInit {
           const excludeParam = params.get('exclude');
 
           this.showGenderFilter =
+            !genderParam &&
+            !categoryParam &&
+            !typesParam &&
+            !excludeParam;
+
+          this.showCategoryFilter =
             !genderParam &&
             !categoryParam &&
             !typesParam &&
@@ -198,6 +212,8 @@ export class ProductsComponent implements OnInit {
     this.isColorFilterOpen = false;
     this.isPriceFilterOpen = false;
     this.isRelevanceMenuOpen = false;
+    this.isGenderFilterOpen = false;
+    this.isCategoryFilterOpen = false;
   }
 
   toggleColorFilter(): void {
@@ -205,6 +221,8 @@ export class ProductsComponent implements OnInit {
     this.isSizeFilterOpen = false;
     this.isPriceFilterOpen = false;
     this.isRelevanceMenuOpen = false;
+    this.isGenderFilterOpen = false;
+    this.isCategoryFilterOpen = false;
   }
 
   togglePriceFilter(): void {
@@ -212,10 +230,13 @@ export class ProductsComponent implements OnInit {
     this.isSizeFilterOpen = false;
     this.isColorFilterOpen = false;
     this.isRelevanceMenuOpen = false;
+    this.isGenderFilterOpen = false;
+    this.isCategoryFilterOpen = false;
   }
 
   closeFilters(): void {
     this.isGenderFilterOpen = false;
+    this.isCategoryFilterOpen = false;
     this.isSizeFilterOpen = false;
     this.isColorFilterOpen = false;
     this.isPriceFilterOpen = false;
@@ -270,6 +291,7 @@ export class ProductsComponent implements OnInit {
 
     // Sauvegarder les filtres validés
     this.appliedGender = this.selectedGender;
+    this.appliedCategories = [...this.selectedCategories];
     this.appliedSizes = [...this.selectedSizes];
     this.appliedColors = [...this.selectedColors];
     this.appliedJacketSizes = [...this.selectedJacketSizes];
@@ -286,6 +308,18 @@ export class ProductsComponent implements OnInit {
         this.appliedGender === '' ||
         productGender === 'unisex' ||
         productGender === this.appliedGender;
+
+      const productType = product.type?.trim().toLowerCase() ?? '';
+
+      const categoryMatch =
+        this.appliedCategories.length === 0 ||
+        this.appliedCategories.some(categorySlug => {
+          const category = this.categories.find(
+            item => item.slug === categorySlug
+          );
+
+          return category?.types.includes(productType) ?? false;
+        });
 
       // Filtre des tailles classiques
       const sizeMatch =
@@ -330,6 +364,7 @@ export class ProductsComponent implements OnInit {
 
       return (
         genderMatch &&
+        categoryMatch &&
         sizeMatch &&
         jacketSizeMatch &&
         trouserSizeMatch &&
@@ -346,6 +381,7 @@ export class ProductsComponent implements OnInit {
 
   cancelFilters(): void {
     this.selectedGender = this.appliedGender;
+    this.selectedCategories = [...this.appliedCategories];
     this.selectedSizes = [...this.appliedSizes];
     this.selectedColors = [...this.appliedColors];
 
@@ -481,6 +517,8 @@ export class ProductsComponent implements OnInit {
     this.isSizeFilterOpen = false;
     this.isColorFilterOpen = false;
     this.isPriceFilterOpen = false;
+    this.isGenderFilterOpen = false;
+    this.isCategoryFilterOpen = false;
   }
 
   selectSort(sort: string): void {
@@ -538,6 +576,9 @@ export class ProductsComponent implements OnInit {
     this.isColorFilterOpen = false;
     this.isPriceFilterOpen = false;
     this.isRelevanceMenuOpen = false;
+    this.isGenderFilterOpen = false;
+    this.isCategoryFilterOpen = false;
+    
   }
 
   toggleModalSize(): void {
@@ -559,6 +600,7 @@ export class ProductsComponent implements OnInit {
     this.isColorFilterOpen = false;
     this.isPriceFilterOpen = false;
     this.isRelevanceMenuOpen = false;
+    this.isCategoryFilterOpen = false;
   }
 
   selectGender(gender: string): void {
@@ -566,6 +608,31 @@ export class ProductsComponent implements OnInit {
       this.selectedGender = '';
     } else {
       this.selectedGender = gender;
+    }
+  }
+
+  // Ouvrir / fermer le filtre Catégorie
+  toggleCategoryFilter(): void {
+    this.isCategoryFilterOpen = !this.isCategoryFilterOpen;
+
+    this.isGenderFilterOpen = false;
+    this.isSizeFilterOpen = false;
+    this.isColorFilterOpen = false;
+    this.isPriceFilterOpen = false;
+    this.isRelevanceMenuOpen = false;
+  }
+
+  // Sélectionner / désélectionner une catégorie
+  selectCategory(category: string): void {
+    if (this.selectedCategories.includes(category)) {
+      this.selectedCategories = this.selectedCategories.filter(
+        item => item !== category
+      );
+    } else {
+      this.selectedCategories = [
+        ...this.selectedCategories,
+        category
+      ];
     }
   }
     

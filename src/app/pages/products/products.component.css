@@ -275,13 +275,14 @@
 
 .size-filter-container .filter-dropdown {
   position: absolute;
-  top: -10px;
-  left: 180px;
+  top: calc(100% + 10px);
+  left: 0;
   z-index: 100;
   width: 320px;
   max-height: 450px;
   overflow-y: auto;
   background-color: white;
+  border: 1px solid #e5e5e5;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
@@ -291,13 +292,18 @@
 
 .color-filter-container .filter-dropdown {
   position: absolute;
-  top: -10px;
-  left: 340px;
+  top: calc(100% + 10px);
+  left: 0;
   z-index: 100;
   width: 320px;
+  max-width: none;
   max-height: 450px;
   overflow-y: auto;
+  margin: 0;
+  padding: 25px;
+  box-sizing: border-box;
   background-color: white;
+  border: 1px solid #e5e5e5;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
@@ -307,13 +313,14 @@
 
 .price-filter-container .filter-dropdown {
   position: absolute;
-  top: -10px;
-  left: 515px;
+  top: calc(100% + 10px);
+  left: 0;
   z-index: 100;
   width: 320px;
   max-height: 450px;
   overflow-y: auto;
   background-color: white;
+  border: 1px solid #e5e5e5;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
@@ -662,6 +669,62 @@ button i {
 }
 
 .gender-option input {
+  accent-color: #222;
+}
+
+/* Filtre Catégorie */
+.category-filter-container {
+  position: relative;
+}
+
+.category-filter-container .category-dropdown {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  min-width: 220px;
+  max-height: 450px;
+  overflow-y: auto;
+  background: white;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+}
+
+.category-dropdown h3 {
+  margin: 0;
+  padding: 15px;
+  font-size: 15px;
+}
+
+.category-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0 15px 15px;
+}
+
+.category-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.category-option:hover {
+  border-color: #222;
+}
+
+.category-option.selected {
+  border-color: #222;
+  background: #f5f5f5;
+}
+
+.category-option input {
   accent-color: #222;
 }
 
