@@ -82,7 +82,7 @@
           <h2>Tailles disponibles</h2>
 
           <button
-             *ngIf="showWomenTopSizeGuide || showMenTopSizeGuide || showUnisexTopSizeGuide || showWomenBottomsSizeGuide"
+             *ngIf="showWomenTopSizeGuide || showMenTopSizeGuide || showUnisexTopSizeGuide || showWomenBottomsSizeGuide || showMenBottomsSizeGuide"
             type="button"
             class="size-guide-link"
             (click)="openSizeGuide()">
@@ -277,6 +277,12 @@
     *ngIf="isSizeGuideModalOpen && showWomenBottomsSizeGuide"
     (close)="closeSizeGuide()">
   </app-size-guide-women-bottoms>
+
+  <!-- MODAL GUIDE DES TAILLES BAS HOMME -->
+  <app-size-guide-men-bottoms
+    *ngIf="isSizeGuideModalOpen && showMenBottomsSizeGuide"
+    (close)="closeSizeGuide()">
+  </app-size-guide-men-bottoms>
 
 </section>
 

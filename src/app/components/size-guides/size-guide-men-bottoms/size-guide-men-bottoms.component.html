@@ -1,0 +1,94 @@
+<div class="size-guide-overlay" (click)="closeModal()">
+  <div class="size-guide-modal" (click)="$event.stopPropagation()">
+
+    <div class="size-guide-header">
+      <h2>Guide des tailles – Homme – Bas</h2>
+
+      <button type="button" class="size-guide-close" (click)="closeModal()">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div class="size-guide-content">
+
+      <div class="size-guide-table-container">
+        <h3>Correspondance des tailles</h3>
+
+        <table class="size-guide-table">
+          <thead>
+            <tr>
+              <th>Taille FR</th>
+              <th>Taille à choisir</th>
+              <th>Tour de taille (cm)</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr><td>42</td><td>XS</td><td>71</td></tr>
+            <tr><td>43</td><td>XS</td><td>74</td></tr>
+            <tr><td>44</td><td>S</td><td>76</td></tr>
+            <tr><td>45</td><td>S</td><td>79</td></tr>
+            <tr><td>46</td><td>M</td><td>81</td></tr>
+            <tr><td>47</td><td>M</td><td>84</td></tr>
+            <tr><td>48</td><td>M</td><td>86</td></tr>
+            <tr><td>49</td><td>L</td><td>89</td></tr>
+            <tr><td>50</td><td>L</td><td>91</td></tr>
+            <tr><td>52</td><td>XL</td><td>97</td></tr>
+            <tr><td>54</td><td>XL</td><td>102</td></tr>
+            <tr><td>56</td><td>XL</td><td>107</td></tr>
+            <tr><td>58</td><td>XL</td><td>112</td></tr>
+          </tbody>
+        </table>
+
+        <h3 class="size-guide-length-title">Longueur d’entrejambe</h3>
+
+        <table class="size-guide-table size-guide-length-table">
+          <thead>
+            <tr>
+              <th>Longueur</th>
+              <th>Mesure</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr><td>COURT</td><td>76 cm</td></tr>
+            <tr><td>STANDARD</td><td>80 cm</td></tr>
+            <tr><td>LONG</td><td>85 cm</td></tr>
+            <tr><td>GRAND</td><td>90 cm</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="size-guide-right">
+        <img
+          src="https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/61rXMJ8HPu7zNtRL-Y4EFs7awCs20AJZsb9_15K-qw0/fill/750/750/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9icmFuZC1waWN0dXJlcy9iZGJmMzBiZi1mZDlkLTRkNjctOTEyNi0wYTZhMGYzZjdmMmYxMzJjMDU3N2ZjM2Y2OTYyM2Q4NGNmMmVhMzVkMjMxYi00MTEwMjAuanBn"
+          alt="Guide des mesures pour les pantalons homme"
+          class="size-guide-image"
+        >
+
+        <div class="size-guide-explanations">
+          <h3>Comment prendre vos mesures ?</h3>
+
+          <p>
+            <strong>Tour de taille :</strong>
+            tenez-vous debout et placez le mètre ruban autour de votre taille,
+            légèrement au-dessus du nombril, en le maintenant bien horizontal.
+          </p>
+
+          <p>
+            <strong>Longueur d’entrejambe :</strong>
+            mesurez le long de l’intérieur de la jambe, depuis le haut de
+            l’entrejambe jusqu’au sol.
+          </p>
+
+          <p>
+            Choisissez la longueur <strong>COURT</strong>,
+            <strong>STANDARD</strong>, <strong>LONG</strong> ou
+            <strong>GRAND</strong> selon votre stature.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
