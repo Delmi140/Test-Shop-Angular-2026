@@ -9,11 +9,12 @@ import { ProductService } from '../../services/product.service';
 import { CartService } from '../../services/cart.service';
 
 import { SizeGuideWomenTopsComponent } from '../../components/size-guides/size-guide-women-tops/size-guide-women-tops.component';
+import { SizeGuideMenTopsComponent } from '../../components/size-guides/size-guide-men-tops/size-guide-men-tops.component';
 
 @Component({
   selector: 'app-product-detail',
   standalone: true,
-  imports: [CommonModule, RouterLink, SizeGuideWomenTopsComponent],
+  imports: [CommonModule, RouterLink, SizeGuideWomenTopsComponent, SizeGuideMenTopsComponent],
   templateUrl: './product-detail.component.html',
   styleUrl: './product-detail.component.css'
 })
@@ -92,6 +93,18 @@ export class ProductDetailComponent implements OnInit {
       ['shirt', 'jacket', 'top', 'dress', 'hoodie'].includes(type);
   }
 
+  get showMenTopSizeGuide(): boolean {
+    if (!this.product) {
+      return false;
+    }
+
+    const gender = this.product.gender.trim().toLowerCase();
+    const type = this.product.type.trim().toLowerCase();
+
+    return gender === 'male' &&
+      ['shirt', 'top', 'hoodie', 'jacket'].includes(type);
+  }
+
 
   get breadcrumbCategory(): { slug: string; label: string } {
     if (!this.product) {
@@ -141,7 +154,7 @@ export class ProductDetailComponent implements OnInit {
 
 
   openSizeGuide(): void {
-    if (this.showWomenTopSizeGuide) {
+    if (this.showWomenTopSizeGuide || this.showMenTopSizeGuide) {
       this.isSizeGuideModalOpen = true;
     }
   }
