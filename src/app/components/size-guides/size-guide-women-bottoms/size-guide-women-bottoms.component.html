@@ -1,0 +1,101 @@
+<div class="size-guide-overlay" (click)="closeModal()">
+  <div class="size-guide-modal" (click)="$event.stopPropagation()">
+
+    <div class="size-guide-header">
+      <h2>Guide des tailles – Femme – Bas</h2>
+
+      <button type="button" class="size-guide-close" (click)="closeModal()">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div class="size-guide-content">
+
+      <div class="size-guide-table-container">
+        <h3>Correspondance des tailles</h3>
+
+        <table class="size-guide-table">
+          <thead>
+            <tr>
+              <th>Taille FR</th>
+              <th>Taille à choisir </th>
+              <th>Tour de taille (cm)</th>
+              <th>Tour de hanches (cm)</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr><td>30</td><td>XS </td><td>61</td><td>84,5</td></tr>
+            <tr><td>32</td><td>XS </td><td>63</td><td>87</td></tr>
+            <tr><td>34</td><td>XS </td><td>64,5</td><td>89,5</td></tr>
+            <tr><td>36</td><td>XS </td><td>67</td><td>92</td></tr>
+            <tr><td>36</td><td>S </td><td>70</td><td>94,5</td></tr>
+            <tr><td>38</td><td>S </td><td>72</td><td>97</td></tr>
+            <tr><td>40</td><td>M </td><td>75</td><td>99,5</td></tr>
+            <tr><td>42</td><td>M </td><td>77,5</td><td>102</td></tr>
+            <tr><td>44</td><td>L </td><td>81</td><td>106</td></tr>
+            <tr><td>46</td><td>L </td><td>85</td><td>110</td></tr>
+            <tr><td>48</td><td>XL </td><td>90</td><td>115</td></tr>
+            <tr><td>50</td><td>XL </td><td>95</td><td>120</td></tr>
+            <tr><td>52</td><td>XL </td><td>100</td><td>125</td></tr>
+            <tr><td>54</td><td>XL </td><td>105,5</td><td>130</td></tr>
+         </tbody>
+        </table>
+
+        <h3 class="size-guide-length-title">Longueur d’entrejambe</h3>
+
+        <table class="size-guide-table size-guide-length-table">
+          <thead>
+            <tr>
+              <th>Longueur</th>
+              <th>Mesure</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>COURT</td><td>76 cm</td></tr>
+            <tr><td>STANDARD</td><td>80 cm</td></tr>
+            <tr><td>LONG</td><td>85 cm</td></tr>
+            <tr><td>GRAND</td><td>90 cm</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="size-guide-right">
+        <img
+          src="https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/51qcocKaeUA4kvyCNolvQyQgIsjl2OU0nz1SXJ15UOA/fill/750/750/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9icmFuZC1waWN0dXJlcy9iYzRkYWM2ZS1mMjVlLTRjN2UtYWY2Yy0zYzQyZTM4ZWVhZDM0OTdjMmE0MDc4MjkyNGI0NTBkYjM0OTVmYjA0NmQyOS03Nzg3OTEuanBn"
+          alt="Guide des mesures pour les pantalons femme"
+          class="size-guide-image"
+        >
+
+        <div class="size-guide-explanations">
+          <h3>Comment prendre vos mesures ?</h3>
+
+          <p>
+            <strong>Tour de taille :</strong>
+            tenez-vous debout et placez le mètre ruban autour de votre taille,
+            légèrement au-dessus du nombril, en le maintenant bien horizontal.
+          </p>
+
+          <p>
+            <strong>Tour de hanches :</strong>
+            gardez les pieds joints et mesurez autour de la partie la plus large
+            de vos hanches.
+          </p>
+
+          <p>
+            <strong>Longueur d’entrejambe :</strong>
+            mesurez le long de l’intérieur de la jambe, depuis le haut de
+            l’entrejambe jusqu’au sol.
+          </p>
+
+          <p>
+            Choisissez la longueur <strong>COURT</strong>,
+            <strong>STANDARD</strong>, <strong>LONG</strong> ou
+            <strong>GRAND</strong> selon votre stature.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
