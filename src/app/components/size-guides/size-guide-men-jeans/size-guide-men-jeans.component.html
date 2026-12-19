@@ -1,0 +1,134 @@
+<div class="size-guide-overlay" (click)="closeModal()">
+  <div class="size-guide-modal" (click)="$event.stopPropagation()">
+
+    <div class="size-guide-header">
+      <div>
+        <h2>Guide des tailles</h2>
+        <p>Homme – Jeans</p>
+      </div>
+
+      <button type="button" class="size-guide-close" (click)="closeModal()">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div class="size-guide-content">
+
+      <div class="size-guide-layout">
+
+        <div class="size-guide-left">
+
+          <h3>Correspondance des tailles</h3>
+
+          <div class="size-guide-table-container">
+            <table class="size-guide-table">
+              <thead>
+                <tr>
+                  <th>Taille du site</th>
+                  <th>Taille FR </th>
+                  <th>Tour de taille (cm)</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <td>28x30</td>
+                  <td>42</td>
+                  <td>71</td>
+                </tr>
+                <tr>
+                  <td>30x30, 30x32</td>
+                  <td>44</td>
+                  <td>76</td>
+                </tr>
+                <tr>
+                  <td>32x30, 32x32, 32x34</td>
+                  <td>46</td>
+                  <td>81</td>
+                </tr>
+                <tr>
+                  <td>34x30, 34x32, 34x34</td>
+                  <td>48</td>
+                  <td>86</td>
+                </tr>
+                <tr>
+                  <td>36x30, 36x32, 36x34</td>
+                  <td>50</td>
+                  <td>91</td>
+                </tr>
+                <tr>
+                  <td>38x30, 38x32</td>
+                  <td>52</td>
+                  <td>97</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="size-guide-length-title">Longueur d'entrejambe</h3>
+
+          <div class="size-guide-table-container">
+            <table class="size-guide-table size-guide-length-table">
+              <thead>
+                <tr>
+                  <th>Longueur sur le site</th>
+                  <th>Longueur réelle</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <td>30</td>
+                  <td>76 cm</td>
+                </tr>
+                <tr>
+                  <td>32</td>
+                  <td>80 cm</td>
+                </tr>
+                <tr>
+                  <td>34</td>
+                  <td>85 cm</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+        </div>
+
+        <div class="size-guide-right">
+
+          <div class="size-guide-image-container">
+            <img
+              src="https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/61rXMJ8HPu7zNtRL-Y4EFs7awCs20AJZsb9_15K-qw0/fill/750/750/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9icmFuZC1waWN0dXJlcy9iZGJmMzBiZi1mZDlkLTRkNjctOTEyNi0wYTZhMGYzZjdmMmYxMzJjMDU3N2ZjM2Y2OTYyM2Q4NGNmMmVhMzVkMjMxYi00MTEwMjAuanBn"
+              alt="Guide de mesure des jeans homme">
+          </div>
+
+          <div class="size-guide-explanations">
+
+            <div class="size-guide-explanation">
+              <h4>Tour de taille</h4>
+              <p>
+                Mesurez en position debout, à l'aide d'un mètre ruban de couturière.
+                Enroulez-le horizontalement autour de votre taille, légèrement
+                au-dessus du nombril.
+              </p>
+            </div>
+
+            <div class="size-guide-explanation">
+              <h4>Longueur d'entrejambe</h4>
+              <p>
+                Mesurez la longueur de l'entrejambe sur la partie intérieure
+                de la jambe, du haut de l'entrejambe jusqu'au sol.
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</div>

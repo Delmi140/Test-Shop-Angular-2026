@@ -15,11 +15,12 @@ import { SizeGuideWomenBottomsComponent } from '../../components/size-guides/siz
 import { SizeGuideMenBottomsComponent } from '../../components/size-guides/size-guide-men-bottoms/size-guide-men-bottoms.component';
 import { SizeGuideUnisexBottomsComponent } from '../../components/size-guides/size-guide-unisex-bottoms/size-guide-unisex-bottoms.component';
 import { SizeGuideWomenJeansComponent } from '../../components/size-guides/size-guide-women-jeans/size-guide-women-jeans.component';
+import { SizeGuideMenJeansComponent } from '../../components/size-guides/size-guide-men-jeans/size-guide-men-jeans.component';
 
 @Component({
   selector: 'app-product-detail',
   standalone: true,
-  imports: [CommonModule, RouterLink, SizeGuideWomenTopsComponent, SizeGuideMenTopsComponent,SizeGuideUnisexTopsComponent,SizeGuideWomenBottomsComponent, SizeGuideMenBottomsComponent, SizeGuideUnisexBottomsComponent, SizeGuideWomenJeansComponent],
+  imports: [CommonModule, RouterLink, SizeGuideWomenTopsComponent, SizeGuideMenTopsComponent,SizeGuideUnisexTopsComponent,SizeGuideWomenBottomsComponent, SizeGuideMenBottomsComponent, SizeGuideUnisexBottomsComponent, SizeGuideWomenJeansComponent, SizeGuideMenJeansComponent],
   templateUrl: './product-detail.component.html',
   styleUrl: './product-detail.component.css'
 })
@@ -169,6 +170,17 @@ export class ProductDetailComponent implements OnInit {
     return gender === 'female' && type === 'jeans';
   }
 
+  get showMenJeansSizeGuide(): boolean {
+    if (!this.product) {
+      return false;
+    }
+
+    const gender = this.product.gender.trim().toLowerCase();
+    const type = this.product.type.trim().toLowerCase();
+
+    return gender === 'male' && type === 'jeans';
+  }
+
 
   get breadcrumbCategory(): { slug: string; label: string } {
     if (!this.product) {
@@ -225,12 +237,14 @@ export class ProductDetailComponent implements OnInit {
       this.showWomenBottomsSizeGuide ||
       this.showMenBottomsSizeGuide ||
       this.showUnisexBottomsSizeGuide ||
-      this.showWomenJeansSizeGuide
+      this.showWomenJeansSizeGuide ||
+      this.showMenJeansSizeGuide
     ) {
       this.isSizeGuideModalOpen = true;
     }
   }
 
+  
   closeSizeGuide(): void {
     this.isSizeGuideModalOpen = false;
   }
