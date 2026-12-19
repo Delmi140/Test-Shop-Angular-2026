@@ -13,11 +13,12 @@ import { SizeGuideMenTopsComponent } from '../../components/size-guides/size-gui
 import { SizeGuideUnisexTopsComponent } from '../../components/size-guides/size-guide-unisex-tops/size-guide-unisex-tops.component';
 import { SizeGuideWomenBottomsComponent } from '../../components/size-guides/size-guide-women-bottoms/size-guide-women-bottoms.component';
 import { SizeGuideMenBottomsComponent } from '../../components/size-guides/size-guide-men-bottoms/size-guide-men-bottoms.component';
+import { SizeGuideUnisexBottomsComponent } from '../../components/size-guides/size-guide-unisex-bottoms/size-guide-unisex-bottoms.component';
 
 @Component({
   selector: 'app-product-detail',
   standalone: true,
-  imports: [CommonModule, RouterLink, SizeGuideWomenTopsComponent, SizeGuideMenTopsComponent,SizeGuideUnisexTopsComponent,SizeGuideWomenBottomsComponent, SizeGuideMenBottomsComponent],
+  imports: [CommonModule, RouterLink, SizeGuideWomenTopsComponent, SizeGuideMenTopsComponent,SizeGuideUnisexTopsComponent,SizeGuideWomenBottomsComponent, SizeGuideMenBottomsComponent, SizeGuideUnisexBottomsComponent],
   templateUrl: './product-detail.component.html',
   styleUrl: './product-detail.component.css'
 })
@@ -144,6 +145,18 @@ export class ProductDetailComponent implements OnInit {
       ['trouser', 'short'].includes(type);
   }
 
+  get showUnisexBottomsSizeGuide(): boolean {
+    if (!this.product) {
+      return false;
+    }
+
+    const gender = this.product.gender.trim().toLowerCase();
+    const type = this.product.type.trim().toLowerCase();
+
+    return gender === 'unisex' &&
+      ['trouser', 'short'].includes(type);
+  }
+
   get breadcrumbCategory(): { slug: string; label: string } {
     if (!this.product) {
       return { slug: '', label: 'Produits' };
@@ -197,7 +210,8 @@ export class ProductDetailComponent implements OnInit {
       this.showMenTopSizeGuide ||
       this.showUnisexTopSizeGuide ||
       this.showWomenBottomsSizeGuide ||
-      this.showMenBottomsSizeGuide
+      this.showMenBottomsSizeGuide ||
+      this.showUnisexBottomsSizeGuide
     ) {
       this.isSizeGuideModalOpen = true;
     }

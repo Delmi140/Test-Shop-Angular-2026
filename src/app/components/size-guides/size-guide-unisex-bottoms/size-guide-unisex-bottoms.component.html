@@ -1,0 +1,150 @@
+<div class="size-guide-overlay" (click)="closeModal()">
+
+  <div class="size-guide-modal" (click)="$event.stopPropagation()">
+
+    <!-- EN-TÊTE -->
+    <div class="size-guide-header">
+      <h2>Guide des tailles</h2>
+
+      <button
+        type="button"
+        class="size-guide-close"
+        (click)="closeModal()"
+        aria-label="Fermer">
+        &times;
+      </button>
+    </div>
+
+    <!-- CONTENU -->
+    <div class="size-guide-content">
+
+      <h3 class="size-guide-subtitle">Unisex – Bas</h3>
+
+      <div class="size-guide-layout">
+
+        <!-- COLONNE GAUCHE : TABLEAUX -->
+        <div class="size-guide-left">
+
+          <div class="size-guide-table-container">
+
+            <table class="size-guide-table">
+              <thead>
+                <tr>
+                  <th>Taille homme (FR)</th>
+                  <th>Taille femme (FR)</th>
+                  <th>Taille à choisir</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <td>42–43</td>
+                  <td>30–32</td>
+                  <td>XS</td>
+                </tr>
+                <tr>
+                  <td>44–45</td>
+                  <td>34–36</td>
+                  <td>S</td>
+                </tr>
+                <tr>
+                  <td>46–48</td>
+                  <td>38–40</td>
+                  <td>M</td>
+                </tr>
+                <tr>
+                  <td>49–50</td>
+                  <td>42–46</td>
+                  <td>L</td>
+                </tr>
+                <tr>
+                  <td>52–58</td>
+                  <td>48–54</td>
+                  <td>XL</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <!-- LONGUEURS -->
+            <h3 class="size-guide-length-title">Longueur d'entrejambe</h3>
+
+            <table class="size-guide-table size-guide-length-table">
+              <thead>
+                <tr>
+                  <th>Longueur</th>
+                  <th>Mesure</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <td>COURT</td>
+                  <td>76 cm</td>
+                </tr>
+                <tr>
+                  <td>STANDARD</td>
+                  <td>80 cm</td>
+                </tr>
+                <tr>
+                  <td>LONG</td>
+                  <td>85 cm</td>
+                </tr>
+                <tr>
+                  <td>GRAND</td>
+                  <td>90 cm</td>
+                </tr>
+              </tbody>
+            </table>
+
+          </div>
+        </div>
+
+        <!-- COLONNE DROITE : IMAGE ET EXPLICATIONS -->
+        <div class="size-guide-right">
+
+          <div class="size-guide-image-container">
+            <img
+              src="https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/61rXMJ8HPu7zNtRL-Y4EFs7awCs20AJZsb9_15K-qw0/fill/750/750/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9icmFuZC1waWN0dXJlcy9iZGJmMzBiZi1mZDlkLTRkNjctOTEyNi0wYTZhMGYzZjdmMmYxMzJjMDU3N2ZjM2Y2OTYyM2Q4NGNmMmVhMzVkMjMxYi00MTEwMjAuanBn"
+              alt="Guide des mesures pour les bas unisex"
+              class="size-guide-image">
+          </div>
+
+          <!-- EXPLICATIONS -->
+          <div class="size-guide-explanations">
+
+            <h3>Comment prendre vos mesures ?</h3>
+
+            <div>
+              <strong>Tour de taille</strong>
+              <p>
+                Tenez-vous debout et placez le mètre ruban autour de votre
+                taille, légèrement au-dessus du nombril. Maintenez-le bien
+                horizontal, sans trop serrer.
+              </p>
+            </div>
+
+            <div>
+              <strong>Tour de hanches</strong>
+              <p>
+                Placez le mètre ruban autour de la partie la plus large
+                de vos hanches et de vos fesses, en le maintenant horizontal.
+              </p>
+            </div>
+
+            <div>
+              <strong>Longueur d'entrejambe</strong>
+              <p>
+                Mesurez le long de l'intérieur de la jambe, depuis le haut
+                de l'entrejambe jusqu'au sol.
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
