@@ -692,13 +692,21 @@
           [alt]="product.title"
           class="product-image">
 
-        <div
+       <div
           class="product-sizes-overlay"
-          *ngIf="product.sizes?.length || product.jacketSizes?.length || product.trouserSizes?.length">
+          *ngIf="
+            product.sizes?.length ||
+            product.menSizes?.length ||
+            product.womenSizes?.length ||
+            product.jacketSizes?.length ||
+            product.trouserSizes?.length
+          ">
 
           <div class="product-sizes-list">
 
-            <ng-container *ngIf="product.jacketSizes?.length || product.trouserSizes?.length; else standardSizes">
+            <!-- Tailles des costumes -->
+            <ng-container
+              *ngIf="product.jacketSizes?.length || product.trouserSizes?.length; else jeansOrStandardSizes">
 
               <span *ngFor="let size of product.jacketSizes">
                 Veste {{ size }}
@@ -710,10 +718,29 @@
 
             </ng-container>
 
-            <ng-template #standardSizes>
-              <span *ngFor="let size of product.sizes">
-                {{ size }}
-              </span>
+            <!-- Tailles homme et femme ou tailles classiques -->
+            <ng-template #jeansOrStandardSizes>
+
+              <ng-container
+                *ngIf="product.menSizes?.length || product.womenSizes?.length; else standardSizes">
+
+                <span *ngFor="let size of product.menSizes">
+                  Homme {{ size }}
+                </span>
+
+                <span *ngFor="let size of product.womenSizes">
+                  Femme {{ size }}
+                </span>
+
+              </ng-container>
+
+              <!-- Tailles classiques des autres produits -->
+              <ng-template #standardSizes>
+                <span *ngFor="let size of product.sizes">
+                  {{ size }}
+                </span>
+              </ng-template>
+
             </ng-template>
 
           </div>

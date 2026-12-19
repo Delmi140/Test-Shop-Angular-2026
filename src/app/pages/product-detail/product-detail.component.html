@@ -75,7 +75,7 @@
       <!-- TAILLES -->
       <div
         class="product-detail-sizes"
-        *ngIf="product.sizes?.length || product.jacketSizes?.length || product.trouserSizes?.length">
+        *ngIf="product.sizes?.length || product.menSizes?.length || product.womenSizes?.length || product.jacketSizes?.length || product.trouserSizes?.length">
 
         <div class="size-guide-heading">
 
@@ -93,10 +93,11 @@
 
         </div>
 
-        <div class="product-detail-size-list">
+       <div class="product-detail-size-list">
 
+          <!-- TAILLES DES COSTUMES -->
           <ng-container
-            *ngIf="product.jacketSizes?.length || product.trouserSizes?.length; else standardSizes">
+            *ngIf="product.jacketSizes?.length || product.trouserSizes?.length; else jeansOrStandardSizes">
 
             <div
               class="product-detail-size-group"
@@ -128,13 +129,52 @@
 
           </ng-container>
 
-          <ng-template #standardSizes>
+          <!-- TAILLES JEANS HOMME ET FEMME -->
+          <ng-template #jeansOrStandardSizes>
 
-            <span
-              class="size-box"
-              *ngFor="let size of product.sizes">
-              {{ size }}
-            </span>
+            <ng-container
+              *ngIf="product.menSizes?.length || product.womenSizes?.length; else standardSizes">
+
+              <div
+                class="product-detail-size-group"
+                *ngIf="product.menSizes?.length">
+
+                <span class="size-group-label">Homme</span>
+
+                <span
+                  class="size-box"
+                  *ngFor="let size of product.menSizes">
+                  {{ size }}
+                </span>
+
+              </div>
+
+              <div
+                class="product-detail-size-group"
+                *ngIf="product.womenSizes?.length">
+
+                <span class="size-group-label">Femme</span>
+
+                <span
+                  class="size-box"
+                  *ngFor="let size of product.womenSizes">
+                  {{ size }}
+                </span>
+
+              </div>
+
+            </ng-container>
+
+            <!-- TAILLES CLASSIQUES -->
+            <ng-template #standardSizes>
+
+              <span
+                class="size-box"
+                *ngFor="let size of product.sizes">
+                {{ size }}
+              </span>
+
+            </ng-template>
 
           </ng-template>
 

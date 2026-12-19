@@ -179,12 +179,18 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 8px;
+  margin-bottom: 20px;
 }
 
 .size-group-label {
+  flex: 0 0 100%;
   font-size: 13px;
   color: #777;
-  margin-right: 3px;
+  margin-bottom: 2px;
+}
+
+.product-detail-size-group .size-box {
+  display: inline-flex;
 }
 
 .size-box {

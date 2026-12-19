@@ -20,6 +20,8 @@ export interface Product {
   colorHex?: string;
   colors?: ProductColor[];
   sizes: string[];
+  menSizes?: string[];
+  womenSizes?: string[];
   jacketSizes?: string[];
   trouserSizes?: string[];
 }
