@@ -82,7 +82,7 @@
           <h2>Tailles disponibles</h2>
 
           <button
-             *ngIf="showWomenTopSizeGuide || showMenTopSizeGuide || showUnisexTopSizeGuide || showWomenBottomsSizeGuide || showMenBottomsSizeGuide || showUnisexBottomsSizeGuide || showWomenJeansSizeGuide || showMenJeansSizeGuide"
+             *ngIf="showWomenTopSizeGuide || showMenTopSizeGuide || showUnisexTopSizeGuide || showWomenBottomsSizeGuide || showMenBottomsSizeGuide || showUnisexBottomsSizeGuide || showWomenJeansSizeGuide || showMenJeansSizeGuide || showUnisexJeansSizeGuide"
             type="button"
             class="size-guide-link"
             (click)="openSizeGuide()">
@@ -301,6 +301,12 @@
     *ngIf="isSizeGuideModalOpen && showMenJeansSizeGuide"
     (close)="closeSizeGuide()">
   </app-size-guide-men-jeans>
+
+  <!-- MODAL GUIDE DES TAILLES JEANS UNISEX -->
+  <app-size-guide-unisex-jeans
+    *ngIf="isSizeGuideModalOpen && showUnisexJeansSizeGuide"
+    (close)="closeSizeGuide()">
+  </app-size-guide-unisex-jeans>
 
 </section>
 
