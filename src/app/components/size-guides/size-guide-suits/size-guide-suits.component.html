@@ -1,0 +1,42 @@
+<div class="size-guide-overlay" (click)="closeModal()">
+  <div class="size-guide-modal" (click)="$event.stopPropagation()">
+
+    <div class="size-guide-header">
+      <div>
+        <h2>Guide des tailles</h2>
+        <p>Homme et Unisex – Costumes</p>
+      </div>
+
+      <button
+        type="button"
+        class="size-guide-close"
+        (click)="closeModal()"
+        aria-label="Fermer">
+        &times;
+      </button>
+    </div>
+
+    <div class="size-guide-content">
+      <div class="size-guide-table-container">
+        <table class="size-guide-table">
+          <thead>
+            <tr>
+              <th>Taille veste</th>
+              <th>Taille pantalon</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr><td>46</td><td>38</td></tr>
+            <tr><td>48</td><td>40</td></tr>
+            <tr><td>50</td><td>42</td></tr>
+            <tr><td>52</td><td>44</td></tr>
+            <tr><td>54</td><td>46</td></tr>
+            <tr><td>56</td><td>48</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </div>
+</div>
