@@ -1,0 +1,117 @@
+<div class="size-guide-overlay" (click)="closeModal()">
+  <div class="size-guide-modal" (click)="$event.stopPropagation()">
+
+    <div class="size-guide-header">
+      <div>
+        <h2>Guide des tailles</h2>
+        <p>Femme – Jeans</p>
+      </div>
+
+      <button type="button" class="size-guide-close" (click)="closeModal()">
+        &times;
+      </button>
+    </div>
+
+    <div class="size-guide-content">
+
+      <div class="size-guide-subtitle">
+        <h3>Correspondance des tailles</h3>
+        <p>
+          Retrouvez votre taille de jean grâce aux mesures ci-dessous.
+          Les mesures sont indicatives.
+        </p>
+      </div>
+
+      <div class="size-guide-layout">
+
+        <div class="size-guide-left">
+
+          <div class="size-guide-table-container">
+            <table class="size-guide-table">
+              <thead>
+                <tr>
+                  <th>Taille du site</th>
+                  <th>Taille FR</th>
+                  <th>Tour de taille (cm)</th>
+                  <th>Tour de hanches (cm)</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr><td>24x32</td><td>32</td><td>63</td><td>87</td></tr>
+                <tr><td>25x32</td><td>34</td><td>64,5</td><td>89,5</td></tr>
+                <tr><td>26x32</td><td>36</td><td>67</td><td>92</td></tr>
+                <tr><td>28x32</td><td>38</td><td>72</td><td>97</td></tr>
+                <tr><td>30x32</td><td>42</td><td>77,5</td><td>102</td></tr>
+                <tr><td>32x30</td><td>46</td><td>85</td><td>110</td></tr>
+                <tr><td>32x32</td><td>46</td><td>85</td><td>110</td></tr>
+                <tr><td>32x34</td><td>46</td><td>85</td><td>110</td></tr>
+                <tr><td>34x30</td><td>50</td><td>95</td><td>120</td></tr>
+                <tr><td>34x32</td><td>50</td><td>95</td><td>120</td></tr>
+                <tr><td>34x34</td><td>50</td><td>95</td><td>120</td></tr>
+                <tr><td>36x30</td><td>54</td><td>105,5</td><td>130</td></tr>
+                <tr><td>36x32</td><td>54</td><td>105,5</td><td>130</td></tr>
+                <tr><td>36x34</td><td>54</td><td>105,5</td><td>130</td></tr>
+               
+              </tbody>
+            </table>
+          </div>
+
+          <div class="size-guide-length">
+            <h3>Longueur d'entrejambe</h3>
+
+            <table class="size-guide-table">
+              <thead>
+                <tr>
+                  <th>Longueur du site</th>
+                  <th>Longueur en cm</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>30</td><td>76 cm</td></tr>
+                <tr><td>32</td><td>80 cm</td></tr>
+                <tr><td>34</td><td>85 cm</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+        </div>
+
+        <div class="size-guide-right">
+
+          <div class="size-guide-image-container">
+            <img
+              src="https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/51qcocKaeUA4kvyCNolvQyQgIsjl2OU0nz1SXJ15UOA/fill/750/750/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9icmFuZC1waWN0dXJlcy9iYzRkYWM2ZS1mMjVlLTRjN2UtYWY2Yy0zYzQyZTM4ZWVhZDM0OTdjMmE0MDc4MjkyNGI0NTBkYjM0OTVmYjA0NmQyOS03Nzg3OTEuanBn"
+              alt="Guide des tailles jeans femme">
+          </div>
+
+          <div class="size-guide-explanations">
+
+            <h3>Comment prendre vos mesures ?</h3>
+
+            <h4>Tour de taille</h4>
+            <p>
+              Prenez la mesure debout avec un mètre ruban placé
+              horizontalement autour de votre taille, légèrement au-dessus du nombril.
+            </p>
+
+            <h4>Tour de hanches</h4>
+            <p>
+              Tenez-vous debout, les pieds joints. Mesurez autour
+              de la partie la plus large de vos hanches.
+            </p>
+
+            <h4>Longueur d'entrejambe</h4>
+            <p>
+              Mesurez le long de la partie intérieure de la jambe,
+              du haut de l'entrejambe jusqu'au sol.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
