@@ -1,6 +1,13 @@
+
+/* ==============================
+   OVERLAY ET MODAL
+============================== */
+
 .size-guide-overlay {
   position: fixed;
   inset: 0;
+  width: 100%;
+  height: 100%;
   z-index: 99999;
   display: flex;
   justify-content: center;
@@ -10,6 +17,7 @@
 }
 
 .size-guide-modal {
+  position: relative;
   width: 100%;
   max-width: 1500px;
   max-height: 90vh;
@@ -20,6 +28,10 @@
   border-radius: 4px;
 }
 
+/* ==============================
+   EN-TÊTE
+============================== */
+
 .size-guide-header {
   display: flex;
   justify-content: space-between;
@@ -27,12 +39,14 @@
   padding: 20px 30px;
   border-bottom: 1px solid #ddd;
   background: #fff;
+  flex-shrink: 0;
 }
 
 .size-guide-header h2 {
   margin: 0;
   font-size: 24px;
   font-weight: 600;
+  color: #222;
 }
 
 .size-guide-close {
@@ -43,13 +57,52 @@
   color: #222;
 }
 
+.size-guide-close:hover {
+  color: #777;
+}
+
+/* ==============================
+   CONTENU PRINCIPAL
+============================== */
+
 .size-guide-content {
-  display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
-  gap: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 45px;
   padding: 30px;
   overflow-y: auto;
   background: #fff;
+}
+
+/* ==============================
+   SECTIONS
+============================== */
+
+.size-guide-section {
+  width: 100%;
+  padding-bottom: 35px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.size-guide-section:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.size-guide-section > h3 {
+  margin: 0 0 25px;
+  font-size: 21px;
+  font-weight: 600;
+  color: #222;
+}
+
+/* ==============================
+   JOGGINGS
+============================== */
+
+.size-guide-table-container {
+  width: 100%;
+  overflow-x: auto;
 }
 
 .size-guide-table-container h3,
@@ -57,7 +110,35 @@
   margin: 0 0 18px;
   font-size: 19px;
   font-weight: 600;
+  color: #222;
 }
+
+/* ==============================
+   JEANS ET PANTALONS
+============================== */
+
+.size-guide-layout {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.size-guide-left {
+  min-width: 0;
+}
+
+.size-guide-right {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+/* ==============================
+   TABLEAUX
+============================== */
 
 .size-guide-table {
   width: 100%;
@@ -75,10 +156,19 @@
 .size-guide-table th {
   background: #f3f3f3;
   font-weight: 600;
+  color: #222;
+}
+
+.size-guide-table td {
+  color: #444;
 }
 
 .size-guide-table tbody tr:nth-child(even) {
   background: #fafafa;
+}
+
+.size-guide-table tbody tr:hover {
+  background: #f1f1f1;
 }
 
 .size-guide-length-title {
@@ -89,14 +179,12 @@
   max-width: 450px;
 }
 
-.size-guide-right {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 25px;
-}
+/* ==============================
+   IMAGES
+============================== */
 
-.size-guide-image {
+.size-guide-image,
+.size-guide-image-container img {
   display: block;
   width: 100%;
   max-width: 550px;
@@ -104,9 +192,31 @@
   object-fit: contain;
 }
 
+.size-guide-image-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ==============================
+   EXPLICATIONS
+============================== */
+
 .size-guide-explanations {
   width: 100%;
   max-width: 550px;
+}
+
+.size-guide-explanation {
+  margin-bottom: 20px;
+}
+
+.size-guide-explanation h4 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #222;
 }
 
 .size-guide-explanations p {
@@ -116,9 +226,32 @@
   color: #444;
 }
 
+/* ==============================
+   SHORTS EN DENIM
+============================== */
+
+.size-guide-section:last-child .size-guide-table-container {
+  max-width: 750px;
+}
+
+.size-guide-section:last-child .size-guide-explanations {
+  margin-top: 25px;
+  max-width: 750px;
+}
+
+/* ==============================
+   TABLETTES
+============================== */
+
 @media (max-width: 900px) {
-  .size-guide-content {
+
+  .size-guide-layout {
     grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .size-guide-right {
+    width: 100%;
   }
 
   .size-guide-table-container {
@@ -126,17 +259,31 @@
   }
 
   .size-guide-table {
-    min-width: 650px;
+    min-width: 500px;
   }
 
   .size-guide-length-table {
     min-width: 300px;
   }
+
+  .size-guide-image,
+  .size-guide-image-container img {
+    max-width: 450px;
+  }
 }
 
+/* ==============================
+   MOBILES
+============================== */
+
 @media (max-width: 768px) {
+
   .size-guide-overlay {
     padding: 10px;
+  }
+
+  .size-guide-modal {
+    max-height: 95vh;
   }
 
   .size-guide-header {
@@ -148,8 +295,17 @@
   }
 
   .size-guide-content {
-    padding: 15px;
-    gap: 25px;
+    padding: 20px 15px;
+    gap: 30px;
+  }
+
+  .size-guide-section {
+    padding-bottom: 25px;
+  }
+
+  .size-guide-section > h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
   }
 
   .size-guide-table {
@@ -159,5 +315,20 @@
   .size-guide-table th,
   .size-guide-table td {
     padding: 8px 6px;
+  }
+
+  .size-guide-table-container h3,
+  .size-guide-explanations h3 {
+    font-size: 17px;
+  }
+
+  .size-guide-explanations p {
+    font-size: 13px;
+  }
+
+  .size-guide-image,
+  .size-guide-image-container img {
+    max-width: 100%;
+    max-height: 320px;
   }
 }
