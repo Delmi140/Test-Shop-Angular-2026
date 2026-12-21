@@ -76,7 +76,7 @@ export class CheckoutInformationComponent implements OnInit {
       this.discount$
     ]).pipe(
       map(([subtotal, discount]) =>
-        subtotal - discount + this.shippingFee
+        Math.round((subtotal - discount + this.shippingFee) * 100) / 100
       )
     );
 
