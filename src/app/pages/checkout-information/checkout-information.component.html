@@ -186,10 +186,74 @@
 
             <h3>{{ item.product.title }}</h3>
 
+            <!-- Tailles classiques et jeans -->
+            <p *ngIf="item.selectedSize">
+              Taille
+              <span *ngIf="item.selectedSizeGroup">
+                {{ item.selectedSizeGroup }}
+              </span>
+              : {{ item.selectedSize }}
+            </p>
+
+            <!-- Tailles des costumes -->
+            <p *ngIf="item.selectedJacketSize">
+              Taille veste : {{ item.selectedJacketSize }}
+            </p>
+
+            <p *ngIf="item.selectedTrouserSize">
+              Taille pantalon : {{ item.selectedTrouserSize }}
+            </p>
+
+            <!-- Couleurs multiples -->
+            <div
+              class="checkout-product-colors"
+              *ngIf="item.product.colors?.length">
+
+              <span>Couleur :</span>
+
+              <div class="checkout-color-list">
+
+                <div
+                  class="checkout-color-item"
+                  *ngFor="let color of item.product.colors">
+
+                  <span
+                    class="checkout-color-swatch"
+                    [style.backgroundColor]="color.hex || '#ffffff'">
+                  </span>
+
+                  <span>{{ color.name }}</span>
+
+                </div>
+
+              </div>
+
+            </div>
+
+            <!-- Couleur unique -->
+            <div
+              class="checkout-product-colors"
+              *ngIf="!item.product.colors?.length && item.product.color">
+
+              <span>Couleur :</span>
+
+              <div class="checkout-color-item">
+
+                <span
+                  class="checkout-color-swatch"
+                  [style.backgroundColor]="item.product.colorHex || '#ffffff'">
+                </span>
+
+                <span>{{ item.product.color }}</span>
+
+              </div>
+
+            </div>
+
             <p>Quantité : {{ item.quantity }}</p>
 
             <p>
-              {{ item.product.price * item.quantity  }}€
+              {{ item.product.price * item.quantity }}€
             </p>
 
           </div>

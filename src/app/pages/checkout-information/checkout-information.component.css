@@ -184,6 +184,34 @@ form.loading {
   font-weight: 700;
 }
 
+.checkout-product-colors {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.checkout-color-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.checkout-color-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.checkout-color-swatch {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
 
 @media (max-width: 800px) {
   .checkout-page {
