@@ -34,6 +34,12 @@ export class ProductDetailComponent implements OnInit {
 
   isSizeGuideModalOpen = false;
 
+  selectedSize = '';
+  selectedSizeGroup: 'Homme' | 'Femme' | '' = '';
+
+  selectedJacketSize = '';
+  selectedTrouserSize = '';
+
   constructor(
     private productService: ProductService,
     private route: ActivatedRoute,
@@ -60,7 +66,14 @@ export class ProductDetailComponent implements OnInit {
 
           if (this.product) {
             this.selectedImage = this.product.mainImage;
+
+            this.selectedSize = '';
+            this.selectedSizeGroup = '';
+            this.selectedJacketSize = '';
+            this.selectedTrouserSize = '';
           }
+
+          
 
         },
 
@@ -79,10 +92,24 @@ export class ProductDetailComponent implements OnInit {
   }
 
   addToCart(): void {
-    if (this.product) {
-      this.cartService.addToCart(this.product);
-      alert('Produit ajouté au panier !');
+    if (!this.product || !this.canAddToCart) {
+      return;
     }
+
+    const sizeToAdd =
+      this.product.sizes?.length === 1 &&
+      this.product.sizes[0].trim().toLowerCase() === 'taille unique'
+        ? this.product.sizes[0]
+        : this.selectedSize;
+
+    this.cartService.addToCart(this.product, {
+      size: sizeToAdd,
+      sizeGroup: this.selectedSizeGroup,
+      jacketSize: this.selectedJacketSize,
+      trouserSize: this.selectedTrouserSize
+    });
+
+    alert('Produit ajouté au panier !');
   }
 
   selectImage(image: string): void {
@@ -275,5 +302,63 @@ export class ProductDetailComponent implements OnInit {
   closeSizeGuide(): void {
     this.isSizeGuideModalOpen = false;
   }
+
+
+
+  selectSize(size: string): void {
+    this.selectedSize = size;
+    this.selectedSizeGroup = '';
+  }
+
+  selectGenderSize(size: string, group: 'Homme' | 'Femme'): void {
+    this.selectedSize = size;
+    this.selectedSizeGroup = group;
+  }
+
+  selectJacketSize(size: string): void {
+    this.selectedJacketSize = size;
+  }
+
+  selectTrouserSize(size: string): void {
+    this.selectedTrouserSize = size;
+  }
+
+  get canAddToCart(): boolean {
+    if (!this.product) {
+      return false;
+    }
+
+    // Costumes : une taille de veste et une taille de pantalon
+    if (this.product.jacketSizes?.length || this.product.trouserSizes?.length) {
+      return (
+        (!this.product.jacketSizes?.length || !!this.selectedJacketSize) &&
+        (!this.product.trouserSizes?.length || !!this.selectedTrouserSize)
+      );
+    }
+
+    // Jeans avec tailles Homme et Femme : une seule taille à choisir
+    if (this.product.menSizes?.length || this.product.womenSizes?.length) {
+      return !!this.selectedSize;
+    }
+
+    // Produits avec tailles classiques
+    if (this.product.sizes?.length) {
+
+      // Taille unique : aucune sélection nécessaire
+      if (
+        this.product.sizes.length === 1 &&
+        this.product.sizes[0].trim().toLowerCase() === 'taille unique'
+      ) {
+        return true;
+      }
+
+      return !!this.selectedSize;
+    }
+
+    // Produits sans taille à sélectionner
+    return true;
+  }
+
+
 
 }

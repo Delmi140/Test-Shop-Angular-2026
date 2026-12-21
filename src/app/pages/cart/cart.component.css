@@ -87,6 +87,35 @@
   font-weight: 600;
 }
 
+/* COULEURS DANS LE PANIER */
+.cart-item-colors {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.cart-color-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.cart-color-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cart-color-swatch {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
 @media (max-width: 600px) {
   .cart-item {
     gap: 15px;

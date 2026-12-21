@@ -4,8 +4,10 @@ import { CommonModule } from '@angular/common';
 import { Router } from '@angular/router';
 import { combineLatest, map } from 'rxjs';
 
-import { CartService } from '../../services/cart.service';
+import { CartService, CartItem } from '../../services/cart.service';
 import { AuthService } from '../../services/auth.service';
+
+
 
 @Component({
   selector: 'app-cart',
@@ -48,8 +50,8 @@ export class CartComponent {
     private router: Router
   ) {}
 
-  removeFromCart(productId: string): void {
-    this.cartService.removeFromCart(productId);
+  removeFromCart(item: CartItem): void {
+    this.cartService.removeFromCart(item);
   }
 
   continueToCheckout(): void {

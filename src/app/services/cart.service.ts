@@ -1,11 +1,21 @@
-
 import { Injectable } from '@angular/core';
 import { BehaviorSubject, map } from 'rxjs';
 import { Product } from '../models/product.model';
 
+export interface CartSelection {
+  size?: string;
+  sizeGroup?: 'Homme' | 'Femme' | '';
+  jacketSize?: string;
+  trouserSize?: string;
+}
+
 export interface CartItem {
   product: Product;
   quantity: number;
+  selectedSize?: string;
+  selectedSizeGroup?: 'Homme' | 'Femme' | '';
+  selectedJacketSize?: string;
+  selectedTrouserSize?: string;
 }
 
 @Injectable({
@@ -17,10 +27,8 @@ export class CartService {
 
   cart$ = this.cartSubject.asObservable();
 
-  // Frais fixes de livraison Colissimo
   readonly shippingFee = 7.99;
 
-  // Sous-total des produits
   total$ = this.cart$.pipe(
     map(items =>
       items.reduce(
@@ -31,41 +39,58 @@ export class CartService {
     )
   );
 
-  // Total des produits avec livraison
   grandTotal$ = this.total$.pipe(
     map(subtotal => subtotal + this.shippingFee)
   );
 
-  addToCart(product: Product): void {
+  addToCart(product: Product, selection: CartSelection = {}): void {
+
     const currentItems = this.cartSubject.value;
 
-    const existingItem = currentItems.find(
-      item => item.product.id === product.id
+    const existingItem = currentItems.find(item =>
+      item.product.id === product.id &&
+      item.selectedSize === (selection.size || '') &&
+      item.selectedSizeGroup === (selection.sizeGroup || '') &&
+      item.selectedJacketSize === (selection.jacketSize || '') &&
+      item.selectedTrouserSize === (selection.trouserSize || '')
     );
 
     let updatedItems: CartItem[];
 
     if (existingItem) {
+
       updatedItems = currentItems.map(item =>
-        item.product.id === product.id
+        item === existingItem
           ? { ...item, quantity: item.quantity + 1 }
           : item
       );
+
     } else {
+
       updatedItems = [
         ...currentItems,
-        { product, quantity: 1 }
+        {
+          product,
+          quantity: 1,
+          selectedSize: selection.size || '',
+          selectedSizeGroup: selection.sizeGroup || '',
+          selectedJacketSize: selection.jacketSize || '',
+          selectedTrouserSize: selection.trouserSize || ''
+        }
       ];
+
     }
 
     this.cartSubject.next(updatedItems);
   }
 
-  removeFromCart(productId: string): void {
+  removeFromCart(itemToRemove: CartItem): void {
+
     const updatedItems = this.cartSubject.value.filter(
-      item => item.product.id !== productId
+      item => item !== itemToRemove
     );
 
     this.cartSubject.next(updatedItems);
   }
+
 }

@@ -19,6 +19,71 @@
 
           <h2>{{ item.product.title }}</h2>
 
+          <!-- TAILLE CLASSIQUE -->
+          <p *ngIf="item.selectedSize && !item.selectedJacketSize && !item.selectedTrouserSize">
+            <strong>Taille :</strong>
+            <span *ngIf="item.selectedSizeGroup">
+              {{ item.selectedSizeGroup }} –
+            </span>
+            {{ item.selectedSize }}
+          </p>
+
+          <!-- TAILLES DU COSTUME -->
+          <p *ngIf="item.selectedJacketSize">
+            <strong>Taille veste :</strong>
+            {{ item.selectedJacketSize }}
+          </p>
+
+          <p *ngIf="item.selectedTrouserSize">
+            <strong>Taille pantalon :</strong>
+            {{ item.selectedTrouserSize }}
+          </p>
+
+          <!-- COULEURS DU PRODUIT -->
+          <div
+            class="cart-item-colors"
+            *ngIf="item.product.colors?.length || item.product.color">
+
+            <strong>Couleur :</strong>
+
+            <div class="cart-color-list">
+
+              <ng-container *ngIf="item.product.colors?.length; else singleCartColor">
+
+                <span
+                  class="cart-color-item"
+                  *ngFor="let color of item.product.colors">
+
+                  <span
+                    class="cart-color-swatch"
+                    [style.backgroundColor]="color.hex || '#ffffff'">
+                  </span>
+
+                  {{ color.name }}
+
+                </span>
+
+              </ng-container>
+
+              <ng-template #singleCartColor>
+
+                <span class="cart-color-item">
+
+                  <span
+                    class="cart-color-swatch"
+                    [style.backgroundColor]="item.product.colorHex || '#ffffff'">
+                  </span>
+
+                  {{ item.product.color }}
+
+                </span>
+
+              </ng-template>
+
+            </div>
+
+          </div>
+
           <p>Prix : {{ item.product.price }} €</p>
 
           <p>Quantité : {{ item.quantity }}</p>
@@ -31,7 +96,7 @@
           <button
             type="button"
             class="remove-button"
-            (click)="removeFromCart(item.product.id)">
+            (click)="removeFromCart(item)">
             Supprimer
           </button>
 

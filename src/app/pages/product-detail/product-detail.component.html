@@ -95,7 +95,7 @@
 
        <div class="product-detail-size-list">
 
-          <!-- TAILLES DES COSTUMES -->
+          <!-- COSTUMES -->
           <ng-container
             *ngIf="product.jacketSizes?.length || product.trouserSizes?.length; else jeansOrStandardSizes">
 
@@ -105,11 +105,15 @@
 
               <span class="size-group-label">Veste</span>
 
-              <span
+              <button
+                type="button"
                 class="size-box"
-                *ngFor="let size of product.jacketSizes">
+                *ngFor="let size of product.jacketSizes"
+                [class.selected]="selectedJacketSize === size"
+                [attr.aria-pressed]="selectedJacketSize === size"
+                (click)="selectJacketSize(size)">
                 {{ size }}
-              </span>
+              </button>
 
             </div>
 
@@ -119,17 +123,21 @@
 
               <span class="size-group-label">Pantalon</span>
 
-              <span
+              <button
+                type="button"
                 class="size-box"
-                *ngFor="let size of product.trouserSizes">
+                *ngFor="let size of product.trouserSizes"
+                [class.selected]="selectedTrouserSize === size"
+                [attr.aria-pressed]="selectedTrouserSize === size"
+                (click)="selectTrouserSize(size)">
                 {{ size }}
-              </span>
+              </button>
 
             </div>
 
           </ng-container>
 
-          <!-- TAILLES JEANS HOMME ET FEMME -->
+          <!-- JEANS HOMME / FEMME OU TAILLES CLASSIQUES -->
           <ng-template #jeansOrStandardSizes>
 
             <ng-container
@@ -141,11 +149,15 @@
 
                 <span class="size-group-label">Homme</span>
 
-                <span
+                <button
+                  type="button"
                   class="size-box"
-                  *ngFor="let size of product.menSizes">
+                  *ngFor="let size of product.menSizes"
+                  [class.selected]="selectedSize === size && selectedSizeGroup === 'Homme'"
+                  [attr.aria-pressed]="selectedSize === size && selectedSizeGroup === 'Homme'"
+                  (click)="selectGenderSize(size, 'Homme')">
                   {{ size }}
-                </span>
+                </button>
 
               </div>
 
@@ -155,11 +167,15 @@
 
                 <span class="size-group-label">Femme</span>
 
-                <span
+                <button
+                  type="button"
                   class="size-box"
-                  *ngFor="let size of product.womenSizes">
+                  *ngFor="let size of product.womenSizes"
+                  [class.selected]="selectedSize === size && selectedSizeGroup === 'Femme'"
+                  [attr.aria-pressed]="selectedSize === size && selectedSizeGroup === 'Femme'"
+                  (click)="selectGenderSize(size, 'Femme')">
                   {{ size }}
-                </span>
+                </button>
 
               </div>
 
@@ -168,11 +184,15 @@
             <!-- TAILLES CLASSIQUES -->
             <ng-template #standardSizes>
 
-              <span
+              <button
+                type="button"
                 class="size-box"
-                *ngFor="let size of product.sizes">
+                *ngFor="let size of product.sizes"
+                [class.selected]="selectedSize === size"
+                [attr.aria-pressed]="selectedSize === size"
+                (click)="selectSize(size)">
                 {{ size }}
-              </span>
+              </button>
 
             </ng-template>
 
@@ -197,6 +217,7 @@
       <button
         type="button"
         class="add-to-cart-button"
+        [disabled]="!canAddToCart"
         (click)="addToCart()">
         Ajouter au panier
       </button>

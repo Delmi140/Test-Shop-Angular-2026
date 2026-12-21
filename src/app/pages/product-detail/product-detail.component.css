@@ -278,6 +278,34 @@
   color: #000;
 }
 
+/* SÉLECTION DES TAILLES */
+.size-box {
+  background: white;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.size-box:hover {
+  border-color: #222;
+}
+
+.size-box.selected {
+  background-color: #222;
+  color: white;
+  border-color: #222;
+}
+
+/* BOUTON AJOUTER AU PANIER INACTIF */
+.add-to-cart-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.add-to-cart-button:disabled:hover {
+  background-color: #222;
+  color: white;
+}
+
 /* MOBILE */
 @media (max-width: 768px) {
   .product-detail {
