@@ -184,6 +184,34 @@
   color: #222;
 }
 
+.order-product-colors {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 8px 0;
+}
+
+.order-color-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.order-color-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.order-color-swatch {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
 @media (max-width: 600px) {
   .order-header {
     flex-direction: column;

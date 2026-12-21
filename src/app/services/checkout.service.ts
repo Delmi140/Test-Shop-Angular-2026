@@ -96,7 +96,6 @@ export interface ConfirmedOrderResponse {
   products?: ConfirmedOrderProduct[];
 }
 
-
 export interface CustomerOrderProduct {
   productId: string;
   title: string;
@@ -104,7 +103,18 @@ export interface CustomerOrderProduct {
   unitPrice: string;
   quantity: number;
   subtotal: string;
+
+  selectedSize?: string | null;
+  selectedSizeGroup?: 'Homme' | 'Femme' | null;
+  selectedJacketSize?: string | null;
+  selectedTrouserSize?: string | null;
+
+  productColors?: {
+    name: string;
+    hex: string;
+  }[] | null;
 }
+
 
 export interface CustomerOrder {
   id: string;

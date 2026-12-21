@@ -90,9 +90,52 @@
 
           <div class="product-info">
             <h4>{{ product.title }}</h4>
+
+            <!-- Taille classique -->
+            <p *ngIf="product.selectedSize">
+              Taille : {{ product.selectedSize }}
+              <span *ngIf="product.selectedSizeGroup">
+                ({{ product.selectedSizeGroup }})
+              </span>
+            </p>
+
+            <!-- Tailles des costumes -->
+            <p *ngIf="product.selectedJacketSize">
+              Taille veste : {{ product.selectedJacketSize }}
+            </p>
+
+            <p *ngIf="product.selectedTrouserSize">
+              Taille pantalon : {{ product.selectedTrouserSize }}
+            </p>
+
+            <!-- Couleurs -->
+            <div
+              class="order-product-colors"
+              *ngIf="product.productColors?.length">
+
+              <span>Couleur :</span>
+
+              <div class="order-color-list">
+                <div
+                  class="order-color-item"
+                  *ngFor="let color of product.productColors">
+
+                  <span
+                    class="order-color-swatch"
+                    [style.backgroundColor]="color.hex || '#ffffff'">
+                  </span>
+
+                  <span>{{ color.name }}</span>
+
+                </div>
+              </div>
+
+            </div>
+
             <p>Quantité : {{ product.quantity }}</p>
             <p>Prix unitaire : {{ product.unitPrice }} €</p>
           </div>
+          
 
           <strong class="product-subtotal">
             {{ product.subtotal }} €
