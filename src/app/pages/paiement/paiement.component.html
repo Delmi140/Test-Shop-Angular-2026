@@ -29,7 +29,7 @@
 
         <h2>Récapitulatif de votre commande</h2>
 
-        
+      
         <div
           class="order-product"
           *ngFor="let product of order.products"
@@ -45,11 +45,50 @@
           <div class="product-info">
             <h3>{{ product.title }}</h3>
 
+            <!-- Taille classique ou taille de jean -->
+            <p *ngIf="product.selectedSize">
+              Taille :
+              {{ product.selectedSize }}
+              <span *ngIf="product.selectedSizeGroup">
+                ({{ product.selectedSizeGroup }})
+              </span>
+            </p>
+
+            <!-- Tailles du costume -->
+            <p *ngIf="product.selectedJacketSize">
+              Taille veste : {{ product.selectedJacketSize }}
+            </p>
+
+            <p *ngIf="product.selectedTrouserSize">
+              Taille pantalon : {{ product.selectedTrouserSize }}
+            </p>
+
+            <!-- Couleurs -->
+            <div
+              class="payment-product-colors"
+              *ngIf="product.productColors?.length"
+            >
+              <span>Couleur :</span>
+
+              <div class="payment-color-list">
+                <div
+                  class="payment-color-item"
+                  *ngFor="let color of product.productColors"
+                >
+                  <span
+                    class="payment-color-swatch"
+                    [style.backgroundColor]="color.hex || '#ffffff'"
+                  ></span>
+
+                  <span>{{ color.name }}</span>
+                </div>
+              </div>
+            </div>
+
             <p>Quantité : {{ product.quantity }}</p>
 
             <p>
-              Prix unitaire :
-              {{ product.unitPrice }} €
+              Prix unitaire : {{ product.unitPrice }} €
             </p>
           </div>
 
@@ -57,6 +96,7 @@
             {{ product.subtotal }} €
           </strong>
         </div>
+
 
         
         <div class="order-pricing">

@@ -235,7 +235,21 @@ export class CheckoutInformationComponent implements OnInit {
         title: item.product.title,
         image: item.product.mainImage || null,
         price: item.product.price,
-        quantity: item.quantity
+        quantity: item.quantity,
+
+        selectedSize: item.selectedSize || '',
+        selectedSizeGroup: item.selectedSizeGroup ?? '',
+        selectedJacketSize: item.selectedJacketSize || '',
+        selectedTrouserSize: item.selectedTrouserSize || '',
+
+        productColors: item.product.colors?.length
+          ? item.product.colors
+          : item.product.color
+            ? [{
+                name: item.product.color,
+                hex: item.product.colorHex || '#ffffff'
+              }]
+            : []
       }));
 
       // 5. Enregistrer les produits dans la commande

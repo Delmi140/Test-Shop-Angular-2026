@@ -34,6 +34,16 @@ export interface OrderItemInput {
   image: string | null;
   price: number;
   quantity: number;
+
+  selectedSize?: string;
+  selectedSizeGroup?: 'Homme' | 'Femme' | '';
+  selectedJacketSize?: string;
+  selectedTrouserSize?: string;
+
+  productColors?: {
+    name: string;
+    hex: string;
+  }[];
 }
 
 export interface AddOrderItemsResponse {
@@ -59,6 +69,16 @@ export interface ConfirmedOrderProduct {
   unitPrice: string;
   quantity: number;
   subtotal: string;
+
+  selectedSize?: string | null;
+  selectedSizeGroup?: 'Homme' | 'Femme' | null;
+  selectedJacketSize?: string | null;
+  selectedTrouserSize?: string | null;
+
+  productColors?: {
+    name: string;
+    hex: string;
+  }[] | null;
 }
 
 export interface ConfirmedOrderResponse {

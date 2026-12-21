@@ -187,6 +187,37 @@
   border-top: 2px solid #222;
 }
 
+
+.payment-product-colors {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 8px 0;
+}
+
+.payment-color-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.payment-color-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.payment-color-swatch {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+
+
 @media (max-width: 600px) {
   .payment-card {
     padding: 30px 18px;
