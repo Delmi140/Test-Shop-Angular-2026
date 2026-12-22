@@ -52,6 +52,8 @@ export class AppComponent implements OnInit {
   // Menu actuellement ouvert
   activeMenu: 'homme' | 'femme' | null = null;
 
+  isMobileMenuOpen = false;
+
   // Catégories Homme
   hommeCategories: Category[] = [
     { name: 'T-shirts', slug: 't-shirts' },
@@ -79,6 +81,8 @@ export class AppComponent implements OnInit {
     { name: 'Sacs', slug: 'sacs' },
     { name: 'Accessoires', slug: 'accessoires' }
   ];
+
+  currentYear = new Date().getFullYear();
 
   constructor(
     private productService: ProductService,
@@ -198,8 +202,6 @@ export class AppComponent implements OnInit {
     });
 
   }
-
-  isMobileMenuOpen = false;
 
   toggleMobileMenu(): void {
     this.isMobileMenuOpen = !this.isMobileMenuOpen;

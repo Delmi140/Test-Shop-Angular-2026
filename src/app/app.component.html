@@ -42,7 +42,8 @@
         <a
           routerLink="/homme"
           routerLinkActive="active"
-          class="nav-link homme-link">
+          class="nav-link homme-link"
+          (click)="closeMobileMenu()">
           Homme
         </a>
 
@@ -102,7 +103,8 @@
         <a
           routerLink="/femme"
           routerLinkActive="active"
-          class="nav-link femme-link">
+          class="nav-link femme-link"
+          (click)="closeMobileMenu()">
           Femme
         </a>
 
@@ -278,14 +280,30 @@
   <router-outlet></router-outlet>
 </main>
 
+
 <!-- FOOTER -->
 <footer class="site-footer">
 
   <div class="footer-container">
 
-    <!-- PARTIE 1 : INFORMATIONS SUR L'ACHAT -->
-    <div class="footer-column">
+    <!-- IDENTITÉ DE LA BOUTIQUE -->
+    <div class="footer-brand">
+      <img
+        src="/assets/images/logo/logo-my-good-shop.png"
+        alt="My Good Shop"
+        class="footer-logo"
+      >
 
+      <p>
+        Découvrez notre sélection de vêtements et accessoires
+        pour affirmer votre style au quotidien.
+      </p>
+
+      <span class="footer-brand-line"></span>
+    </div>
+
+    <!-- INFORMATIONS SUR L'ACHAT -->
+    <div class="footer-column">
       <h3>Informations sur l’achat</h3>
 
       <ul>
@@ -296,73 +314,69 @@
         <li><a href="#" (click)="$event.preventDefault()">Paramètres des cookies</a></li>
         <li><a routerLink="/politique-cookies">Politique d'utilisation des cookies</a></li>
       </ul>
-
     </div>
 
-    <!-- PARTIE 2 : MY GOOD SHOP -->
+    <!-- MY GOOD SHOP -->
     <div class="footer-column">
-
       <h3>My Good Shop</h3>
 
       <ul>
         <li><a routerLink="/contact">Formulaire de contact</a></li>
-        <li><a routerLink="/mentions-legales">Mentions Légales</a></li>
+        <li><a routerLink="/mentions-legales">Mentions légales</a></li>
         <li><a routerLink="/programme-fidelite">Programme de fidélité</a></li>
       </ul>
-
     </div>
 
-    <!-- PARTIE 3 : CONTACT -->
-    <div class="footer-column">
-
+    <!-- CONTACT -->
+    <div class="footer-column footer-contact">
       <h3>Contact</h3>
 
       <ul>
-        <li>Téléphone : +33 159 121 212</li>
-        <li>Horaires d'ouverture : LUN-VEN 9:00 - 16:00</li>
-        <li>E-mail : mygoodshop.store&#64;gmail.com</li>
+        <li>
+          <i class="fa-solid fa-phone"></i>
+          <span>+33 159 121 212</span>
+        </li>
+
+        <li>
+          <i class="fa-solid fa-clock"></i>
+          <span>LUN-VEN 9:00 - 16:00</span>
+        </li>
+
+        <li>
+          <i class="fa-solid fa-envelope"></i>
+          <span>mygoodshop.store&#64;gmail.com</span>
+        </li>
       </ul>
-
     </div>
 
-    <!-- PARTIE 4 : RÉSEAUX SOCIAUX -->
-    <div class="footer-column footer-social">
+  </div>
 
-      <h3>Suivez-nous</h3>
+  <!-- RÉSEAUX SOCIAUX -->
+  <div class="footer-social-section">
+    <h3>Suivez-nous</h3>
 
-      <div class="social-icons">
+    <div class="social-icons">
+      <a href="#" aria-label="Facebook"
+         (click)="$event.preventDefault()">
+        <i class="fa-brands fa-facebook-f"></i>
+      </a>
 
-        <a
-          href="#"
-          aria-label="Facebook"
-          (click)="$event.preventDefault()">
+      <a href="#" aria-label="Instagram"
+         (click)="$event.preventDefault()">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
 
-          <i class="fa-brands fa-facebook-f"></i>
-
-        </a>
-
-        <a
-          href="#"
-          aria-label="Instagram"
-          (click)="$event.preventDefault()">
-
-          <i class="fa-brands fa-instagram"></i>
-
-        </a>
-
-        <a
-          href="#"
-          aria-label="YouTube"
-          (click)="$event.preventDefault()">
-
-          <i class="fa-brands fa-youtube"></i>
-
-        </a>
-
-      </div>
-
+      <a href="#" aria-label="YouTube"
+         (click)="$event.preventDefault()">
+        <i class="fa-brands fa-youtube"></i>
+      </a>
     </div>
+  </div>
 
+  <!-- COPYRIGHT -->
+  <div class="footer-bottom">
+    <p>© {{ currentYear }} My Good Shop. Tous droits réservés.</p>
+    <p>Créé avec soin pour votre style.</p>
   </div>
 
 </footer>
