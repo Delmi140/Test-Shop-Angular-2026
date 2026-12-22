@@ -1,162 +1,230 @@
 
-
 <header
   class="header"
   (mouseleave)="closeMenus()">
 
-  <h1 class="logo">My Shop</h1>
+  <!-- LOGO -->
+  <a routerLink="/home" class="header-logo-link">
+    <img
+      src="/assets/images/logo/logo-my-good-shop.png"
+      alt="Logo My Good Shop"
+      class="header-logo"
+    >
+  </a>
 
-  <nav class="navbar">
+  <!-- BOUTON MENU BURGER -->
+  <button
+    type="button"
+    class="mobile-menu-toggle"
+    (click)="toggleMobileMenu()"
+    [attr.aria-expanded]="isMobileMenuOpen"
+    aria-label="Ouvrir ou fermer le menu">
 
-    <!-- ACCUEIL -->
-    <a
-      routerLink="/home"
-      routerLinkActive="active"
-      (mouseenter)="closeMenus()">
-      Accueil
-    </a>
+    <i
+      class="fa-solid"
+      [ngClass]="isMobileMenuOpen ? 'fa-xmark' : 'fa-bars'">
+    </i>
 
-    <!-- MENU HOMME -->
-    <div
-      class="nav-item-homme"
-      (mouseenter)="openHommeMenu()">
+  </button>
 
-      <a
-        routerLink="/homme"
-        routerLinkActive="active"
-        class="homme-link">
-        Homme
-      </a>
+  <nav
+    class="navbar"
+    [class.mobile-open]="isMobileMenuOpen">
 
+    <!-- GROUPE GAUCHE : HOMME ET FEMME -->
+    <div class="navbar-main">
+
+      <!-- MENU HOMME -->
       <div
-        class="mega-menu"
-        *ngIf="activeMenu === 'homme'">
+        class="nav-item-homme"
+        (mouseenter)="openHommeMenu()">
 
-        <!-- IMAGE GAUCHE HOMME -->
-        <div class="menu-image">
-          <img
-            *ngIf="hommeLeftImage"
-            [src]="hommeLeftImage"
-            alt="Collection homme">
-        </div>
+        <a
+          routerLink="/homme"
+          routerLinkActive="active"
+          class="nav-link homme-link">
+          Homme
+        </a>
 
-        <!-- CATÉGORIES HOMME -->
-        <div class="menu-categories">
+        <div
+          class="mega-menu"
+          *ngIf="activeMenu === 'homme'">
 
-          <h2>Vêtements homme</h2>
+          <!-- IMAGE GAUCHE HOMME -->
+          <div class="menu-image">
+            <img
+              *ngIf="hommeLeftImage"
+              [src]="hommeLeftImage"
+              alt="Collection homme">
+          </div>
 
-          <div class="categories-list">
+          <!-- CATÉGORIES HOMME -->
+          <div class="menu-categories">
 
-            <a
-              *ngFor="let category of hommeCategories"
-              [routerLink]="['/products']"
-              [queryParams]="{
-                gender: 'male,unisex',
-                category: category.slug
-              }"
-              (click)="closeMenus()">
+            <h2>Vêtements homme</h2>
 
-              {{ category.name }}
+            <div class="categories-list">
 
-            </a>
+              <a
+                *ngFor="let category of hommeCategories"
+                [routerLink]="['/products']"
+                [queryParams]="{
+                  gender: 'male,unisex',
+                  category: category.slug
+                }"
+                (click)="closeMenus()">
 
+                {{ category.name }}
+
+              </a>
+
+            </div>
+
+          </div>
+
+          <!-- IMAGE DROITE HOMME -->
+          <div class="menu-image">
+            <img
+              *ngIf="hommeRightImage"
+              [src]="hommeRightImage"
+              alt="Collection homme">
           </div>
 
         </div>
 
-        <!-- IMAGE DROITE HOMME -->
-        <div class="menu-image">
-          <img
-            *ngIf="hommeRightImage"
-            [src]="hommeRightImage"
-            alt="Collection homme">
+      </div>
+
+      <!-- MENU FEMME -->
+      <div
+        class="nav-item-femme"
+        (mouseenter)="openFemmeMenu()">
+
+        <a
+          routerLink="/femme"
+          routerLinkActive="active"
+          class="nav-link femme-link">
+          Femme
+        </a>
+
+        <div
+          class="mega-menu"
+          *ngIf="activeMenu === 'femme'">
+
+          <!-- IMAGE GAUCHE FEMME -->
+          <div class="menu-image">
+            <img
+              *ngIf="femmeLeftImage"
+              [src]="femmeLeftImage"
+              alt="Collection femme">
+          </div>
+
+          <!-- CATÉGORIES FEMME -->
+          <div class="menu-categories">
+
+            <h2>Vêtements femme</h2>
+
+            <div class="categories-list">
+
+              <a
+                *ngFor="let category of femmeCategories"
+                [routerLink]="['/products']"
+                [queryParams]="{
+                  gender: 'female,unisex',
+                  category: category.slug
+                }"
+                (click)="closeMenus()">
+
+                {{ category.name }}
+
+              </a>
+
+            </div>
+
+          </div>
+
+          <!-- IMAGE DROITE FEMME -->
+          <div class="menu-image">
+            <img
+              *ngIf="femmeRightImage"
+              [src]="femmeRightImage"
+              alt="Collection femme">
+          </div>
+
         </div>
 
       </div>
 
     </div>
 
-    <!-- MENU FEMME -->
-    <div
-      class="nav-item-femme"
-      (mouseenter)="openFemmeMenu()">
+    <!-- GROUPE DROIT : RECHERCHE ET PANIER -->
+    <div class="navbar-actions">
 
-      <a
-        routerLink="/femme"
-        routerLinkActive="active"
-        class="femme-link">
-        Femme
-      </a>
+      <!-- BARRE DE RECHERCHE -->
+      <div class="navbar-search">
 
-      <div
-        class="mega-menu"
-        *ngIf="activeMenu === 'femme'">
+        <input
+          type="search"
+          placeholder="Rechercher un produit..."
+          aria-label="Rechercher un produit"
+        >
 
-        <!-- IMAGE GAUCHE FEMME -->
-        <div class="menu-image">
-          <img
-            *ngIf="femmeLeftImage"
-            [src]="femmeLeftImage"
-            alt="Collection femme">
-        </div>
+        <button
+          type="button"
+          aria-label="Rechercher">
 
-        <!-- CATÉGORIES FEMME -->
-        <div class="menu-categories">
+          <i class="fa-solid fa-magnifying-glass"></i>
 
-          <h2>Vêtements femme</h2>
-
-          <div class="categories-list">
-
-            <a
-              *ngFor="let category of femmeCategories"
-              [routerLink]="['/products']"
-              [queryParams]="{
-                gender: 'female,unisex',
-                category: category.slug
-              }"
-              (click)="closeMenus()">
-
-              {{ category.name }}
-
-            </a>
-
-          </div>
-
-        </div>
-
-        <!-- IMAGE DROITE FEMME -->
-        <div class="menu-image">
-          <img
-            *ngIf="femmeRightImage"
-            [src]="femmeRightImage"
-            alt="Collection femme">
-        </div>
+        </button>
 
       </div>
 
+      <!-- PANIER -->
+      <a
+        *ngIf="!(currentUser$ | async)"
+        routerLink="/cart"
+        routerLinkActive="active"
+        (mouseenter)="closeMenus()"
+        class="cart-icon-link"
+        aria-label="Voir mon panier"
+        title="Mon panier">
+
+        <i class="fa-solid fa-cart-shopping"></i>
+
+      </a>
+
     </div>
-
-    <!-- PANIER -->
-    <a
-      routerLink="/cart"
-      routerLinkActive="active"
-      (mouseenter)="closeMenus()">
-      Panier
-    </a>
-
 
     <!-- ESPACE CLIENT -->
     <ng-container *ngIf="currentUser$ | async as user; else guestMenu">
 
-      <span class="user-greeting" (mouseenter)="closeMenus()">
+      <span
+        class="user-greeting"
+        (mouseenter)="closeMenus()">
+        <i class="fa-solid fa-user"></i>
         Bonjour {{ user.firstName }}
+
       </span>
 
       <a
         routerLink="/mon-compte"
         routerLinkActive="active"
-        (mouseenter)="closeMenus()">
+        class="nav-link">
+
         Mon compte
+
+      </a>
+
+      <!-- PANIER CLIENT CONNECTÉ -->
+      <a
+        routerLink="/cart"
+        routerLinkActive="active"
+        (mouseenter)="closeMenus()"
+        class="cart-icon-link"
+        aria-label="Voir mon panier"
+        title="Mon panier">
+
+        <i class="fa-solid fa-cart-shopping"></i>
+
       </a>
 
       <button
@@ -175,102 +243,126 @@
     <!-- VISITEUR NON CONNECTÉ -->
     <ng-template #guestMenu>
 
-      <a
-        routerLink="/connexion"
-        routerLinkActive="active"
-        (mouseenter)="closeMenus()">
-        Connexion
-      </a>
+      <div class="guest-buttons">
 
-      <a
-        routerLink="/inscription"
-        routerLinkActive="active"
-        (mouseenter)="closeMenus()">
-        Inscription
-      </a>
+        <a
+          routerLink="/connexion"
+          routerLinkActive="active"
+          class="nav-button"
+          (mouseenter)="closeMenus()">
+
+          Connexion
+
+        </a>
+
+        <a
+          routerLink="/inscription"
+          routerLinkActive="active"
+          class="nav-button"
+          (mouseenter)="closeMenus()">
+
+          Inscription
+
+        </a>
+
+      </div>
 
     </ng-template>
-
-    
 
   </nav>
 
 </header>
 
+<!-- CONTENU PRINCIPAL -->
 <main>
   <router-outlet></router-outlet>
 </main>
 
+<!-- FOOTER -->
 <footer class="site-footer">
 
-    <div class="footer-container">
+  <div class="footer-container">
 
-      <!-- PARTIE 1 : INFORMATIONS SUR L'ACHAT -->
-      <div class="footer-column">
+    <!-- PARTIE 1 : INFORMATIONS SUR L'ACHAT -->
+    <div class="footer-column">
 
-        <h3>Informations sur l’achat</h3>
+      <h3>Informations sur l’achat</h3>
 
-        <ul>
-          <li><a routerLink="/livraison-paiement">Livraison & paiement</a></li>
-          <li><a routerLink="/politique-de-retour">Politique de retour</a></li>
-          <li><a routerLink="/conditions-generales">Conditions générales</a></li>
-          <li><a routerLink="/confidentialite">Confidentialité</a></li>
-          <li><a href="#" (click)="$event.preventDefault()">Paramètres des cookies</a></li>
-          <li><a routerLink="/politique-cookies">Politique d'utilisation des cookies</a></li>
-        </ul>
+      <ul>
+        <li><a routerLink="/livraison-paiement">Livraison & paiement</a></li>
+        <li><a routerLink="/politique-de-retour">Politique de retour</a></li>
+        <li><a routerLink="/conditions-generales">Conditions générales</a></li>
+        <li><a routerLink="/confidentialite">Confidentialité</a></li>
+        <li><a href="#" (click)="$event.preventDefault()">Paramètres des cookies</a></li>
+        <li><a routerLink="/politique-cookies">Politique d'utilisation des cookies</a></li>
+      </ul>
 
-      </div>
+    </div>
 
-      <!-- PARTIE 2 : MY GOOD SHOP -->
-      <div class="footer-column">
+    <!-- PARTIE 2 : MY GOOD SHOP -->
+    <div class="footer-column">
 
-        <h3>My Good Shop</h3>
+      <h3>My Good Shop</h3>
 
-        <ul>
-          <li><a routerLink="/contact">Formulaire de contact</a></li>
-          <li><a routerLink="/mentions-legales">Mentions Légales</a></li>
-          <li><a routerLink="/programme-fidelite">Programme de fidélité</a></li>
-        </ul>
+      <ul>
+        <li><a routerLink="/contact">Formulaire de contact</a></li>
+        <li><a routerLink="/mentions-legales">Mentions Légales</a></li>
+        <li><a routerLink="/programme-fidelite">Programme de fidélité</a></li>
+      </ul>
 
-      </div>
+    </div>
 
-      <!-- PARTIE 3 : CONTACT -->
-      <div class="footer-column">
+    <!-- PARTIE 3 : CONTACT -->
+    <div class="footer-column">
 
-        <h3>Contact</h3>
+      <h3>Contact</h3>
 
-        <ul>
-          <li>Téléphone : +33 159 121 212</li>
-          <li>Horaires d'ouverture : LUN-VEN 9:00 - 16:00</li>
-          <li>E-mail : mygoodshop.store&#64;gmail.com </li>
-        </ul>
+      <ul>
+        <li>Téléphone : +33 159 121 212</li>
+        <li>Horaires d'ouverture : LUN-VEN 9:00 - 16:00</li>
+        <li>E-mail : mygoodshop.store&#64;gmail.com</li>
+      </ul>
 
-      </div>
+    </div>
 
-      <!-- PARTIE 4 : RÉSEAUX SOCIAUX -->
-      <div class="footer-column footer-social">
+    <!-- PARTIE 4 : RÉSEAUX SOCIAUX -->
+    <div class="footer-column footer-social">
 
-        <h3>Suivez-nous</h3>
+      <h3>Suivez-nous</h3>
 
-        <div class="social-icons">
+      <div class="social-icons">
 
-          <a href="#" aria-label="Facebook" (click)="$event.preventDefault()">
-            <i class="fa-brands fa-facebook-f"></i>
-          </a>
+        <a
+          href="#"
+          aria-label="Facebook"
+          (click)="$event.preventDefault()">
 
-          <a href="#" aria-label="Instagram" (click)="$event.preventDefault()">
-            <i class="fa-brands fa-instagram"></i>
-          </a>
+          <i class="fa-brands fa-facebook-f"></i>
 
-          <a href="#" aria-label="YouTube" (click)="$event.preventDefault()">
-            <i class="fa-brands fa-youtube"></i>
-          </a>
+        </a>
 
-        </div>
+        <a
+          href="#"
+          aria-label="Instagram"
+          (click)="$event.preventDefault()">
+
+          <i class="fa-brands fa-instagram"></i>
+
+        </a>
+
+        <a
+          href="#"
+          aria-label="YouTube"
+          (click)="$event.preventDefault()">
+
+          <i class="fa-brands fa-youtube"></i>
+
+        </a>
 
       </div>
 
     </div>
 
-</footer>
+  </div>
 
+</footer>
